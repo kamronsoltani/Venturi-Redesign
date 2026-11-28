@@ -1,5 +1,44 @@
 [
  {
+  "id": "2026-11-28-bendE",
+  "date": "2026-11-28",
+  "time": "11:54",
+  "tag": "Simulation",
+  "title": "Bend-radius study, E: a bigger long-radius bend lowers the Venturi and buys overflow margin; 0.75× would fill inside the pump range",
+  "tldr": "E on a parametric long-radius reducer at 0.75×, 1×, 1.5× and 2× the measured 76 mm bend radius (12 cases, independently checked; 1× reproduces the measured reducer within 0.02 cm). With the pump spout fixed, the bend radius sets how far below it the Venturi sits (5.4 / 7.2 / 10.8 / 14.4 cm), and the head level follows that drop one-for-one (+0.69 cm). The bend's own loss and the port suction do not change measurably. Head fills / overflows at 25.6 / 28.1, 27.0 / 29.5, 29.3 / ~31.6 and ~31.5 / ~33.6 L/min (~ = beyond 30 L/min, extrapolated): margin over the Afridev's ~26 L/min of −0.4, 1.0, 3.3 and ~5.5 L/min before the head fills.",
+  "body": [
+   [
+    "p",
+    "Plot: home/bend_radius.png. A (13.5 mm) at the same four radii is running (done ~18:00), then a mesh side test."
+   ],
+   [
+    "list",
+    [
+     "Practical: if the reducer can be made with a 1.5× bend radius (~114 mm), E keeps ~3 L/min of margin before its head fills; the current 76 mm radius keeps ~1 L/min.",
+     "The 0.75× bend (57 mm) fills at 25.6 L/min — inside the pump range."
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-28-portfix",
+  "date": "2026-11-28",
+  "time": "11:54",
+  "tag": "Correction",
+  "title": "Method fix: port-side pressure is now a ±15° sector average (the single-face value was noisy); ranking unchanged",
+  "tldr": "Since Nov 26 the dose ranking used the wall pressure of the ONE mesh face nearest the injector-port side. An independent check of the bend study found that faces in that band ripple ±3–5% row to row, so the single-face pick added noise. All 277 3-D cases are re-scored with an area-weighted ±15° sector (no CFD re-run). Pipe rig, 6–100 L/min: E 1.565×, F 1.565× (exact tie), C 1.67×, A 1.68×, V1 1.75× — same order as before, ~0.02–0.04 lower. Current part (own 3/4\" train) 1.90×. The sector value equals the all-round mean within 0.5%, and the handpump doses barely move (the model is calibrated on the same pressure): e.g. E on the long-radius reducer 0.99–1.31 mg/L over 30–100 spm.",
+  "body": [
+   [
+    "list",
+    [
+     "Overflow / head-level results are unaffected (they do not use the port pressure).",
+     "The earlier 'inside vs outside of the bend' percentages also used single faces; treat them as approximate.",
+     "Plots updated: home/pipe_rig.png, home/handpump_stage3.png."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-28-rigcad",
   "date": "2026-11-28",
   "time": "10:33",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 10:55 PST",
+ "updated": "2026-11-28 11:54 PST",
  "today": "2026-11-28",
  "strip": [
   [
@@ -37,9 +37,9 @@
    [
     "Piped dose spread, 6–100 L/min",
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
-    "1.92× (3-D, its 3/4in train, measured to 100; 2-D 1.86×; 1.3–1.5× on the bench, 6–38)",
+    "1.90× (3-D, its 3/4in train, measured to 100; 2-D 1.86×; 1.3–1.5× on the bench, 6–38)",
     "1.82× (6–30, 3-D long-radius)",
-    "1.59–1.60× (F / E, 3-D pipe rig, port side)",
+    "1.565× (E = F, 3-D pipe rig, port-side sector)",
     "open"
    ],
    [
@@ -88,7 +88,7 @@
  "findings": [
   [
    "Stage 2 complete: E and F (13 mm throats) tie at ~1.6× on the pipe rig.",
-   "Pipe rig (straight 1\" pipe → 1\" NPT elbow), 3-D, port side, 6–100 L/min: F 1.59×, E 1.60×, C 1.69×, A 1.71×, V1 1.75× (current part 1.92× in 3-D on its own 3/4in train, measured to 100). E is limited by its 6 L/min end, F by its 100 L/min end. F is more sensitive to port clocking (17% inside/outside of the bend vs E 11%); F's 20 mm outlet keeps the outlet fuller at 6 L/min. Stage 3 (handpump) decides."
+   "Pipe rig (straight 1\" pipe → 1\" NPT elbow), 3-D, port side, 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (port-side ±15° sector, re-scored 11-28) (current part 1.92× in 3-D on its own 3/4in train, measured to 100). E is limited by its 6 L/min end, F by its 100 L/min end. F is more sensitive to port clocking (17% inside/outside of the bend vs E 11%); F's 20 mm outlet keeps the outlet fuller at 6 L/min. Stage 3 (handpump) decides."
   ],
   [
    "Stage 1 converged: 13–13.5 mm throat with a 20–22 mm outlet nozzle.",
