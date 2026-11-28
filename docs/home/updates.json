@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-11-28-rigcad",
+  "date": "2026-11-28",
+  "time": "10:33",
+  "tag": "CAD",
+  "title": "Test-rig parts on the CAD tab: two slim adapters and 1\" NPT versions of every prototype Venturi",
+  "tldr": "New on the CAD tab (STEP download + 3-D preview): (1) adapter 3/4\" NPT female to 1\" NPT male and (2) 3/4\" NPT female to 1\" BSPT (R1) male, both 36 mm hex, ~37 mm long, 25.4 mm bore; (3) A, B, C, E, F and V1 with a 1\" NPT male thread (15 mm) for the pipe rig's McMaster 4880K464 elbow. The NPT Venturis are identical to the drafts except the first 4.5–7 mm of the inlet, held at 26 mm (the NPT thread root leaves no room for the 31.2 mm mouth). All parts checked after export: single valid solid, water path open, threads formed, injector port open and clear.",
+  "body": [
+   [
+    "list",
+    [
+     "Tapered NPT has no fixed stop: PTFE tape, tighten by hand until the injector port points sideways (perpendicular to the elbow's bend plane).",
+     "Thinnest wall: 1.6 mm under the thread root at the Venturi tip (hand-tight only); 1.9/2.1 mm on the adapters.",
+     "Files: cad/rig/ (README, previews, STEP, STL)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-28-current",
   "date": "2026-11-28",
   "time": "05:08",
