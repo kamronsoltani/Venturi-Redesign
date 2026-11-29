@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 09:54 PST",
+ "updated": "2026-11-29 11:23 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -9,13 +9,13 @@
   ],
   [
    "Lab PC",
-   "Running",
-   "E and A on the 1in NPT long-radius elbow (handpump fill / overflow vs the press-fit part)"
+   "Running (2 cases at a time)",
+   "Vane test + E on the 1.5× NPT elbow, then the full design × train matrix; threaded F/C/V1/B on the pipe rig in parallel"
   ],
   [
    "Next result",
-   "Does the NPT long-radius elbow change fill / overflow? (~13:30)",
-   "Nov 29"
+   "Vane test (~13:00), E on the 1.5× NPT elbow (~15:00); pipe-rig threaded set complete ~Mon midday",
+   "Nov 29–30"
   ],
   [
    "Bench test",
@@ -86,6 +86,11 @@
   "note": "Spread = highest ÷ lowest dose on piped flow, with the feed law measured on the bench (chlorine flow ∝ suction^0.73). Current part measured to 100 L/min (2-D and 3-D, no extrapolation); candidates in 2-D and 3-D. Status is for the new design: piped consistency must match or beat the current part, and the handpump must not overflow."
  },
  "findings": [
+  [
+   "The NPT print raises the handpump head.",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which then recovers less pressure: on the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit). On the pipe rig the same prints dose within 2–3% of the modelled parts (E 1.61× vs 1.57×, A 1.71× vs 1.68×).",
+   "Stage 3 · Handpump"
+  ],
   [
    "Bend radius sets the handpump margin.",
    "The long-radius reducer's bend radius sets how far below the pump spout the Venturi sits, and the head level follows that drop. Fill / overflow (L/min), all measured, at 0.75×, 1×, 1.5×, 2× the measured 76 mm bend: E 25.6/28.1, 27.0/29.5, 29.3/31.5, 31.4/33.4; A 27.5/30.3, 28.8/31.4, 31.2/33.6, 33.4/35.6. A clears the Afridev's ~26 L/min at every radius; E needs at least 1×. Pulse model: A 0.85–1.19 mg/L at every radius.",
@@ -512,28 +517,28 @@
  },
  "summary": [
   [
-   "Piped flow (Stage 2)",
-   "E and F are the flattest: 1.565× dose spread over 6–100 L/min on the pipe rig (A 1.68×, V1 1.75×, current part 1.90×)."
+   "Piped flow",
+   "Seated models: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.61×, A 1.71×; the ranking holds."
   ],
   [
-   "Handpump (Stage 3)",
-   "On the long-radius reducer A's head never fills within the Afridev range (fills at 28.8 L/min); E fills at 27.0, about 1 L/min of margin."
+   "Handpump",
+   "Press-fit long-radius elbow: A fills at 28.8 L/min, E at 27.1. NPT long-radius elbow (what will be printed): E fills at 26.0, right at the Afridev's ~26; A queued."
   ],
   [
    "Bend radius",
-   "A bigger bend drops the Venturi lower and adds margin: A is safe at every radius tested, E needs at least the measured 76 mm bend."
+   "A bigger bend lowers the Venturi and adds margin (+~2 L/min per 0.5× of radius); the 1.5× NPT elbow is being checked for E."
   ],
   [
    "Running now",
-   "E and A on the 1in NPT long-radius elbow (fill / overflow), ~13:30. Threaded NPT prints on the pipe rig: E 1.61× (vs 1.57), A 1.71× (vs 1.68); ranking holds."
+   "Vane test, then E on the 1.5× NPT elbow; in parallel the threaded F, C, V1, B on the pipe rig. Then every design on every NPT train (see Test matrix)."
   ],
   [
    "Print files",
-   "1in NPT Venturis + 1in NPT long-radius elbows: one Venturi print fits the pipe rig and the handpump, injector port on the left."
+   "NPT Venturis + NPT long-radius elbows (0.75×–2×): one Venturi print fits the pipe rig and the handpump; injector port on the left."
   ],
   [
    "Your decisions",
-   "E vs A for the bench (or both side by side on the long-radius reducer); keep the outlet vanes?; is a ~114 mm (1.5×) reducer practical?"
+   "E vs A for the bench (or both); keep the outlet vanes? (vane test running); 1.5× (~114 mm) elbow practical?"
   ]
  ],
  "figures": [
@@ -579,5 +584,288 @@
    "home/r1_full.png",
    "Throat and outlet-nozzle screen over 6–100 L/min (2-D)."
   ]
- ]
+ ],
+ "matrix": {
+  "cols": [
+   "A",
+   "B",
+   "C",
+   "E",
+   "F",
+   "V1"
+  ],
+  "rows": [
+   [
+    "Pipe rig, threaded NPT print",
+    "straight 1in pipe → McMaster 1in NPT elbow → NPT print screwed in; 6–100 L/min",
+    [
+     [
+      "done 6–100",
+      "done"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "done 6–100",
+      "done"
+     ],
+     [
+      "running (0/8)",
+      "active"
+     ],
+     [
+      "queued",
+      "planned"
+     ]
+    ]
+   ],
+   [
+    "Handpump: NPT long-radius elbow 1×",
+    "the printed elbow, 76 mm bend; 6–100 L/min + 25/35 for fill/overflow",
+    [
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "3/10 flows",
+      "open"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ]
+    ]
+   ],
+   [
+    "Handpump: NPT long-radius elbow 1.5×",
+    "114 mm bend; fill / overflow flows",
+    [
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ]
+    ]
+   ],
+   [
+    "Handpump: 1in E-Sig + McMaster elbow + NPT print",
+    "geometry being built",
+    [
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ]
+    ]
+   ],
+   [
+    "Handpump: 3/4in E-Sig + 3/4→1in adapter + McMaster + NPT print",
+    "geometry being built",
+    [
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ],
+     [
+      "builder pending",
+      "planned"
+     ]
+    ]
+   ],
+   [
+    "Vane test: NPT print + outlet vanes",
+    "E only: 1× NPT elbow (20–30) and pipe rig (6–100)",
+    [
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "0/11 cases · running",
+      "active"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ]
+    ]
+   ],
+   [
+    "History: pipe rig, seated model",
+    "press-fit model (scrapped 11-29); kept for reference",
+    [
+     [
+      "6–100",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "6–100",
+      "rule"
+     ],
+     [
+      "6–100",
+      "rule"
+     ],
+     [
+      "6–100",
+      "rule"
+     ],
+     [
+      "6–100",
+      "rule"
+     ]
+    ]
+   ],
+   [
+    "History: press-fit long-radius elbow",
+    "rev3 straight-thread elbow; kept for reference",
+    [
+     [
+      "6–100",
+      "rule"
+     ],
+     [
+      "6–100",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "6–100",
+      "rule"
+     ],
+     [
+      "6–35",
+      "rule"
+     ],
+     [
+      "6–30",
+      "rule"
+     ]
+    ]
+   ],
+   [
+    "History: press-fit 1in E-Sig + elbow",
+    "kept for reference",
+    [
+     [
+      "6–35",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "6–35",
+      "rule"
+     ],
+     [
+      "6–35",
+      "rule"
+     ],
+     [
+      "6–35",
+      "rule"
+     ]
+    ]
+   ]
+  ],
+  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done) and a 3/4in long-radius elbow 6–60. Updated at each post."
+ }
 }
