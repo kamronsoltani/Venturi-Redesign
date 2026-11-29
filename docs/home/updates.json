@@ -1,5 +1,28 @@
 [
  {
+  "id": "2026-11-28-bendA",
+  "date": "2026-11-28",
+  "time": "18:13",
+  "tag": "Simulation",
+  "title": "Bend-radius study complete: A (13.5 mm) keeps its head below the bore top at every radius; E needs at least the measured 76 mm bend",
+  "tldr": "All 24 bend-radius cases are done and independently checked (E and A at 0.75×, 1×, 1.5×, 2× the measured 76 mm radius; 20/25/30 L/min). Head-fill flow (L/min) — E: 25.6, 27.0, 29.3, ~31.5; A: 27.5, 28.8, ~31.3, ~33.5 (~ = beyond 30 L/min, extrapolated). Against the Afridev's ~26 L/min, A's head never fills at any radius (margin +1.5 to ~+7.5 L/min), while E fills inside the pump range with a 0.75× bend and has +1.0 L/min at the measured radius. A sits 1.4–1.5 cm below E at 20 L/min and 2.8–3.2 cm at 30, worth ~2 L/min of extra margin at every radius.",
+  "body": [
+   [
+    "p",
+    "Plot: home/bend_radius.png (left: head level vs flow per radius; right: fill/overflow flow vs radius)."
+   ],
+   [
+    "list",
+    [
+     "Mechanism: with the pump spout fixed, the bend radius sets how far below it the Venturi sits (5.4 / 7.2 / 10.8 / 14.4 cm); the head level follows that drop; the bend's own loss and the port suction stay the same.",
+     "Overflow (L/min) — E: 28.1, 29.5, ~31.6, ~33.6; A: ~30.4, ~31.5, ~33.7, ~35.7.",
+     "Practical: a 1.5× bend (~114 mm) gives E ~3 L/min of margin before its head fills; A already has ~3 L/min at the current 76 mm bend.",
+     "Running overnight: a mesh side test refining the whole bend region (E at 0.75×, 1×, 2×; 20 and 30 L/min)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-28-bendE",
   "date": "2026-11-28",
   "time": "11:54",

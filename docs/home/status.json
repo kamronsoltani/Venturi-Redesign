@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 16:56 PST",
+ "updated": "2026-11-28 18:13 PST",
  "today": "2026-11-28",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running",
-   "Bend-radius study, Venturi A (last radius); then a bend-region mesh-refinement side test"
+   "Mesh side test: whole bend refined, E at 0.75x / 1x / 2x radius"
   ],
   [
    "Next result",
-   "Bend-radius study for A done ~18:00 (E posted); bend-region mesh test overnight",
-   "Nov 28 evening"
+   "Bend-region mesh side test (E, 6 cases)",
+   "Nov 29, early morning"
   ],
   [
    "Bench test",
