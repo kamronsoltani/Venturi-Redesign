@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-11-29-vane2",
+  "date": "2026-11-29",
+  "time": "14:09",
+  "tag": "Simulation",
+  "title": "Vanes on E, handpump: head fills at 24.6 L/min with vanes vs 26.0 without",
+  "tldr": "On the 1× NPT long-radius elbow, E with outlet vanes sits 1.5–3.1 cm higher at 20–30 L/min; its head fills at 24.6 L/min and overflows at 26.7, against 26.0 / 28.3 without vanes. For the handpump the vanes make E worse; the pipe-rig dosing half of the vane test runs next (~19:30).",
+  "body": [
+   [
+    "list",
+    [
+     "Head level, vanes vs none: +1.5 cm at 20 L/min, +2.3 at 25, +3.1 at 30.",
+     "Why: the blades block 13.5% of E's 22 mm outlet nozzle, so the water leaves faster (more velocity head) and loses more to blade drag; V1's open 26 mm outlet behaved the other way.",
+     "Threaded F on the pipe rig, 4 of 8 flows: 6 L/min unchanged vs the modelled part, −2.9% at 20, +3.5% at 100 (that run is unsteady)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-29-vane",
   "date": "2026-11-29",
   "time": "12:37",

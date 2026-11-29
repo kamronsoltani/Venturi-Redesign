@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 12:37 PST",
+ "updated": "2026-11-29 14:09 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -14,7 +14,7 @@
   ],
   [
    "Next result",
-   "Vane test (~18:40); E on the 1.5× NPT elbow (~21:00)",
+   "Vane test, pipe-rig dosing (~19:30); E on the 1.5× NPT elbow after",
    "Pipe-rig threaded set: Mon ~09:00"
   ],
   [
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A fills at 28.8 (press-fit). NPT elbow: E fills at 26.0 (no margin); vanes make it worse; A and the 1.5× elbow being checked",
+    "A fills at 28.8 (press-fit). NPT elbow: E fills at 26.0 (no margin), 24.6 with vanes; A and the 1.5× elbow being checked",
     "open"
    ],
    [
@@ -88,7 +88,7 @@
  "findings": [
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× elbow is being checked as the fix; outlet vanes made E worse (+1.5 cm at 20 L/min, preliminary).",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× elbow is being checked as the fix; outlet vanes make E worse (head fills at 24.6 L/min with vanes vs 26.0 without).",
    "Stage 3 · Handpump"
   ],
   [
@@ -468,7 +468,7 @@
   ],
   [
    "Your decisions",
-   "E vs A for the bench (or both); vanes: first result says drop them for E (final ~18:40); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%, needs a WSL restart)?"
+   "E vs A for the bench (or both); vanes: drop for E (handpump fill 24.6 with vs 26.0 without; dosing half ~19:30); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%)?"
   ]
  ],
  "figures": [
@@ -692,7 +692,7 @@
       "rule"
      ],
      [
-      "2/11 cases · running",
+      "3/11 cases · running",
       "active"
      ],
      [
