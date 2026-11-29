@@ -433,7 +433,7 @@
    "file": "assembly_LongRadius_1x_NPT_with_E_NPT1.step",
    "path": "docs/cad/lr_npt/assembly_LongRadius_1x_NPT_with_E_NPT1.step",
    "step": "cad/lr_npt/assembly_LongRadius_1x_NPT_with_E_NPT1.step",
-   "stl": null,
+   "stl": "lr_npt/assembly_LongRadius_1x_NPT_with_E_NPT1.stl",
    "kb": 2037
   }
  ],
