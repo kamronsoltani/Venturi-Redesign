@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 06:31 PST",
+ "updated": "2026-11-29 07:23 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -14,7 +14,7 @@
   ],
   [
    "Next result",
-   "Threaded NPT E vs seated E on the pipe rig, 6–100 (~07:30); then A (~11:30), then E + A on the NPT long-radius elbow",
+   "Threaded NPT A vs seated A on the pipe rig (~11:20), then E + A on the NPT long-radius elbow",
    "Nov 29"
   ],
   [
@@ -525,7 +525,7 @@
   ],
   [
    "Running now",
-   "Check of the threaded 1in NPT print versions of E and A on the pipe rig (E ~07:30, A ~11:30), then E and A on the NPT long-radius elbow."
+   "Threaded NPT print version of A on the pipe rig (~11:20); E done: 1.61× vs 1.57× seated. Then E and A on the NPT long-radius elbow."
   ],
   [
    "Print files",

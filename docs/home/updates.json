@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-11-29-ptE",
+  "date": "2026-11-29",
+  "time": "07:23",
+  "tag": "Simulation",
+  "title": "Threaded NPT print version of E on the pipe rig: dose spread 1.61× vs 1.57× for the modelled part; small, and E still ranks ahead of A, C and V1",
+  "tldr": "The 1in NPT print version of E (26 mm mouth, screwed into the McMaster elbow hand-tight + 2 turns, open thread gap in front) was run on the pipe rig at all 8 flows, 6–100 L/min. Its dose spread is 1.605× against 1.565× for the seated part the CFD ranked, about 2.6% wider. Per flow, port suction moves by −2.8% to +2.1% up to 70 L/min (+5.9% at 100), and the sign flips with flow. That pattern points to the diffuser's flow separation, which steady CFD predicts only to a few percent, rather than a firm effect of the thread. The ranking is unchanged. All 8 cases were independently checked.",
+  "body": [
+   [
+    "list",
+    [
+     "Relative dose (each ÷ its minimum) at 6, 10, 15, 20, 30, 45, 70, 100 L/min. Threaded: 1.61, 1.17, 1.01, 1.00, 1.06, 1.15, 1.35, 1.60. Seated: 1.57, 1.13, 1.00, 1.00, 1.05, 1.14, 1.31, 1.51.",
+     "The thread does change the inflow consistently: a more uniform profile enters the 26 mm mouth at every flow. The suction changes, though, alternate in sign.",
+     "At 45–100 L/min the threaded runs are more unsteady: the level swings 2–6 cm over the last 500 iterations, against at most 2 cm seated. The 100 L/min point does not set the spread; 6 L/min does.",
+     "Practical reading: expect the bench to show the NPT versions within a few percent of the CFD ranking. The threaded A sweep is running (~11:20). Then E and A run on the NPT long-radius elbow."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-29-lrnpt",
   "date": "2026-11-29",
   "time": "06:31",
