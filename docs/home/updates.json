@@ -1,18 +1,36 @@
 [
  {
+  "id": "2026-11-29-vane",
+  "date": "2026-11-29",
+  "time": "12:37",
+  "tag": "Simulation",
+  "title": "First vane result: outlet vanes raise E's handpump head 1.5 cm (preliminary)",
+  "tldr": "On E (NPT print, 1× NPT elbow, 20 L/min) the outlet vanes raise the pump-head level by 1.5 cm and cut port suction 4.6%: the blades block 13.5% of E's 22 mm outlet nozzle. So far they make E's handpump margin worse; 25/30 L/min and the pipe-rig dosing runs finish ~18:40.",
+  "body": [
+   [
+    "list",
+    [
+     "Why it differs from V1: V1's open 26 mm outlet gained from the vanes evening its jet; on E's narrower nozzle the lost area (+0.8 cm of exit velocity head) and blade drag (+0.7 cm) win. Independently checked: no boundary artefact.",
+     "Threaded F on the pipe rig at 20 L/min: −2.9% suction vs the modelled part, the same small effect as E and A.",
+     "Throughput: two cases at once is only ~1.1× one at a time on this PC (16 WSL threads = 8 cores); the schedule already uses the real pace."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-29-npte",
   "date": "2026-11-29",
   "time": "11:23",
   "tag": "Simulation",
-  "title": "On the NPT long-radius elbow, E's head now fills at 26.0 L/min, right at the Afridev's limit; full design × train matrix running, two cases at a time",
-  "tldr": "E (NPT print) on the 1× NPT long-radius elbow, measured at 20/25/30 L/min: head fills at 26.0 L/min and overflows at 28.3, against 27.1 / 29.6 on the press-fit elbow, so there is no margin left at the Afridev's ~26 L/min. The cause is the NPT print's 26 mm mouth, not the elbow: the flatter inflow lowers the diffuser's pressure recovery (independently checked; the cone itself costs only ~0.05 cm). Running now, two cases at a time: the vane test, E on the 1.5× NPT elbow, then every design on every NPT train (Results → Test matrix). Press-fit trains are dropped (not used any more).",
+  "title": "On the NPT elbow, E's head fills at 26.0 L/min: no margin at the Afridev's limit",
+  "tldr": "E (NPT print) on the 1× NPT long-radius elbow fills at 26.0 L/min and overflows at 28.3 (press-fit 27.1 / 29.6). The cause is the print's 26 mm mouth, which lowers the diffuser's pressure recovery; the 1.5× elbow is being checked as the fix.",
   "body": [
    [
     "list",
     [
      "Head level, NPT elbow vs press-fit: +0.6 cm at 20 L/min, +1.3 at 25, +2.2 at 30.",
      "A started with ~2 L/min more margin than E. Its NPT-elbow runs are queued, and the 1.5× NPT elbow should give E its margin back; both answers are due in the next ~day.",
-     "The outlet vanes even out the outlet jet, which is exactly where E lost its margin. The vane test (E NPT + vanes on the 1× NPT elbow) is the first case running.",
+     "Vane test: the first vane result (next update) shows the vanes make E's head worse, not better.",
      "Matrix plan: threaded prints of all six designs on the pipe rig 6–100 L/min (A, E done; F running; C, V1, B queued), the 1× and 1.5× NPT long-radius elbows, then the 1in E-Sig + McMaster elbow and the 3/4in E-Sig + 3/4→1in adapter trains."
     ]
    ]
@@ -23,8 +41,8 @@
   "date": "2026-11-29",
   "time": "09:54",
   "tag": "Simulation",
-  "title": "Threaded NPT print versions checked: A 1.71× vs 1.68× modelled, E 1.61× vs 1.57×; the ranking holds and the bench should see the CFD ranking within a few percent",
-  "tldr": "The 1in NPT print version of A was run on the pipe rig at all 8 flows (6–100 L/min), as E was this morning. A's dose spread is 1.706× against 1.679× for the seated part the CFD ranked (+1.6%); E's was 1.605× vs 1.565× (+2.5%). Both designs show the same small pattern: slightly less suction at 20 L/min and about 6% more at 100 L/min. The thread's open gap makes the flow entering the 26 mm mouth more uniform, which changes how the diffuser separates. The ranking is unchanged: E/F 1.57, threaded E 1.61, C 1.67, A 1.68, threaded A 1.71, V1 1.75. All cases were independently checked.",
+  "title": "Threaded NPT prints checked: E 1.61×, A 1.71× on the pipe rig; ranking holds",
+  "tldr": "The NPT print versions of E and A dose within 2–3% of the modelled parts over 6–100 L/min (E 1.61× vs 1.57×, A 1.71× vs 1.68×). The ranking is unchanged.",
   "body": [
    [
     "list",
@@ -42,8 +60,8 @@
   "date": "2026-11-29",
   "time": "07:23",
   "tag": "Simulation",
-  "title": "Threaded NPT print version of E on the pipe rig: dose spread 1.61× vs 1.57× for the modelled part; small, and E still ranks ahead of A, C and V1",
-  "tldr": "The 1in NPT print version of E (26 mm mouth, screwed into the McMaster elbow hand-tight + 2 turns, open thread gap in front) was run on the pipe rig at all 8 flows, 6–100 L/min. Its dose spread is 1.605× against 1.565× for the seated part the CFD ranked, about 2.5% wider. Per flow, port suction moves by −2.8% to +2.1% up to 70 L/min (+5.9% at 100), and the sign flips with flow. That pattern points to the diffuser's flow separation, which steady CFD predicts only to a few percent, rather than a firm effect of the thread. The ranking is unchanged. All 8 cases were independently checked.",
+  "title": "Threaded NPT print of E: 1.61× vs 1.57× modelled on the pipe rig",
+  "tldr": "The 1in NPT print version of E doses 2.5% less evenly than the modelled part over 6–100 L/min (1.605× vs 1.565×); the per-flow changes flip sign, typical of diffuser separation rather than a firm thread effect.",
   "body": [
    [
     "list",
@@ -61,8 +79,8 @@
   "date": "2026-11-29",
   "time": "06:31",
   "tag": "CAD",
-  "title": "Long-radius elbows with a 1in NPT female port at every bend radius: one Venturi print now fits the pipe rig and the handpump, injector port on the left",
-  "tldr": "New print files: the long-radius reducing elbow with a 1in NPT female port, at 0.75×, 1×, 1.5× and 2× the measured 76 mm bend. The same *_NPT1 Venturis that screw into the pipe rig's McMaster elbow now screw into these. Screw in to the stop: the Venturi's inlet face bottoms on a ledge at the old shoulder plane and the injector port ends on the LEFT, exactly as with the rev3 elbow. The female thread is the Venturi's own helix, so the stop fixes the clock (turned 90° or 180° the parts would clash). All four parts passed an independent check of the exported files: single solid, water path open end to end, walls ≥ 3.9 mm, zero overlap with E and A at the stop.",
+  "title": "NPT-female long-radius elbows (0.75×–2×): one Venturi print fits both rigs",
+  "tldr": "New print files: long-radius elbows with a 1in NPT female port at four bend radii. The NPT Venturi prints screw in to a stop and the injector port ends on the left, as with rev3; all four passed an independent check.",
   "body": [
    [
     "p",
@@ -84,8 +102,8 @@
   "date": "2026-11-29",
   "time": "04:26",
   "tag": "Simulation",
-  "title": "Bend-radius study fully measured: every fill and overflow point now comes from CFD, none extrapolated, and the conclusions hold",
-  "tldr": "Seven more cases at 35–40 L/min measured the points that were extrapolated before (A at all four radii, E at 1.5× and 2×). Every new value landed within 0.2 L/min of its estimate. Head-fill / overflow flow (L/min) at 0.75×, 1×, 1.5×, 2× the measured 76 mm bend — E: 25.6/28.1, 27.0/29.5, 29.3/31.5, 31.4/33.4; A: 27.5/30.3, 28.8/31.4, 31.2/33.6, 33.4/35.6. Against the Afridev's ~26 L/min, A's head never fills at any radius (margin +1.5 to +7.4 L/min). E fills inside the pump range only with the tighter 0.75× bend and has ~1 L/min of margin at the measured radius. All 7 cases were independently checked.",
+  "title": "Bend-radius study fully measured: A safe at every radius, E needs ≥ 76 mm",
+  "tldr": "Every fill and overflow point now comes from CFD. A's head never fills within the Afridev's ~26 L/min at any radius (margin +1.5 to +7.4 L/min); E fills inside the pump range only with the tighter 0.75× bend (press-fit elbow).",
   "body": [
    [
     "p",
@@ -107,8 +125,8 @@
   "date": "2026-11-29",
   "time": "00:29",
   "tag": "Simulation",
-  "title": "Mesh side test complete: refining the whole bend region changes the results by at most 0.19 L/min, so the standard mesh holds",
-  "tldr": "Six extra cases re-meshed the whole elbow bend with fine cells (design E at 0.75×, 1× and 2× the measured 76 mm radius; 20 and 30 L/min) and compared them with the standard mesh. Head level moved by −0.10 to +0.25 cm and port suction by at most 0.4% (about 0.3% in dose). As a flow, the head-fill and overflow points move by at most 0.19 L/min. No ranking changes. Taken conservatively, E's fill on the 76 mm reducer is ~26.9 L/min, still ~0.9 L/min above the Afridev's ~26. A is unaffected (≥1.5 L/min margin). All six cases were independently checked.",
+  "title": "Mesh side test: refining the bend changes fill/overflow by ≤ 0.2 L/min",
+  "tldr": "Re-meshing the whole bend region finely moved the head level by −0.1 to +0.25 cm and port suction by ≤ 0.4%, i.e. ≤ 0.2 L/min on fill/overflow. The standard mesh holds.",
   "body": [
    [
     "list",

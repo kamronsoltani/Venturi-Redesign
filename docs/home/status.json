@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-29 11:37 PST",
+ "updated": "2026-11-29 12:37 PST",
  "today": "2026-11-29",
  "strip": [
   [
    "Current phase",
    "NPT test matrix (3-D)",
-   "Stages 1–3 complete; every design on every NPT train"
+   "Stages 1–3 complete; pipe-rig dosing for all six, handpump trains for the leaders"
   ],
   [
    "Lab PC",
    "Running (2 cases at a time)",
-   "Stream A: E vane test, then E/A on the NPT long-radius elbows. Stream B: threaded prints on the pipe rig"
+   "Stream A: E vane test, then E/A on the NPT long-radius elbows. Stream B: threaded prints on the pipe rig (~1.1× throughput)"
   ],
   [
    "Next result",
@@ -23,7 +23,7 @@
    "NPT prints on the pipe rig and the NPT elbow"
   ]
  ],
- "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), now the full NPT test matrix (every design on every train it will be printed for). Bench tests of the NPT prints start Tue Dec 1 and feed the next iteration.",
+ "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), now the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders). Bench tests of the NPT prints start Tue Dec 1 and feed the next iteration.",
  "requirements": {
   "cols": [
    "Requirement",
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A fills at 28.8 (press-fit). On the NPT elbow E fills at 26.0 (no margin); A, 1.5× elbow and vanes being checked",
+    "A fills at 28.8 (press-fit). NPT elbow: E fills at 26.0 (no margin); vanes make it worse; A and the 1.5× elbow being checked",
     "open"
    ],
    [
@@ -88,7 +88,7 @@
  "findings": [
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× elbow and outlet vanes are being checked as fixes.",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× elbow is being checked as the fix; outlet vanes made E worse (+1.5 cm at 20 L/min, preliminary).",
    "Stage 3 · Handpump"
   ],
   [
@@ -172,7 +172,7 @@
    "active"
   ],
   [
-   "NPT long-radius elbows 1× / 1.5×, all designs",
+   "NPT long-radius elbows: E, A (1×, 1.5×); fill/overflow for the rest",
    "2026-11-29",
    "2026-11-30",
    "active"
@@ -468,7 +468,7 @@
   ],
   [
    "Your decisions",
-   "E vs A for the bench (or both); keep the outlet vanes? (vane test running); 1.5× (~114 mm) elbow practical?"
+   "E vs A for the bench (or both); vanes: first result says drop them for E (final ~18:40); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%, needs a WSL restart)?"
   ]
  ],
  "figures": [
@@ -527,7 +527,7 @@
   "rows": [
    [
     "Pipe rig, threaded NPT print",
-    "straight 1in pipe → McMaster 1in NPT elbow → NPT print screwed in; 6–100 L/min",
+    "straight 1in pipe → McMaster 1in NPT elbow → NPT print screwed in; dosing 6–100 L/min",
     [
      [
       "done 6–100",
@@ -546,7 +546,7 @@
       "done"
      ],
      [
-      "running (0/8)",
+      "running (2/8)",
       "active"
      ],
      [
@@ -557,7 +557,7 @@
    ],
    [
     "Handpump: NPT long-radius elbow 1×",
-    "the printed elbow, 76 mm bend; 6–100 L/min + 25/35 for fill/overflow",
+    "the printed elbow, 76 mm bend; fill/overflow 20–35 L/min (+6/10/15 for the pulse model on E, A)",
     [
      [
       "queued",
@@ -572,7 +572,7 @@
       "planned"
      ],
      [
-      "3/10 flows",
+      "3/7 flows",
       "open"
      ],
      [
@@ -587,57 +587,57 @@
    ],
    [
     "Handpump: NPT long-radius elbow 1.5×",
-    "114 mm bend; fill / overflow flows",
+    "114 mm bend; fill / overflow (E, A only)",
     [
      [
       "queued",
       "planned"
      ],
      [
-      "queued",
-      "planned"
+      "– dropped",
+      "rule"
+     ],
+     [
+      "– dropped",
+      "rule"
      ],
      [
       "queued",
       "planned"
      ],
      [
-      "queued",
-      "planned"
+      "– dropped",
+      "rule"
      ],
      [
-      "queued",
-      "planned"
-     ],
-     [
-      "queued",
-      "planned"
+      "– dropped",
+      "rule"
      ]
     ]
    ],
    [
     "Handpump: 1in E-Sig + McMaster elbow + NPT print",
-    "geometry being built",
+    "geometry being built (E, A, V1)",
     [
      [
       "builder pending",
       "planned"
      ],
      [
-      "builder pending",
-      "planned"
+      "– dropped",
+      "rule"
+     ],
+     [
+      "– dropped",
+      "rule"
      ],
      [
       "builder pending",
       "planned"
      ],
      [
-      "builder pending",
-      "planned"
-     ],
-     [
-      "builder pending",
-      "planned"
+      "– dropped",
+      "rule"
      ],
      [
       "builder pending",
@@ -647,7 +647,7 @@
    ],
    [
     "Handpump: 3/4in E-Sig + 3/4→1in adapter + McMaster + NPT print",
-    "geometry being built",
+    "geometry being built (all six)",
     [
      [
       "builder pending",
@@ -692,7 +692,7 @@
       "rule"
      ],
      [
-      "0/11 cases · running",
+      "1/11 cases · running",
       "active"
      ],
      [
