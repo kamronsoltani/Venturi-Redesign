@@ -1,29 +1,29 @@
 {
- "updated": "2026-11-29 11:23 PST",
+ "updated": "2026-11-29 11:37 PST",
  "today": "2026-11-29",
  "strip": [
   [
    "Current phase",
-   "Stage 3: handpump hardware (3-D)",
-   "Stages 1 and 2 complete; Stage 3 trains and bend study complete"
+   "NPT test matrix (3-D)",
+   "Stages 1–3 complete; every design on every NPT train"
   ],
   [
    "Lab PC",
    "Running (2 cases at a time)",
-   "Vane test + E on the 1.5× NPT elbow, then the full design × train matrix; threaded F/C/V1/B on the pipe rig in parallel"
+   "Stream A: E vane test, then E/A on the NPT long-radius elbows. Stream B: threaded prints on the pipe rig"
   ],
   [
    "Next result",
-   "Vane test (~13:00), E on the 1.5× NPT elbow (~15:00); pipe-rig threaded set complete ~Mon midday",
-   "Nov 29–30"
+   "Vane test (~18:40); E on the 1.5× NPT elbow (~21:00)",
+   "Pipe-rig threaded set: Mon ~09:00"
   ],
   [
    "Bench test",
-   "Winners, when ready",
-   "No fixed date"
+   "From Tue Dec 1",
+   "NPT prints on the pipe rig and the NPT elbow"
   ]
  ],
- "goal": "A Venturi, changed in bore shape only, for the handpump that never overflows and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model). No fixed date: the winners are bench tested when ready and the lab data feeds the next iteration.",
+ "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), now the full NPT test matrix (every design on every train it will be printed for). Bench tests of the NPT prints start Tue Dec 1 and feed the next iteration.",
  "requirements": {
   "cols": [
    "Requirement",
@@ -37,9 +37,9 @@
    [
     "Piped dose spread, 6–100 L/min",
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
-    "1.90× (3-D, its 3/4in train, measured to 100; 2-D 1.86×; 1.3–1.5× on the bench, 6–38)",
-    "1.75× (3-D pipe rig, 6–100)",
-    "1.565× (E = F, 3-D pipe rig, port-side sector)",
+    "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
+    "1.75× (pipe rig)",
+    "E and F 1.57×; NPT prints: E 1.61×, A 1.71×",
     "open"
    ],
    [
@@ -47,23 +47,23 @@
     "Clear suction, outlet full",
     "Yes (bench)",
     "1.05 kPa, outlet marginal",
-    "–",
+    "E/F/A 1.1–1.2 kPa (3-D)",
     "open"
    ],
    [
-    "Handpump overflow (Afridev)",
-    "None within the pump range (to ~26 L/min)",
-    "Overflows at 18.5",
-    "None to 30",
-    "Long-radius reducer: none for A, E, F, V1. 1in E-Sig at 100 spm: A clears; V1 14%, E 28%, F 82% of the cycle",
+    "Handpump: no overflow (Afridev, to ~26 L/min)",
+    "Head stays below the bore top over the pump range",
+    "Overflows at 18.5 L/min",
+    "Fills ~29 L/min (press-fit long-radius)",
+    "A fills at 28.8 (press-fit). On the NPT elbow E fills at 26.0 (no margin); A, 1.5× elbow and vanes being checked",
     "open"
    ],
    [
-    "Handpump dose, 10–20 L/min",
+    "Handpump dose",
     "0.1–1.5 mg/L (ideal 0.3–0.8)",
     "–",
     "0.38–1.32 (bench)",
-    "Model, 30–85 spm (100 spm in brackets). Long-radius: A 0.84–1.14 (1.18), V1 0.70–0.99 (1.02), F 1.00–1.25 (1.76), E 1.01–1.28 (1.34, no fill). 1in E-Sig: A 0.87–1.17 (1.77, no overflow), V1 0.80–1.09 (1.81, overflows), E 1.00–1.43 (2.33, overflows), F 1.01–1.17 to 75 spm (overflows from 85)",
+    "A 0.85–1.19 mg/L at every bend radius (model, 30–100 spm)",
     "open"
    ],
    [
@@ -71,7 +71,7 @@
     "≤ 125 mm",
     "116.5 mm",
     "125 mm",
-    "–",
+    "125 mm",
     "pass"
    ],
    [
@@ -83,170 +83,120 @@
     "rule"
    ]
   ],
-  "note": "Spread = highest ÷ lowest dose on piped flow, with the feed law measured on the bench (chlorine flow ∝ suction^0.73). Current part measured to 100 L/min (2-D and 3-D, no extrapolation); candidates in 2-D and 3-D. Status is for the new design: piped consistency must match or beat the current part, and the handpump must not overflow."
+  "note": "Spread = highest ÷ lowest dose on piped flow, feed law measured on the bench (chlorine flow ∝ suction^0.73). 3-D CFD, measured points only. 'Fills' = flow at which the pump-head level reaches the inlet bore top; the dose jumps there and overflow follows within ~2 L/min."
  },
  "findings": [
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which then recovers less pressure: on the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit). On the pipe rig the same prints dose within 2–3% of the modelled parts (E 1.61× vs 1.57×, A 1.71× vs 1.68×).",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× elbow and outlet vanes are being checked as fixes.",
    "Stage 3 · Handpump"
   ],
   [
    "Bend radius sets the handpump margin.",
-   "The long-radius reducer's bend radius sets how far below the pump spout the Venturi sits, and the head level follows that drop. Fill / overflow (L/min), all measured, at 0.75×, 1×, 1.5×, 2× the measured 76 mm bend: E 25.6/28.1, 27.0/29.5, 29.3/31.5, 31.4/33.4; A 27.5/30.3, 28.8/31.4, 31.2/33.6, 33.4/35.6. A clears the Afridev's ~26 L/min at every radius; E needs at least 1×. Pulse model: A 0.85–1.19 mg/L at every radius.",
+   "A bigger bend drops the Venturi further below the pump spout and the head level follows. Press-fit fill / overflow (L/min) at 0.75×, 1×, 1.5×, 2×: E 25.6/28.1, 27.0/29.5, 29.3/31.5, 31.4/33.4; A 27.5/30.3, 28.8/31.4, 31.2/33.6, 33.4/35.6.",
    "Stage 3 · Handpump"
   ],
   [
-   "Handpump: the dose doubles once the head fills, and overflow follows within ~2 L/min.",
-   "Upgraded pulse model (two-phase priming rule + measured feed law) reproduces the V1 handpump bench within ~25% (model/bench mg/L at the port side: 0.23/0.31, 0.94/0.93, 1.02/1.32). A design whose head never fills over the pump's flow range doses most evenly; V1 stays in that regime up to ~29 L/min.",
+   "Keep the head below the bore top.",
+   "Above the bore top the dose roughly doubles and overflow follows within ~2 L/min; below it air reaches the Venturi and the dose halves (two-phase CFD). The pulse model with the measured feed law reproduces the V1 handpump bench within ~25%.",
    "Stage 3 · Handpump"
   ],
   [
-   "Handpump weak dosing is air, not suction.",
-   "When the pump-head level drops below the inlet bore, air reaches the Venturi and the dose halves (two-phase CFD).",
-   "Stage 3 · Handpump"
-  ],
-  [
-   "Stage 2 complete: E and F (13 mm throats) tie at ~1.6× on the pipe rig.",
-   "Pipe rig (straight 1\" pipe → 1\" NPT elbow), 3-D, port side, 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (port-side ±15° sector, re-scored 11-28) (current part 1.90× in 3-D on its own 3/4in train, measured to 100). E is limited by its 6 L/min end, F by its 100 L/min end. F is more sensitive to port clocking (17% inside/outside of the bend vs E 11%); F's 20 mm outlet keeps the outlet fuller at 6 L/min. Stage 3 (handpump) decides.",
+   "E and F are the flattest on piped flow.",
+   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose within 2–3%: E 1.61×, A 1.71×. Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
    "Stage 2 · Pipe rig"
   ],
   [
-   "Stage 1 converged: 13–13.5 mm throat with a 20–22 mm outlet nozzle.",
-   "Round 3 tried every remaining bore freedom one at a time (diffuser 3/5/6°, 15° inlet cone, throat 8/22 mm, port 3.5 mm down): nothing beats its base by more than 1%. The best two both move the port slightly upstream. On the pipe rig the elbow tips the optimum to 13 mm (E, 1.60×).",
+   "The bore shape has converged.",
+   "A 13–13.5 mm throat with a 20–22 mm outlet nozzle; round 3 tried every remaining freedom (diffuser angle, inlet cone, throat length, port position) and nothing beat its base by more than 1%. The optimum is broad, so print tolerances matter little.",
    "Stage 1 · 2-D shapes"
   ],
   [
-   "Round 1: 13.5–14 mm throats with a 20–23 mm outlet are all within 1.64–1.76×.",
-   "Best that keeps the outlet full at 6 L/min: 13.5 mm throat, 20 mm outlet, 1.64× over 6–100 L/min (the best a fixed bore can do is 1.62×). The optimum is broad, so print tolerances matter little. Wider (15–16 mm) and narrower (12.5 mm) throats are worse.",
-   "Stage 1 · 2-D shapes"
-  ],
-  [
-   "Best fixed shape: about a 13 mm throat.",
-   "With n = 0.73 the flattest Venturi spans 6–100 L/min at about 1.6×. In the 1\" V-layout that's a throat of about 13–13.5 mm. Large throats (V2, V3) are worse, not better.",
-   "Stage 1 · 2-D shapes"
-  ],
-  [
-   "Current part measured to 100 L/min: 1.90× spread in 3-D (1.86× in 2-D); its throat is 5.6 kPa from vapour at 100 L/min.",
-   "2-D (straight pipe) runs of the current part to 120 L/min: dose spread 6–100 L/min = 1.86× (lowest at 20, highest at 100). The minimum wall pressure is −98.7 kPa gauge at 100 L/min (vapour limit) and impossible at 120, so the current part cannot really run at 100 L/min without cavitating. (11-28, 3-D on its own train: minimum −93.1 kPa gauge at 100 L/min, vapour at ~103 L/min — marginal.) The new candidates stay at −60 to −78 kPa at 100 L/min in 2-D (13.5 mm −60 to −66, 13 mm −71 to −78) and spread 1.63–1.70×.",
+   "The current part: consistent to ~40 L/min, overflows at 18.5.",
+   "Piped 1.3–1.5× on the bench (6–38 L/min), reproduced by CFD; above ~40 L/min its dose climbs (1.90× to 100) and its throat is ~5 kPa from vapour at 100 L/min. On the handpump it overflows at 18.5 L/min.",
    "Current part"
   ],
   [
-   "The current part is consistent on piped flow; its problem is overflow.",
-   "Measured 1.3–1.5× from 6 to 38 L/min, and the CFD + feed law reproduces that. It overflows the Afridev at 18.5 L/min.",
-   "Current part"
-  ],
-  [
-   "The feed law is now measured.",
-   "The current part's pipe-flow bench curves fit chlorine flow ∝ suction^0.73 (within 5%). Neither the viscous (n = 1) nor the orifice (n = 0.5) assumption fits.",
+   "Feed law and mesh are checked.",
+   "Bench pipe-flow curves fit chlorine flow ∝ suction^0.73 (within 5%). Refining the bend region moves fill/overflow ≤ 0.2 L/min; every result is independently checked by a second agent.",
    "Method & bench"
   ]
  ],
  "gantt": [
   [
-   "2-D Venturi studies (54 runs)",
+   "Early 2-D + 3-D studies, threaded CAD",
    "2026-11-12",
-   "2026-11-17",
-   "done"
-  ],
-  [
-   "3-D assemblies, 11 trains",
-   "2026-11-17",
-   "2026-11-19",
-   "done"
-  ],
-  [
-   "Mesh alignment fix",
-   "2026-11-19",
-   "2026-11-22",
-   "done"
-  ],
-  [
-   "Threaded CAD (rev2 → rev3)",
-   "2026-11-22",
    "2026-11-24",
    "done"
   ],
   [
-   "Handpump bench test, V1",
-   "2026-11-23",
-   "2026-11-23",
-   "done"
-  ],
-  [
-   "Two-phase handpump baseline",
+   "Handpump bench (V1) + two-phase baseline",
    "2026-11-23",
    "2026-11-24",
    "done"
   ],
   [
-   "Feed law fitted to pipe bench data",
+   "Stage 1: Venturi shape (2-D, 3 rounds)",
    "2026-11-25",
-   "2026-11-25",
+   "2026-11-27",
    "done"
   ],
   [
-   "Stage 1: 2-D rounds 1–2 (210 cases)",
-   "2026-11-25",
-   "2026-11-26",
-   "done"
-  ],
-  [
-   "3-D long-radius A, B (early look)",
-   "2026-11-26",
-   "2026-11-26",
-   "done"
-  ],
-  [
-   "Stage 1: 2-D round 3",
+   "Stage 2: pipe rig 3-D, 6–100 L/min",
    "2026-11-26",
    "2026-11-27",
    "done"
   ],
   [
-   "Stage 2: pipe rig 3-D, A E V1 C F, 6–100 L/min",
-   "2026-11-26",
+   "Stage 3: handpump trains + pulse model + bend radius",
    "2026-11-27",
+   "2026-11-29",
    "done"
   ],
   [
-   "Stage 3: handpump hardware + pulse model",
-   "2026-11-27",
-   "2026-11-28",
-   "done"
-  ],
-  [
-   "Stage 3: elbow bend-radius study",
+   "NPT prints + NPT long-radius elbows (CAD + CFD check)",
    "2026-11-28",
    "2026-11-29",
    "done"
   ],
   [
-   "Check: threaded NPT print versions (pipe rig)",
-   "2026-11-29",
-   "2026-11-29",
-   "done"
-  ],
-  [
-   "CAD: NPT long-radius elbows (all radii)",
-   "2026-11-29",
-   "2026-11-29",
-   "done"
-  ],
-  [
-   "Check: NPT long-radius elbow (CFD, E + A)",
+   "Vane test (E) + E on the 1.5× NPT elbow",
    "2026-11-29",
    "2026-11-29",
    "active"
   ],
   [
-   "Winners: CAD + bench sheet",
+   "Pipe rig: threaded prints, all six, 6–100",
    "2026-11-29",
    "2026-11-30",
+   "active"
+  ],
+  [
+   "NPT long-radius elbows 1× / 1.5×, all designs",
+   "2026-11-29",
+   "2026-11-30",
+   "active"
+  ],
+  [
+   "Adapter trains: 3/4in E-Sig + adapter; 1in E-Sig",
+   "2026-11-30",
+   "2026-12-01",
    "planned"
   ],
   [
-   "Bench test (user), then iterate on lab data",
+   "Max flow (to the cavitation limit)",
+   "2026-12-01",
+   "2026-12-01",
+   "planned"
+  ],
+  [
+   "3/4in overflow study",
+   "2026-12-01",
+   "2026-12-02",
+   "planned"
+  ],
+  [
+   "Bench tests (user), compare + iterate",
    "2026-12-01",
    "2026-12-05",
    "planned"
@@ -254,76 +204,56 @@
  ],
  "actions_lab": [
   [
-   "Stage 1: 2-D Venturi alone, rounds 1-2 (210 cases)",
-   "Nov 26",
-   "done"
-  ],
-  [
-   "Stage 1: round 3 (diffuser angle, inlet cone, throat length, port position)",
-   "Nov 27 AM",
-   "done"
-  ],
-  [
-   "Stage 2: pipe rig 3-D (1in pipe + 1in NPT elbow), A, E, V1, C, F, 6-100 L/min",
-   "Nov 27",
-   "done"
-  ],
-  [
-   "Current part to 100 L/min (2-D now; 3-D on its own 3/4in train after Stage 3)",
-   "Nov 27",
-   "done"
-  ],
-  [
-   "Stage 3: handpump trains (long-radius, 1in E-Sig + NPT elbow, current 3/4in) + pulse model",
-   "after Stage 2",
-   "done"
-  ],
-  [
-   "Stage 3: long-radius elbow bend-radius study (parametric elbow)",
-   "Nov 28-29",
-   "done"
-  ],
-  [
-   "Threaded NPT print versions of E and A on the pipe rig (does the thread change the dose?)",
+   "NPT prints + NPT-female long-radius elbows (0.75×–2×), one print fits both rigs",
    "Nov 29",
    "done"
   ],
   [
-   "1in NPT long-radius elbows, 0.75×–2× radius, same clock as rev3",
-   "Nov 29",
-   "done"
-  ],
-  [
-   "CFD: E and A on the NPT long-radius elbow (fill / overflow vs the press-fit part)",
-   "Nov 29",
+   "Vane test on E: NPT elbow fill/overflow + pipe-rig dosing",
+   "Nov 29 ~18:40",
    "active"
   ],
   [
-   "Pick winners, CAD, bench sheet; then handpump-specific variant",
-   "after Stage 3",
+   "E on the 1.5× NPT elbow",
+   "Nov 29 ~21:00",
+   "active"
+  ],
+  [
+   "Threaded prints of all six on the pipe rig, 6–100 L/min",
+   "Nov 30 ~09:00",
+   "active"
+  ],
+  [
+   "NPT elbow fill/overflow: A, F, C, V1, B; A on the 1.5×",
+   "Nov 30 ~14:00",
+   "active"
+  ],
+  [
+   "Adapter trains (3/4in E-Sig + 3/4→1in adapter; 1in E-Sig), NPT prints",
+   "Dec 1 ~05:00",
+   "planned"
+  ],
+  [
+   "Max flow per design; 3/4in overflow study",
+   "Dec 1–2",
    "planned"
   ]
  ],
  "actions_bench": [
   [
+   "Pipe rig: NPT prints of E and A, dose (or port suction) at 6–100 L/min",
+   "From Dec 1",
+   "planned"
+  ],
+  [
+   "Handpump: fill / overflow flow on the NPT long-radius elbow, E vs A; vanes on vs off",
+   "From Dec 1",
+   "planned"
+  ],
+  [
    "Needle-valve test: bleach flow at 5 / 10 / 20 / 40 cm suction",
-   "Nov 30",
+   "From Dec 1",
    "planned"
-  ],
-  [
-   "Pipe rig: dose + port suction at 6–100 L/min",
-   "Nov 30",
-   "planned"
-  ],
-  [
-   "Print and test the top two designs",
-   "Dec 4",
-   "planned"
-  ],
-  [
-   "Reprint long-radius elbow from rev3",
-   "Nov 24",
-   "done"
   ]
  ],
  "bench": {

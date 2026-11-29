@@ -154,9 +154,9 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
   <div class="latest" id="latest"></div>
   <div class="grid2">
     <div class="panel"><h2>Piped flow: dose consistency <a class="r" href="#results/stage2">Pipe-rig results →</a></h2><div class="pb"><div id="o1"></div>
-      <p class="note">Relative dose (each design ÷ its own minimum), 3-D CFD on the pipe rig; flatter is better.</p></div></div>
+      <p class="note">Relative dose (each design ÷ its own minimum), 3-D CFD on the pipe rig; flatter is better. Light lines: the NPT print versions (screwed in, 26 mm mouth).</p></div></div>
     <div class="panel"><h2>Handpump: water level vs overflow <a class="r" href="#results/stage3">Handpump results →</a></h2><div class="pb"><div id="o2"></div>
-      <p class="note">Level at the pump spout on the 1" long-radius reducer; the Afridev overflows above +5.8 cm.</p></div></div>
+      <p class="note">Level at the pump spout on the 1" long-radius elbow (press-fit; light line: E as an NPT print on the NPT elbow). Above the bore top the dose jumps; above +5.8 cm the Afridev overflows.</p></div></div>
   </div>
   <div class="panel" style="margin-top:16px"><h2>Requirements <small>targets vs the current part, V1 and the best design so far</small></h2><div class="pb"><div class="tw"><table id="req"></table></div><p class="note" id="reqNote"></p></div></div>
   <div class="panel"><h2>Key findings <small>by area</small></h2><div class="pb" id="find"></div></div>
@@ -229,7 +229,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const CLR={"Current part":"#24292f","E":"#7a3fb0","A":"#cf222e","F":"#1a7f37","C":"#b8860b","V1":"#0b5cad","V1 (older lr run)":"#6ea8de","V2":"#d55e00","V3":"#2da44e","V4":"#bf8700","V12":"#a371f7","V11t":"#e7298a","V10":"#8c564b"};
+const CLR={"Current part":"#24292f","E":"#7a3fb0","A":"#cf222e","E (NPT print)":"#c297ff","A (NPT print)":"#ff8f8f","F":"#1a7f37","C":"#b8860b","V1":"#0b5cad","V1 (older lr run)":"#6ea8de","V2":"#d55e00","V3":"#2da44e","V4":"#bf8700","V12":"#a371f7","V11t":"#e7298a","V10":"#8c564b"};
 const OLD=["V1 (older lr run)","V2","V3","V4","V12","V11t","V10"];
 const RCATS=[["matrix","Test matrix"],["stage3","Stage 3 · Handpump"],["stage2","Stage 2 · Pipe rig"],["stage1","Stage 1 · 2-D shapes"],["bench","Bench & model check"],["designs","Designs & bore profiles"]];
 const LBL={done:"Done",active:"In progress",planned:"Planned",open:"Open",pass:"Pass",fail:"Not met",rule:"Rule"};
@@ -326,7 +326,7 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
     series:ser("dose",names),hl:[{y:2.67,t:"limit for 0.3–0.8 mg/L",c:"#cf222e"}]});
   const lvlOpt=(id,names)=>({id,aria:"Water level vs flow",x:[0,40],xt:[0,10,20,30,40],y:[-25,30],yt:[-20,-10,0,10,20,30],xl:"flow, L/min",yl:"level above spout centre, cm",unit:" cm",
     series:ser("level",names).map(s=>({...s,pts:s.pts.filter(p=>p[0]<=40)})),bands:[[2.2,5.8,"rgba(26,127,55,.16)"]],hl:[{y:5.8,t:"overflow +5.8 cm",c:"#cf222e",dash:"0"},{y:2.2,t:"bore top +2.2 cm",c:"#9a6700",below:1}]});
-  const CAND=["Current part","V1","E","A","F"];
+  const CAND=["Current part","V1","E","A","F","E (NPT print)","A (NPT print)"];
   chart($("o1"),{...doseOpt("o1",CAND),x:[6,100],xt:[6,10,20,30,45,70,100],y:[1,2.8],yt:[1,1.5,2,2.5]});
   chart($("o2"),lvlOpt("o2",CAND));
   chart($("r1"),{...doseOpt("r1"),x:[6,100],xt:[6,10,20,30,45,70,100],y:[1,2.8],yt:[1,1.5,2,2.5],hide:OLD});
