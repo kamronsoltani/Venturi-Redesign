@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 19:55 PST",
+ "updated": "2026-11-28 22:54 PST",
  "today": "2026-11-28",
  "strip": [
   [
@@ -15,7 +15,7 @@
   [
    "Next result",
    "Bend-region mesh test (~00:00), then bend phase b: measured 35/40 L/min points",
-   "Nov 29, ~00:00 / ~04:00"
+   "Nov 29, ~00:30 / ~04:30"
   ],
   [
    "Bench test",
@@ -234,7 +234,7 @@
   [
    "Current part to 100 L/min (2-D now; 3-D on its own 3/4in train after Stage 3)",
    "Nov 27",
-   "active"
+   "done"
   ],
   [
    "Stage 3: handpump trains (long-radius, 1in E-Sig + NPT elbow, current 3/4in) + pulse model",
