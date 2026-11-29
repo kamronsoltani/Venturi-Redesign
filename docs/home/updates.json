@@ -2,7 +2,7 @@
  {
   "id": "2026-11-29-bendb",
   "date": "2026-11-29",
-  "time": "04:28",
+  "time": "04:26",
   "tag": "Simulation",
   "title": "Bend-radius study fully measured: every fill and overflow point now comes from CFD, none extrapolated, and the conclusions hold",
   "tldr": "Seven more cases at 35–40 L/min measured the points that were extrapolated before (A at all four radii, E at 1.5× and 2×). Every new value landed within 0.2 L/min of its estimate. Head-fill / overflow flow (L/min) at 0.75×, 1×, 1.5×, 2× the measured 76 mm bend — E: 25.6/28.1, 27.0/29.5, 29.3/31.5, 31.4/33.4; A: 27.5/30.3, 28.8/31.4, 31.2/33.6, 33.4/35.6. Against the Afridev's ~26 L/min, A's head never fills at any radius (margin +1.5 to +7.4 L/min). E fills inside the pump range only with the tighter 0.75× bend and has ~1 L/min of margin at the measured radius. All 7 cases were independently checked.",
