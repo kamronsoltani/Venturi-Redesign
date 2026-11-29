@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 18:58 PST",
+ "updated": "2026-11-28 19:55 PST",
  "today": "2026-11-28",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running",
-   "Mesh side test: whole bend refined, E at 0.75x / 1x / 2x radius"
+   "Mesh side test (E, refined bend), then bend phase b (A all radii + E 1.5x/2x at 35-40 L/min)"
   ],
   [
    "Next result",
-   "Bend-region mesh side test (E, 6 cases)",
-   "Nov 28, ~23:00"
+   "Bend-region mesh test (~00:00), then bend phase b: measured 35/40 L/min points",
+   "Nov 29, ~00:00 / ~04:00"
   ],
   [
    "Bench test",
@@ -194,13 +194,13 @@
    "Stage 3: handpump hardware + pulse model",
    "2026-11-27",
    "2026-11-28",
-   "active"
+   "done"
   ],
   [
    "Stage 3: elbow bend-radius study",
    "2026-11-28",
    "2026-11-29",
-   "planned"
+   "active"
   ],
   [
    "Winners: CAD + bench sheet",
@@ -239,12 +239,12 @@
   [
    "Stage 3: handpump trains (long-radius, 1in E-Sig + NPT elbow, current 3/4in) + pulse model",
    "after Stage 2",
-   "active"
+   "done"
   ],
   [
    "Stage 3: long-radius elbow bend-radius study (parametric elbow)",
-   "after Stage 2",
-   "planned"
+   "Nov 28-29",
+   "active"
   ],
   [
    "Pick winners, CAD, bench sheet; then handpump-specific variant",
