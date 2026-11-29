@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-11-29-box",
+  "date": "2026-11-29",
+  "time": "00:35",
+  "tag": "Simulation",
+  "title": "Mesh side test complete: refining the whole bend region changes the results by at most 0.19 L/min, so the standard mesh holds",
+  "tldr": "Six extra cases re-meshed the whole elbow bend with fine cells (design E at 0.75×, 1× and 2× the measured 76 mm radius; 20 and 30 L/min) and compared them with the standard mesh. Head level moved by −0.10 to +0.25 cm and port suction by at most 0.4% (about 0.3% in dose). As a flow, the head-fill and overflow points move by at most 0.19 L/min. No ranking changes. Taken conservatively, E's fill on the 76 mm reducer is ~26.9 L/min, still ~0.9 L/min above the Afridev's ~26. A is unaffected (≥1.5 L/min margin). All six cases were independently checked.",
+  "body": [
+   [
+    "list",
+    [
+     "Box minus standard, level / port suction: 0.75× −0.03 cm / +0.10% (20 L/min), −0.10 cm / +0.16% (30); 1× +0.11 / −0.33%, +0.19 / −0.31%; 2× +0.12 / −0.37%, +0.25 / −0.40%.",
+     "Fine-mesh cell counts: 1.41 M, 1.71 M and 2.82 M (standard 0.98–1.25 M). All converged: 2000 iterations, mass balance within 0.2%, level drift under 0.03 cm.",
+     "The shift is small but consistent at ≥1× (the head reads slightly higher on the fine mesh), so fill/overflow flows are quoted conservatively 0.1–0.2 L/min lower.",
+     "Running now: bend phase b measures the points that were extrapolated beyond 30 L/min (A at 35 L/min at all four radii and 40 L/min at 2×; E at 35 L/min at 1.5× and 2×), done ~04:30."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-28-bendA",
   "date": "2026-11-28",
   "time": "18:13",

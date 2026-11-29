@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 22:54 PST",
- "today": "2026-11-28",
+ "updated": "2026-11-29 00:35 PST",
+ "today": "2026-11-29",
  "strip": [
   [
    "Current phase",
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running",
-   "Mesh side test (E, refined bend), then bend phase b (A all radii + E 1.5x/2x at 35-40 L/min)"
+   "Bend phase b: A at all radii + E 1.5x/2x at 35-40 L/min (mesh side test done)"
   ],
   [
    "Next result",
-   "Bend-region mesh test (~00:00), then bend phase b: measured 35/40 L/min points",
-   "Nov 29, ~00:30 / ~04:30"
+   "Bend phase b: measured 35/40 L/min fill/overflow points",
+   "Nov 29, ~04:30"
   ],
   [
    "Bench test",
