@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 07:55 PST",
+ "updated": "2026-11-29 09:54 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -10,11 +10,11 @@
   [
    "Lab PC",
    "Running",
-   "Check: the threaded 1in NPT rig versions of E and A on the pipe rig (26 mm mouth, screwed in) vs the modelled parts, 6-100 L/min"
+   "E and A on the 1in NPT long-radius elbow (handpump fill / overflow vs the press-fit part)"
   ],
   [
    "Next result",
-   "Threaded NPT A vs seated A on the pipe rig (~10:00), then E + A on the NPT long-radius elbow",
+   "Does the NPT long-radius elbow change fill / overflow? (~13:30)",
    "Nov 29"
   ],
   [
@@ -220,7 +220,7 @@
    "Check: threaded NPT print versions (pipe rig)",
    "2026-11-29",
    "2026-11-29",
-   "active"
+   "done"
   ],
   [
    "CAD: NPT long-radius elbows (all radii)",
@@ -232,7 +232,7 @@
    "Check: NPT long-radius elbow (CFD, E + A)",
    "2026-11-29",
    "2026-11-29",
-   "planned"
+   "active"
   ],
   [
    "Winners: CAD + bench sheet",
@@ -281,7 +281,7 @@
   [
    "Threaded NPT print versions of E and A on the pipe rig (does the thread change the dose?)",
    "Nov 29",
-   "active"
+   "done"
   ],
   [
    "1in NPT long-radius elbows, 0.75×–2× radius, same clock as rev3",
@@ -291,7 +291,7 @@
   [
    "CFD: E and A on the NPT long-radius elbow (fill / overflow vs the press-fit part)",
    "Nov 29",
-   "planned"
+   "active"
   ],
   [
    "Pick winners, CAD, bench sheet; then handpump-specific variant",
@@ -525,7 +525,7 @@
   ],
   [
    "Running now",
-   "Threaded NPT print version of A on the pipe rig (~10:00); E done: 1.61× vs 1.57× seated. Then E and A on the NPT long-radius elbow."
+   "E and A on the 1in NPT long-radius elbow (fill / overflow), ~13:30. Threaded NPT prints on the pipe rig: E 1.61× (vs 1.57), A 1.71× (vs 1.68); ranking holds."
   ],
   [
    "Print files",

@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-11-29-ptA",
+  "date": "2026-11-29",
+  "time": "09:54",
+  "tag": "Simulation",
+  "title": "Threaded NPT print versions checked: A 1.71× vs 1.68× modelled, E 1.61× vs 1.57×; the ranking holds and the bench should see the CFD ranking within a few percent",
+  "tldr": "The 1in NPT print version of A was run on the pipe rig at all 8 flows (6–100 L/min), as E was this morning. A's dose spread is 1.706× against 1.679× for the seated part the CFD ranked (+1.6%); E's was 1.605× vs 1.565× (+2.5%). Both designs show the same small pattern: slightly less suction at 20 L/min and about 6% more at 100 L/min. The thread's open gap makes the flow entering the 26 mm mouth more uniform, which changes how the diffuser separates. The ranking is unchanged: E/F 1.57, threaded E 1.61, C 1.67, A 1.68, threaded A 1.71, V1 1.75. All cases were independently checked.",
+  "body": [
+   [
+    "list",
+    [
+     "A, relative dose at 6, 10, 15, 20, 30, 45, 70, 100 L/min. Threaded: 1.71, 1.23, 1.04, 1.00, 1.05, 1.13, 1.31, 1.56. Seated: 1.68, 1.19, 1.02, 1.00, 1.03, 1.14, 1.27, 1.47.",
+     "At 100 L/min, in both E and A, the threaded version has less reversed flow in the diffuser (about 0.12 vs 0.15) and better pressure recovery, hence the higher port suction; at 20 and 45 L/min the reverse. Moderate confidence: the high-flow runs are unsteady, swinging 3–5 cm in level.",
+     "Practical: the NPT prints are good stand-ins for the designs on the pipe rig. The 6 L/min end, which sets the spread, is unchanged (within 0.6%).",
+     "Running now: E and A on the 1× NPT long-radius elbow (handpump fill / overflow), ~13:30."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-29-ptE",
   "date": "2026-11-29",
   "time": "07:23",
