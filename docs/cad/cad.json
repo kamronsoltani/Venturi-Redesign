@@ -1,18 +1,20 @@
 {
  "groups": [
-  "Pipe-rig Venturis, 1in NPT male (A / B / C / E / F / V1, 2026-11-28)",
-  "Test-rig adapters, 3/4in NPT female to 1in male (2026-11-28)",
+  "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
+  "Test-rig adapters, 3/4in NPT female to 1in male",
+  "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
+  "Long-radius elbows, earlier versions (rev3 straight thread; original press-fit)",
   "Flat-dose candidates A / B / C / E / F (drafts, 2026-11-26)",
   "Threaded set, rev3 (current print files)",
+  "Upstream fittings: E-Sig reducers, McMaster 1in elbow, 3/4in elbow",
   "Venturi set V1–V4, unthreaded",
-  "Reducers and elbows",
   "Prototypes A and B",
   "Prototype C, integrated elbow",
   "Current part"
  ],
  "items": [
   {
-   "group": "Test-rig adapters, 3/4in NPT female to 1in male (2026-11-28)",
+   "group": "Test-rig adapters, 3/4in NPT female to 1in male",
    "name": "3/4in NPT female to 1in BSPT (R1) male (hex 36 mm, 36.3 mm long, 25.4 mm bore)",
    "file": "Adapter_3-4NPT_F_to_1BSPT_M.step",
    "path": "docs/cad/rig/Adapter_3-4NPT_F_to_1BSPT_M.step",
@@ -21,7 +23,7 @@
    "kb": 1036
   },
   {
-   "group": "Test-rig adapters, 3/4in NPT female to 1in male (2026-11-28)",
+   "group": "Test-rig adapters, 3/4in NPT female to 1in male",
    "name": "3/4in NPT female to 1in NPT male (hex 36 mm, 36.8 mm long, 25.4 mm bore)",
    "file": "Adapter_3-4NPT_F_to_1NPT_M.step",
    "path": "docs/cad/rig/Adapter_3-4NPT_F_to_1NPT_M.step",
@@ -30,7 +32,7 @@
    "kb": 1079
   },
   {
-   "group": "Pipe-rig Venturis, 1in NPT male (A / B / C / E / F / V1, 2026-11-28)",
+   "group": "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
    "name": "A (NPT): 13.5 mm throat, 22 mm outlet nozzle, port 9 mm higher; 1in NPT male 15 mm, 26 mm mouth for the first 4.5-7 mm",
    "file": "TuriTap_HP_A_t13.5_n22_portUp_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1.step",
@@ -39,7 +41,7 @@
    "kb": 1248
   },
   {
-   "group": "Pipe-rig Venturis, 1in NPT male (A / B / C / E / F / V1, 2026-11-28)",
+   "group": "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
    "name": "B (NPT): 14 mm throat, 22 mm outlet nozzle, port 10 mm lower; 1in NPT male 15 mm, 26 mm mouth for the first 4.5-7 mm",
    "file": "TuriTap_HP_B_t14_n22_portDown_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_B_t14_n22_portDown_NPT1.step",
@@ -48,7 +50,7 @@
    "kb": 1394
   },
   {
-   "group": "Pipe-rig Venturis, 1in NPT male (A / B / C / E / F / V1, 2026-11-28)",
+   "group": "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
    "name": "C (NPT): 13.5 mm throat, 20 mm outlet nozzle, V1 port position; 1in NPT male 15 mm, 26 mm mouth for the first 4.5-7 mm",
    "file": "TuriTap_HP_C_t13.5_n20_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_C_t13.5_n20_NPT1.step",
@@ -57,7 +59,7 @@
    "kb": 1371
   },
   {
-   "group": "Pipe-rig Venturis, 1in NPT male (A / B / C / E / F / V1, 2026-11-28)",
+   "group": "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
    "name": "E (NPT): 13 mm throat, 22 mm outlet nozzle, port 9 mm higher; 1in NPT male 15 mm, 26 mm mouth for the first 4.5-7 mm",
    "file": "TuriTap_HP_E_t13_n22_portUp_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_E_t13_n22_portUp_NPT1.step",
@@ -66,7 +68,7 @@
    "kb": 1255
   },
   {
-   "group": "Pipe-rig Venturis, 1in NPT male (A / B / C / E / F / V1, 2026-11-28)",
+   "group": "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
    "name": "F (NPT): 13 mm throat, 20 mm outlet nozzle, V1 port position; 1in NPT male 15 mm, 26 mm mouth for the first 4.5-7 mm",
    "file": "TuriTap_HP_F_t13_n20_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_F_t13_n20_NPT1.step",
@@ -75,7 +77,7 @@
    "kb": 1239
   },
   {
-   "group": "Pipe-rig Venturis, 1in NPT male (A / B / C / E / F / V1, 2026-11-28)",
+   "group": "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
    "name": "V1 (NPT): reference: 14 mm throat, 26 mm open outlet; 1in NPT male 15 mm, 26 mm mouth for the first 4.5-7 mm",
    "file": "TuriTap_HP_V1_throat14_exit26_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_V1_throat14_exit26_NPT1.step",
@@ -165,8 +167,8 @@
    "kb": 1212
   },
   {
-   "group": "Threaded set, rev3 (current print files)",
-   "name": "TuriTap_LongRadius_reducer_1in_threaded_port",
+   "group": "Long-radius elbows, earlier versions (rev3 straight thread; original press-fit)",
+   "name": "Long-radius elbow, rev3: straight-thread port + 41 mm collar stop (fits the *_threaded Venturis)",
    "file": "TuriTap_LongRadius_reducer_1in_threaded_port.step",
    "path": "docs/cad/threaded_rev3/TuriTap_LongRadius_reducer_1in_threaded_port.step",
    "step": "cad/threaded_rev3/TuriTap_LongRadius_reducer_1in_threaded_port.step",
@@ -175,7 +177,7 @@
   },
   {
    "group": "Threaded set, rev3 (current print files)",
-   "name": "assembly_elbow_V2_threaded",
+   "name": "Assembly: rev3 elbow + V2 (threaded)",
    "file": "assembly_elbow_V2_threaded.step",
    "path": "docs/cad/threaded_rev3/assembly_elbow_V2_threaded.step",
    "step": "cad/threaded_rev3/assembly_elbow_V2_threaded.step",
@@ -219,7 +221,7 @@
    "kb": 677
   },
   {
-   "group": "Reducers and elbows",
+   "group": "Upstream fittings: E-Sig reducers, McMaster 1in elbow, 3/4in elbow",
    "name": "ESig_reducer_1in_NPT_male",
    "file": "ESig_reducer_1in_NPT_male.step",
    "path": "geometry/upstream/ESig_reducer_1in_NPT_male.step",
@@ -228,7 +230,7 @@
    "kb": 1320
   },
   {
-   "group": "Reducers and elbows",
+   "group": "Upstream fittings: E-Sig reducers, McMaster 1in elbow, 3/4in elbow",
    "name": "ESig_reducer_3-4in_NPT_male",
    "file": "ESig_reducer_3-4in_NPT_male.step",
    "path": "geometry/upstream/ESig_reducer_3-4in_NPT_male.step",
@@ -237,7 +239,7 @@
    "kb": 2461
   },
   {
-   "group": "Reducers and elbows",
+   "group": "Upstream fittings: E-Sig reducers, McMaster 1in elbow, 3/4in elbow",
    "name": "Elbow_1in_NPT_McMaster_4880K464",
    "file": "Elbow_1in_NPT_McMaster_4880K464.step",
    "path": "geometry/upstream/Elbow_1in_NPT_McMaster_4880K464.step",
@@ -246,7 +248,7 @@
    "kb": 2025
   },
   {
-   "group": "Reducers and elbows",
+   "group": "Upstream fittings: E-Sig reducers, McMaster 1in elbow, 3/4in elbow",
    "name": "Elbow_3-4in_NPT_threaded_inch_units",
    "file": "Elbow_3-4in_NPT_threaded_inch_units.step",
    "path": "geometry/upstream/Elbow_3-4in_NPT_threaded_inch_units.step",
@@ -255,8 +257,8 @@
    "kb": 723
   },
   {
-   "group": "Reducers and elbows",
-   "name": "LongRadius_reducer_1in_NPT_female",
+   "group": "Long-radius elbows, earlier versions (rev3 straight thread; original press-fit)",
+   "name": "Long-radius elbow, original SolidWorks part (press-fit port)",
    "file": "LongRadius_reducer_1in_NPT_female.step",
    "path": "geometry/upstream/LongRadius_reducer_1in_NPT_female.step",
    "step": "cad/step/geometry/upstream/LongRadius_reducer_1in_NPT_female.step",
@@ -388,6 +390,92 @@
    "step": "cad/step/reference/1-2_Venturi_current_part_v2_reupload.step",
    "stl": "preview/reference__1-2_Venturi_current_part_v2_reupload.stl",
    "kb": 1158
+  },
+  {
+   "group": "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
+   "name": "Long-radius elbow, 1in NPT female, 0.75× bend (57 mm radius): Venturi face 54 mm below the spout axis; port ends LEFT",
+   "file": "TuriTap_LongRadius_reducer_1in_NPT_female_R57_0.75x.step",
+   "path": "docs/cad/lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R57_0.75x.step",
+   "step": "cad/lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R57_0.75x.step",
+   "stl": "lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R57_0.75x.stl",
+   "kb": 756
+  },
+  {
+   "group": "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
+   "name": "Long-radius elbow, 1in NPT female, 1× bend (76 mm, as measured): Venturi face 72 mm below the spout axis; port ends LEFT",
+   "file": "TuriTap_LongRadius_reducer_1in_NPT_female_R76_1x.step",
+   "path": "docs/cad/lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R76_1x.step",
+   "step": "cad/lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R76_1x.step",
+   "stl": "lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R76_1x.stl",
+   "kb": 728
+  },
+  {
+   "group": "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
+   "name": "Long-radius elbow, 1in NPT female, 1.5× bend (114 mm radius): Venturi face 108 mm below the spout axis; port ends LEFT",
+   "file": "TuriTap_LongRadius_reducer_1in_NPT_female_R114_1.5x.step",
+   "path": "docs/cad/lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R114_1.5x.step",
+   "step": "cad/lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R114_1.5x.step",
+   "stl": "lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R114_1.5x.stl",
+   "kb": 724
+  },
+  {
+   "group": "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
+   "name": "Long-radius elbow, 1in NPT female, 2× bend (152 mm radius): Venturi face 144 mm below the spout axis; port ends LEFT",
+   "file": "TuriTap_LongRadius_reducer_1in_NPT_female_R152_2x.step",
+   "path": "docs/cad/lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R152_2x.step",
+   "step": "cad/lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R152_2x.step",
+   "stl": "lr_npt/TuriTap_LongRadius_reducer_1in_NPT_female_R152_2x.stl",
+   "kb": 705
+  },
+  {
+   "group": "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
+   "name": "Assembly: 1× NPT elbow + Venturi E (NPT) at the stop, injector port on the left",
+   "file": "assembly_LongRadius_1x_NPT_with_E_NPT1.step",
+   "path": "docs/cad/lr_npt/assembly_LongRadius_1x_NPT_with_E_NPT1.step",
+   "step": "cad/lr_npt/assembly_LongRadius_1x_NPT_with_E_NPT1.step",
+   "stl": null,
+   "kb": 2037
   }
+ ],
+ "categories": [
+  [
+   "Venturis · 1in NPT (print set)",
+   "One Venturi print per design: fits the pipe rig's McMaster 1in NPT elbow and the NPT long-radius elbows. Screw in to the stop on the long-radius elbow: injector port ends on the left.",
+   [
+    "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
+    "Test-rig adapters, 3/4in NPT female to 1in male"
+   ],
+   true
+  ],
+  [
+   "Long-radius elbows (handpump)",
+   "1in NPT female versions at every bend radius of the CFD study (current), plus the earlier rev3 and original elbows.",
+   [
+    "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
+    "Long-radius elbows, earlier versions (rev3 straight thread; original press-fit)"
+   ],
+   true
+  ],
+  [
+   "Straight-thread set (rev3 elbow)",
+   "Venturis with the 37 mm straight thread + 41 mm collar, for the rev3 elbow.",
+   [
+    "Flat-dose candidates A / B / C / E / F (drafts, 2026-11-26)",
+    "Threaded set, rev3 (current print files)"
+   ],
+   false
+  ],
+  [
+   "Reference & archive",
+   "Upstream fittings used in the CFD, earlier prototypes and the current field part.",
+   [
+    "Upstream fittings: E-Sig reducers, McMaster 1in elbow, 3/4in elbow",
+    "Venturi set V1–V4, unthreaded",
+    "Prototypes A and B",
+    "Prototype C, integrated elbow",
+    "Current part"
+   ],
+   false
+  ]
  ]
 }

@@ -1,5 +1,28 @@
 [
  {
+  "id": "2026-11-29-lrnpt",
+  "date": "2026-11-29",
+  "time": "06:31",
+  "tag": "CAD",
+  "title": "Long-radius elbows with a 1in NPT female port at every bend radius: one Venturi print now fits the pipe rig and the handpump, injector port on the left",
+  "tldr": "New print files: the long-radius reducing elbow with a 1in NPT female port, at 0.75×, 1×, 1.5× and 2× the measured 76 mm bend. The same *_NPT1 Venturis that screw into the pipe rig's McMaster elbow now screw into these. Screw in to the stop: the Venturi's inlet face bottoms on a ledge at the old shoulder plane and the injector port ends on the LEFT, exactly as with the rev3 elbow. The female thread is the Venturi's own helix, so the stop fixes the clock (turned 90° or 180° the parts would clash). All four parts passed an independent check of the exported files: single solid, water path open end to end, walls ≥ 3.9 mm, zero overlap with E and A at the stop.",
+  "body": [
+   [
+    "p",
+    "Files: CAD files → Long-radius elbows (handpump). Preview: home/lr_npt.png. Notes: cad/lr_npt/README.md."
+   ],
+   [
+    "list",
+    [
+     "Water path: unchanged up to the port. A 3.4 mm, 45° cone then brings the 31.16 mm bore down to the NPT Venturi's 26.0 mm mouth (flush) at the stop. The Venturi face is where it always was, so the geometric drop is unchanged.",
+     "Expected effect on the benchmarks: small. The CFD of the same NPT Venturi on the pipe rig so far shows port suction within ±3% of the seated part. A CFD run of E and A on the 1× NPT elbow (20–35 L/min, fill and overflow) is queued after the pipe-rig check, ~12:30.",
+     "Use PTFE tape; it seals on the tape and the stop face, not on the taper (only a few cm of water pressure).",
+     "The 1× elbow is the parametric fit of the measured part (bore within 0.13 mm); the inlet tube and coupler flange are unchanged and move with the bend radius."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-29-bendb",
   "date": "2026-11-29",
   "time": "04:26",
