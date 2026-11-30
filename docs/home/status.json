@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 14:09 PST",
+ "updated": "2026-11-29 16:26 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -448,7 +448,7 @@
  "summary": [
   [
    "Piped flow",
-   "Seated models: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.61×, A 1.71×; the ranking holds."
+   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.61× ≈ F 1.64× < A 1.71×; C, V1, B running."
   ],
   [
    "Handpump",
@@ -538,16 +538,16 @@
       "planned"
      ],
      [
-      "queued",
-      "planned"
+      "running (0/8)",
+      "active"
      ],
      [
       "done 6–100",
       "done"
      ],
      [
-      "running (4/8)",
-      "active"
+      "done 6–100",
+      "done"
      ],
      [
       "queued",
@@ -692,7 +692,7 @@
       "rule"
      ],
      [
-      "3/11 cases · running",
+      "6/11 cases · running",
       "active"
      ],
      [

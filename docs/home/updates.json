@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-11-29-ptF",
+  "date": "2026-11-29",
+  "time": "16:26",
+  "tag": "Simulation",
+  "title": "Threaded NPT print of F on the pipe rig: 1.64× vs 1.57× modelled; E and F still tie",
+  "tldr": "The NPT print version of F doses 1.64× over 6–100 L/min, against 1.57× for the modelled part. Among the threaded prints: E 1.61× ≈ F 1.64× (within F's uncertainty at 100 L/min) < A 1.71×. Independently checked.",
+  "body": [
+   [
+    "list",
+    [
+     "F's suction vs the modelled part: unchanged at 6 L/min, −2.9% at 20, +3.5% at 100 L/min (that run is unsteady, so F's spread could be 1.60–1.67).",
+     "Unlike E and A, F's widest dose ratio is at the 100 L/min end; E and A are limited by the 6 L/min end.",
+     "Vane test on the pipe rig so far: suction −1.8% at 6, −4.1% at 20, −6.0% at 100 L/min with vanes, which would make E's spread ~1.63× instead of 1.61×: slightly worse. Full answer ~19:30.",
+     "Next on the pipe rig: threaded C (running), then V1 and B."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-29-vane2",
   "date": "2026-11-29",
   "time": "14:09",
