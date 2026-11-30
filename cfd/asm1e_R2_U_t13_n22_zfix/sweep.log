@@ -1,0 +1,16 @@
+2026-11-27 15:03:50 sweep start: asm1e_R2_U_t13_n22_zfix flows [20 10 30 6 15 25 35] level medium, 2000 iterations, 8 cores
+2026-11-27 15:03:50 Q20: start (mesh from: new; init from: uniform)
+2026-11-27 15:29:00 Q20: done. level_inlet_cm -1.972 static_inlet_cm -2.219 
+2026-11-27 15:29:00 Q10: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q20; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q20)
+2026-11-27 15:52:12 Q10: done. level_inlet_cm -10.83 static_inlet_cm -10.89 
+2026-11-27 15:52:12 Q30: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q20)
+2026-11-27 16:15:20 Q30: done. level_inlet_cm 8.814 static_inlet_cm 8.257 
+2026-11-27 16:15:21 Q6: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q10)
+2026-11-27 16:37:57 Q6: done. level_inlet_cm -13.32 static_inlet_cm -13.34 
+2026-11-27 16:37:58 Q15: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q10)
+2026-11-27 17:01:21 Q15: done. level_inlet_cm -6.208 static_inlet_cm -6.347 
+2026-11-27 17:01:22 Q25: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q20)
+2026-11-27 17:24:57 Q25: done. level_inlet_cm 3.185 static_inlet_cm 2.798 
+2026-11-27 17:24:58 Q35: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13_n22_zfix/Q30)
+2026-11-27 17:48:14 Q35: done. level_inlet_cm 19.21 static_inlet_cm 18.46 
+2026-11-27 17:48:14 sweep finished

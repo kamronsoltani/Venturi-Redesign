@@ -1,0 +1,16 @@
+2026-11-27 17:48:15 sweep start: asm1e_R2_U_t13.5_n22_zfix flows [20 10 30 6 15 25 35] level medium, 2000 iterations, 8 cores
+2026-11-27 17:48:15 Q20: start (mesh from: new; init from: uniform)
+2026-11-27 18:14:13 Q20: done. level_inlet_cm -3.126 static_inlet_cm -3.374 
+2026-11-27 18:15:53 Q10: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q20; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q20)
+2026-11-27 18:38:10 Q10: done. level_inlet_cm -11.39 static_inlet_cm -11.45 
+2026-11-27 18:38:11 Q30: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q20)
+2026-11-27 19:02:09 Q30: done. level_inlet_cm 8.324 static_inlet_cm 7.768 
+2026-11-27 19:02:10 Q6: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q10)
+2026-11-27 19:25:44 Q6: done. level_inlet_cm -13.49 static_inlet_cm -13.52 
+2026-11-27 19:25:44 Q15: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q10)
+2026-11-27 19:49:40 Q15: done. level_inlet_cm -7.472 static_inlet_cm -7.611 
+2026-11-27 19:49:40 Q25: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q20)
+2026-11-27 20:13:40 Q25: done. level_inlet_cm 1.257 static_inlet_cm 0.8712 
+2026-11-27 20:13:41 Q35: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1e_R2_U_t13.5_n22_zfix/Q30)
+2026-11-27 20:37:28 Q35: done. level_inlet_cm 12.97 static_inlet_cm 12.22 
+2026-11-27 20:37:28 sweep finished

@@ -1,0 +1,164 @@
+{
+ "frame": "mm; Venturi axis = x, flow -x (down, gravity -x); leg toward the pump = +y, flow -y; z>=0 half",
+ "upstream": "npt1t",
+ "venturi": "R1_t13.5_n20_NPT1",
+ "vane": false,
+ "engage_mm": 16.78608695652174,
+ "esig_end_face_y": 22.10391304347826,
+ "venturi_inlet_x": -24.312608695652173,
+ "outlet_x": -149.31260869565216,
+ "inlet_y": 288.50391304347824,
+ "inlet_centre_x": 0.0,
+ "inlet_radius": 13.32,
+ "inlet_extension_mm": 130.0,
+ "spigot_entry_y": 22.10391304347826,
+ "port_x": -55.63260869565217,
+ "port_side": "not modelled; wall pressure sampled all round",
+ "diffuser_start_mm": 38.32,
+ "diffuser_end_mm": 114.3,
+ "venturi_wall": [
+  [
+   0.0,
+   13.0
+  ],
+  [
+   7.14,
+   13.0
+  ],
+  [
+   22.00121409751602,
+   7.593562973837303
+  ],
+  [
+   22.272228382646013,
+   7.4981069522164265
+  ],
+  [
+   22.545144608270178,
+   7.408232992699425
+  ],
+  [
+   22.819847814562404,
+   7.323978952671789
+  ],
+  [
+   23.09622228897111,
+   7.245380322254228
+  ],
+  [
+   23.374151614960606,
+   7.172470209353262
+  ],
+  [
+   23.653518721048904,
+   7.105279325715271
+  ],
+  [
+   23.93420593012148,
+   7.043835973989832
+  ],
+  [
+   24.216095009000078,
+   6.988166035807893
+  ],
+  [
+   24.499067218245816,
+   6.938292960879707
+  ],
+  [
+   24.783003362175478,
+   6.894237757117168
+  ],
+  [
+   25.06778383907004,
+   6.856018981784695
+  ],
+  [
+   25.353288691554173,
+   6.823652733682419
+  ],
+  [
+   25.63939765712563,
+   6.7971526463649
+  ],
+  [
+   25.925990218813098,
+   6.776529882398318
+  ],
+  [
+   26.212945655941265,
+   6.761793128658493
+  ],
+  [
+   26.500143094981702,
+   6.752948592671721
+  ],
+  [
+   26.787461560468106,
+   6.75
+  ],
+  [
+   31.32,
+   6.75
+  ],
+  [
+   37.83092923700439,
+   6.75
+  ],
+  [
+   38.075352798834885,
+   6.752133836815624
+  ],
+  [
+   38.31970185209469,
+   6.758534696796843
+  ],
+  [
+   38.56390191092584,
+   6.769200628744992
+  ],
+  [
+   38.80787853488893,
+   6.784128381323173
+  ],
+  [
+   114.3,
+   12.065
+  ],
+  [
+   122.0,
+   10.0
+  ],
+  [
+   125.0,
+   10.0
+  ]
+ ],
+ "fluid_volume_mm3_half": 103944,
+ "bbox_mm": [
+  -149.31260969565218,
+  15.665646032970814,
+  -15.66564603297081,
+  288.5039140434783,
+  14.650001
+ ],
+ "inside_point_mm": [
+  0.0,
+  100.0,
+  5.0
+ ],
+ "fine_box_mm": [
+  -150.31260869565216,
+  -18.0,
+  -1.0,
+  16.0,
+  34.10391304347826,
+  25.0
+ ],
+ "assumptions": [
+  "Pipe rig: straight 1in Sch 40 pipe, 26.64 mm bore, 266 mm (10 D) long, uniform inflow at its upstream end",
+  "Pipe male NPT engaged 16.8 mm into the McMaster 4880K464 elbow; thread cavity to the shoulder modelled as a 29.3 mm cylinder (as esig1)",
+  "R1_t13.5_n20_NPT1 threaded rig variant: 1in NPT male engaged 14.6 mm (L1 + 2 turns) into the Venturi leg; inlet face 24.3 mm from the leg-axis intersection, female thread cavity from the shoulder (15.88 mm) to the face modelled as a 29.3 mm cylinder; 26.4 mm elbow bore -> 29.3 cavity -> 26.0 mm mouth",
+  "Half domain: symmetric about the bend plane (the chlorine port is not modelled)"
+ ]
+}

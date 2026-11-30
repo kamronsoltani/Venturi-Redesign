@@ -1,0 +1,161 @@
+{
+ "frame": "mm; Venturi axis = x, flow -x (down, gravity -x); leg toward the pump = +y, flow -y; z>=0 half",
+ "upstream": "lr1",
+ "venturi": "R1_t13_n20",
+ "vane": false,
+ "engage_mm": 18.0,
+ "esig_end_face_y": 76.09000000000003,
+ "venturi_inlet_x": 0.0,
+ "outlet_x": -125.0,
+ "inlet_y": 294.15999999999997,
+ "inlet_centre_x": 72.06999999999994,
+ "inlet_radius": 21.975,
+ "inlet_extension_mm": 130.0,
+ "spigot_entry_y": 164.15999999999997,
+ "port_x": -32.0,
+ "port_side": "not modelled; wall pressure sampled all round",
+ "diffuser_start_mm": 39.0,
+ "diffuser_end_mm": 115.18,
+ "venturi_wall": [
+  [
+   0.0,
+   15.6
+  ],
+  [
+   22.680139652184057,
+   7.3444291666050034
+  ],
+  [
+   22.95127769293677,
+   7.248876031616184
+  ],
+  [
+   23.22432059866813,
+   7.1589104249701645
+  ],
+  [
+   23.499153236882343,
+   7.074570281967997
+  ],
+  [
+   23.775659720416993,
+   6.995891165852518
+  ],
+  [
+   24.053723456308536,
+   6.922906252812567
+  ],
+  [
+   24.333227194955423,
+   6.855646317993811
+  ],
+  [
+   24.614053079558083,
+   6.794139722521914
+  ],
+  [
+   24.89608269581496,
+   6.738412401543682
+  ],
+  [
+   25.1791971218536,
+   6.688487853291127
+  ],
+  [
+   25.463276978375806,
+   6.6443871291731025
+  ],
+  [
+   25.748202478995626,
+   6.606128824898656
+  ],
+  [
+   26.03385348074903,
+   6.573729072635899
+  ],
+  [
+   26.320109534753925,
+   6.547201534209632
+  ],
+  [
+   26.606849936999176,
+   6.526557395340641
+  ],
+  [
+   26.893953779241198,
+   6.511805360929074
+  ],
+  [
+   27.18129999998666,
+   6.502951651383908
+  ],
+  [
+   27.468767435539835,
+   6.500000000000002
+  ],
+  [
+   32.0,
+   6.5
+  ],
+  [
+   38.5112945775379,
+   6.5
+  ],
+  [
+   38.755535719374386,
+   6.502130652680229
+  ],
+  [
+   38.999702519347515,
+   6.5085219621950845
+  ],
+  [
+   39.24372065822204,
+   6.519171983164457
+  ],
+  [
+   39.487515862012,
+   6.5340774739461
+  ],
+  [
+   115.18,
+   11.825
+  ],
+  [
+   122.0,
+   10.0
+  ],
+  [
+   125.0,
+   10.0
+  ]
+ ],
+ "fluid_volume_mm3_half": 248406,
+ "bbox_mm": [
+  -125.00002354022841,
+  116.0200235402284,
+  -26.940946715319214,
+  294.1600235402284,
+  38.06184003655447
+ ],
+ "inside_point_mm": [
+  72.06999999999994,
+  144.15999999999997,
+  5.0
+ ],
+ "fine_box_mm": [
+  -126.0,
+  -20.0,
+  -1.0,
+  25.0,
+  40.0,
+  25.0
+ ],
+ "assumptions": [
+  "Long-radius reducing bend installed with the 1in port DOWN (spigot horizontal toward the pump)",
+  "R1_t13_n20 plain spigot press-fitted into the reducer's 1in port and seated on the port shoulder (18.0 mm deep); bore steps 31.16 -> 31.20 mm, flush",
+  "Reducer bore rebuilt from 31 circle-fitted sections of its STEP (blank port, thread not modelled)",
+  "Inlet extension of 130 mm at the spigot bore stands in for the rubber coupler and pump spout",
+  "Half domain: symmetric about the bend plane (the chlorine port is not modelled)"
+ ]
+}

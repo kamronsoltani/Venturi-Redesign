@@ -1,0 +1,9 @@
+assembly asm1p_R2_U_t13_n22_zfix
+Q_lpm 100
+level medium
+background_cell_m 0.0016
+U_inlet_m_s 2.99013
+k_inlet 0.0335283
+omega_inlet 179.272
+wall_treatment wall functions (nutkWallFunction, omegaWallFunction)
+half_domain yes (symmetry z=0)

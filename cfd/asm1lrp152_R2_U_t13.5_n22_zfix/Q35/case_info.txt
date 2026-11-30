@@ -1,0 +1,9 @@
+assembly asm1lrp152_R2_U_t13.5_n22_zfix
+Q_lpm 35
+level medium
+background_cell_m 0.0016
+U_inlet_m_s 0.384511
+k_inlet 0.000554434
+omega_inlet 13.9736
+wall_treatment wall functions (nutkWallFunction, omegaWallFunction)
+half_domain yes (symmetry z=0)

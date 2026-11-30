@@ -1,0 +1,4 @@
+2026-11-18 09:19:03 sweep start: asm1e_V1_zfix flows [30] level medium, 2000 iterations, 8 cores
+2026-11-18 09:19:03 Q30: start (mesh from: new; init from: uniform)
+2026-11-18 09:45:02 Q30: done. level_inlet_cm 7.107 static_inlet_cm 6.551 
+2026-11-18 09:45:02 sweep finished

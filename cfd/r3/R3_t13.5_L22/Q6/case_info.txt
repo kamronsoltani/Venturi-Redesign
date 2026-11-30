@@ -1,0 +1,8 @@
+geometry R3_t13.5_L22
+Q_lpm 6
+level medium
+U_inlet_m_s 0.130798
+k_inlet 6.41554e-05
+omega_inlet 6.69581
+mixing_length_m 0.002184
+initial_U plug

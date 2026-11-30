@@ -9,6 +9,7 @@ Usage (WSL, gmsh >= 4.11):
   upstream:  esig34  3/4in E-Sig (flat side down) + 3/4in threaded elbow
              esig1   1in E-Sig (flat side down) + McMaster-Carr 4880K464 1in elbow
              lr1     1in long-radius reducing bend (one part), bend turning down
+             npt1    pipe rig: straight 1in Sch 40 pipe (10 D) into the McMaster-Carr 4880K464 1in NPT elbow
   venturi:   a tag in geometry/bore_stations.csv (current, A_3-4in, B_3-4in, V1..V4)
   --vane:    cut the outlet cross-vane (blades 1.2 mm thick, 12 mm long; 4 blades,
              or 6 for V4), one blade in the bend (symmetry) plane
@@ -139,9 +140,9 @@ st = mwm.load_stations(os.path.join(GEOM, "bore_stations.csv"), TAG)
 wall = mwm.build_wall(st, 0.3)
 ks = mwm.key_stations(st)
 three_q = TAG in ("current",) or TAG.endswith("3-4in")
-if UP == "esig34" and not three_q:
-    raise SystemExit(f"{TAG} has a 1in inlet; esig34 is the 3/4in train")
-if UP in ("esig1", "lr1") and three_q:
+if UP in ("esig34", "lr34") and not three_q:
+    raise SystemExit(f"{TAG} has a 1in inlet; {UP} is a 3/4in train")
+if UP in ("esig1", "lr1", "npt1", "npt1t", "esig1t", "esig34a") and three_q:
     raise SystemExit(f"{TAG} has a 3/4in inlet; {UP} is a 1in train")
 
 if UP == "esig34":
@@ -185,6 +186,93 @@ elif UP == "esig1":
         f"{TAG} plain 33.4 mm spigot press-fitted and seated on the Venturi-leg socket shoulder (leg treated as a 1in slip socket); 26.4 mm elbow bore steps to the {2 * wall[0][1]:.1f} mm Venturi mouth",
         "1in E-Sig flat side down (spigot end high, S-curve drops to the elbow)"]
     WALL_SPLIT_Y = ES_END_Y
+elif UP == "npt1":
+    # Pipe rig (user, 2026-11-26): a long straight 1in Sch 40 pipe (26.64 mm bore) screwed into the same McMaster-Carr
+    # 4880K464 1in NPT elbow as esig1, then the Venturi exactly as in esig1. Only the E-Sig is replaced by the pipe; the
+    # pipe's male NPT end is engaged as the E-Sig's (L1 + 3 wrench turns). 10 pipe diameters of straight pipe upstream.
+    FACE, SHOULDER, BORE_R, BEND_R, MINOR_R = 38.89, 15.88, 13.2, 19.81, 14.65
+    ENG = NPT_ENGAGE["1"]
+    ES_END_Y = FACE - ENG
+    VENT_IN_X = -SHOULDER
+    PIPE_R, PIPE_L = 26.64 / 2, 10 * 26.64
+    X_IN, SPIG_Y, Y_IN = 0.0, ES_END_Y, ES_END_Y + PIPE_L
+    parts.append((3, occ.addCylinder(0, Y_IN, 0, 0, -(PIPE_L + 0.5), 0, PIPE_R)))
+    parts += build_elbow(SHOULDER, BORE_R, BEND_R, MINOR_R, ES_END_Y, VENT_IN_X, False)
+    LIP_R = 12.5
+    FINE = [None, -18.0, -1.0, 16.0, ES_END_Y + 12.0, 25.0]      # same refinement box as esig1
+    INSIDE = (0.0, 100.0, 5.0)
+    WALL_SPLIT_Y = ES_END_Y
+    assumptions += [
+        f"Pipe rig: straight 1in Sch 40 pipe, 26.64 mm bore, {PIPE_L:.0f} mm (10 D) long, uniform inflow at its upstream end",
+        f"Pipe male NPT engaged {ENG:.1f} mm into the McMaster 4880K464 elbow; thread cavity to the shoulder modelled as a 29.3 mm cylinder (as esig1)",
+        f"{TAG} seated on the Venturi-leg socket shoulder exactly as in esig1; 26.4 mm elbow bore steps to the {2 * wall[0][1]:.1f} mm Venturi mouth"]
+elif UP == "npt1t":
+    # Pipe rig with the THREADED rig variant (*_NPT1 CAD, 2026-11-28; side check 2026-11-29): same pipe and elbow as npt1,
+    # but the Venturi has a 1in NPT male (15 mm) screwed into the elbow's Venturi leg to hand-tight + 2 turns, so its
+    # inlet face sits FACE - ENG_V from the leg-axis intersection (8.4 mm short of the socket shoulder) and the female
+    # thread cavity between the shoulder and the face is open (29.3 mm cylinder, as the pipe-side cavity). Use with the
+    # <tag>_NPT1 bore stations (26.0 mm mouth held until the inlet cone narrows below it).
+    FACE, SHOULDER, BORE_R, BEND_R, MINOR_R = 38.89, 15.88, 13.2, 19.81, 14.65
+    ENG = NPT_ENGAGE["1"]
+    ENG_V = 10.16 + 2 * 25.4 / 11.5                              # Venturi NPT male: L1 hand-tight + 2 turns
+    ES_END_Y = FACE - ENG
+    VENT_IN_X = -(FACE - ENG_V)
+    PIPE_R, PIPE_L = 26.64 / 2, 10 * 26.64
+    X_IN, SPIG_Y, Y_IN = 0.0, ES_END_Y, ES_END_Y + PIPE_L
+    parts.append((3, occ.addCylinder(0, Y_IN, 0, 0, -(PIPE_L + 0.5), 0, PIPE_R)))
+    parts += build_elbow(SHOULDER, BORE_R, BEND_R, MINOR_R, ES_END_Y, VENT_IN_X, True)
+    LIP_R = 12.5
+    FINE = [None, -18.0, -1.0, 16.0, ES_END_Y + 12.0, 25.0]      # same refinement box as npt1 / esig1
+    INSIDE = (0.0, 100.0, 5.0)
+    WALL_SPLIT_Y = ES_END_Y
+    assumptions += [
+        f"Pipe rig: straight 1in Sch 40 pipe, 26.64 mm bore, {PIPE_L:.0f} mm (10 D) long, uniform inflow at its upstream end",
+        f"Pipe male NPT engaged {ENG:.1f} mm into the McMaster 4880K464 elbow; thread cavity to the shoulder modelled as a 29.3 mm cylinder (as esig1)",
+        f"{TAG} threaded rig variant: 1in NPT male engaged {ENG_V:.1f} mm (L1 + 2 turns) into the Venturi leg; inlet face {FACE - ENG_V:.1f} mm from the leg-axis intersection, female thread cavity from the shoulder ({SHOULDER} mm) to the face modelled as a 29.3 mm cylinder; 26.4 mm elbow bore -> 29.3 cavity -> {2 * wall[0][1]:.1f} mm mouth"]
+elif UP in ("esig1t", "esig34a"):
+    # Handpump adapter trains with the THREADED NPT1 print (2026-11-29, documentation matrix): the McMaster-Carr 4880K464
+    # 1in NPT elbow and the Venturi screwed in exactly as npt1t (L1 + 2 turns, open thread cavity to its face), fed by
+    #   esig1t : the 1in E-Sig (as esig1) screwed into the elbow's pump leg (L1 + 3 turns);
+    #   esig34a: the 3/4in E-Sig screwed (L1 + 3 turns) into the slim 3/4in NPT F -> 1in NPT M rig adapter
+    #            (cad_threaded/make_rig_parts.py: 36.84 mm long, 25.4 mm through bore, female 16 mm deep, minor 23.72 mm
+    #            at its bottom, 0.84 mm cone to the bore), whose 1in male is screwed into the elbow as the 1in E-Sig.
+    # Refinement box, inside point and the elbow/Venturi are as esig1/npt1t; the adapter walls belong to patch wall_esig.
+    FACE, SHOULDER, BORE_R, BEND_R, MINOR_R = 38.89, 15.88, 13.2, 19.81, 14.65
+    ENG = NPT_ENGAGE["1"]
+    ENG_V = 10.16 + 2 * 25.4 / 11.5                              # Venturi NPT male: L1 hand-tight + 2 turns
+    ELB_IN_Y = FACE - ENG                                        # 1in male end (E-Sig or adapter) in the pump leg
+    VENT_IN_X = -(FACE - ENG_V)
+    if UP == "esig1t":
+        ES_END_Y = ELB_IN_Y
+        es, Y_IN, X_IN, SPIG_Y = build_esig("upstream/ESig_reducer_1in_NPT_male.step", 13.32, ES_END_Y, x_first=ES_XJ + 0.5)
+        assumptions += [
+            f"1in E-Sig NPT male engaged {ENG:.1f} mm into the McMaster 4880K464 elbow (L1 10.2 mm + 3 wrench turns); thread cavity to the shoulder modelled as a 29.3 mm cylinder",
+            "1in E-Sig flat side down (spigot end high, S-curve drops to the elbow)"]
+    else:
+        ADP_L, ADP_FEM, ADP_BORE_R = 36.84, 16.0, 25.4 / 2
+        ADP_FMIN_R = (24.72 - ADP_FEM / 16.0) / 2                # female minor radius at the female bottom (1:16 taper)
+        ENG34 = NPT_ENGAGE["3/4"]
+        Y_ATOP = ELB_IN_Y + ADP_L                                # adapter female face
+        Y_FB = Y_ATOP - ADP_FEM                                  # female bottom
+        ES_END_Y = Y_ATOP - ENG34                                # 3/4in E-Sig end face inside the adapter
+        CONE_L = ADP_BORE_R - ADP_FMIN_R
+        parts.append((3, occ.addCylinder(0, ELB_IN_Y - 0.5, 0, 0, Y_FB - CONE_L - ELB_IN_Y + 0.5, 0, ADP_BORE_R)))
+        parts.append((3, occ.addCone(0, Y_FB - CONE_L, 0, 0, CONE_L, 0, ADP_BORE_R, ADP_FMIN_R)))
+        parts.append((3, occ.addCylinder(0, Y_FB, 0, 0, ES_END_Y - Y_FB, 0, ADP_FMIN_R)))
+        es, Y_IN, X_IN, SPIG_Y = build_esig("upstream/ESig_reducer_3-4in_NPT_male.step", 10.46, ES_END_Y)
+        assumptions += [
+            f"Slim rig adapter 3/4in NPT F -> 1in NPT M (36.84 mm, 25.4 mm bore): 1in male engaged {ENG:.1f} mm (L1 + 3 turns) into the McMaster 4880K464 elbow, thread cavity to the shoulder a 29.3 mm cylinder",
+            f"3/4in E-Sig NPT male engaged {ENG34:.1f} mm (L1 8.6 mm + 3 turns) into the adapter's 16 mm female; female cavity below its end face a {2 * ADP_FMIN_R:.2f} mm cylinder, {CONE_L:.2f} mm cone to the 25.4 mm bore",
+            "3/4in E-Sig flat side down (spigot end high, S-curve drops to the adapter)",
+            "Adapter walls are in patch wall_esig"]
+    parts += es
+    parts += build_elbow(SHOULDER, BORE_R, BEND_R, MINOR_R, ELB_IN_Y, VENT_IN_X, True)
+    LIP_R = 12.5
+    FINE = [None, -18.0, -1.0, 16.0, ELB_IN_Y + 12.0, 25.0]      # same refinement box as esig1 / npt1t
+    INSIDE = (0.0, 100.0, 5.0)
+    WALL_SPLIT_Y = ELB_IN_Y
+    assumptions += [
+        f"{TAG} threaded print: 1in NPT male engaged {ENG_V:.1f} mm (L1 + 2 turns) into the Venturi leg; inlet face {FACE - ENG_V:.1f} mm from the leg-axis intersection, open female thread cavity (29.3 mm) from the shoulder to the face (as npt1t)"]
 elif UP == "lr1":
     # Long-radius reducing bend (one part; CAD frame: spigot along +x, bend turning to +z,
     # symmetric about y = 868.7). OCC cannot run booleans on this STEP solid, but plane
@@ -271,11 +359,42 @@ elif UP == "lr1":
         "Long-radius reducing bend installed with the 1in port DOWN (spigot horizontal toward the pump)",
         f"{TAG} plain spigot press-fitted into the reducer's 1in port and seated on the port shoulder ({ENG:.1f} mm deep); bore steps 31.16 -> {2 * wall[0][1]:.2f} mm, flush",
         f"Reducer bore rebuilt from {N_SEC} circle-fitted sections of its STEP (blank port, thread not modelled)"]
+elif UP == "lr34":
+    # 3/4in long-radius elbow, no reduction (generated part, no STEP): the same female 3/4in NPT
+    # leg, E-Sig engagement, thread cavity, bore and Venturi slip socket as the esig34 threaded
+    # elbow, but the 14.7 mm bend is replaced by a smooth bend of centreline radius LR34_R
+    # (default 42 mm = 2 bore diameters) with a short straight tangent at each end.
+    BEND_R = float(os.environ.get("LR34_R", "42.0"))
+    BORE_R, MINOR_R, ENG = 10.465, 11.9, 14.0          # as esig34
+    TAN = 3.0                                          # straight tangent each side of the bend
+    THREAD_DEPTH = 35.56 - 14.73                       # female leg face to shoulder, as esig34
+    Y_SH = BEND_R + TAN                                # thread shoulder (horizontal leg)
+    ES_END_Y = Y_SH + THREAD_DEPTH - ENG
+    VENT_IN_X = -(BEND_R + TAN)                        # Venturi seated on the socket shoulder
+    es, Y_IN, X_IN, SPIG_Y = build_esig("upstream/ESig_reducer_3-4in_NPT_male.step", 10.46, ES_END_Y)
+    parts += es
+    ep = [occ.addCylinder(0, ES_END_Y, 0, 0, Y_SH - ES_END_Y, 0, MINOR_R),            # thread cavity
+          occ.addCylinder(0, Y_SH + 0.5, 0, 0, BEND_R - Y_SH - 1.0, 0, BORE_R),         # tangent, horizontal leg
+          occ.addCylinder(-BEND_R + 0.5, 0, 0, VENT_IN_X - (-BEND_R + 0.5), 0, 0, BORE_R)]   # tangent, Venturi leg
+    tor = occ.addTorus(-BEND_R, BEND_R, 0, BEND_R, BORE_R, angle=math.pi / 2)
+    occ.rotate([(3, tor)], -BEND_R, BEND_R, 0, 0, 0, 1, -math.pi / 2)
+    parts += [(3, t) for t in ep + [tor]]
+    LIP_R = BORE_R
+    FINE = [None, -16.0, -1.0, 14.0, ES_END_Y + 12.0, 25.0]      # whole elbow + Venturi, as esig34
+    INSIDE = (0.0, ES_END_Y + 60.0, 5.0)
+    WALL_SPLIT_Y = ES_END_Y
+    assumptions += [
+        f"3/4in long-radius elbow (generated): bore {2 * BORE_R:.2f} mm, bend centreline radius {BEND_R:.1f} mm "
+        f"(R/D {BEND_R / (2 * BORE_R):.2f}), {TAN:.0f} mm straight tangent each end; no reduction",
+        f"E-Sig 3/4in NPT male engaged {ENG:.1f} mm into the female leg; thread cavity to the shoulder modelled as a 23.8 mm cylinder (as the threaded elbow)",
+        f"{TAG} Venturi spigot fully seated in the elbow's slip socket; inlet face on the socket shoulder (as the threaded elbow)",
+        "E-Sig flat side down (spigot end high, S-curve drops to the elbow)"]
 else:
-    raise SystemExit("upstream must be esig34, esig1 or lr1")
+    raise SystemExit("upstream must be esig34, esig1, esig1t, esig34a, lr1, lr34, npt1 or npt1t")
 
-assumptions += [f"Inlet extension of {INLET_EXT:.0f} mm at the spigot bore stands in for the rubber coupler and pump spout",
-                "Half domain: symmetric about the bend plane (the chlorine port is not modelled)"]
+if UP not in ("npt1", "npt1t"):
+    assumptions += [f"Inlet extension of {INLET_EXT:.0f} mm at the spigot bore stands in for the rubber coupler and pump spout"]
+assumptions += [                "Half domain: symmetric about the bend plane (the chlorine port is not modelled)"]
 
 # Venturi bore, revolved about the x axis below VENT_IN_X
 pts = [occ.addPoint(VENT_IN_X - z, r, 0) for z, r, _ in wall]
@@ -298,6 +417,37 @@ if VANE:
     assumptions.append(f"Outlet cross-vane: {nbl} blades, {VANE_T} mm thick, {VANE_L:.0f} mm long, one blade in the bend plane")
 parts += vent + [(3, lip)]
 
+# ------------------------------------------------------------------ two-phase (VoF) additions, env VOF=1
+# Pump head: vertical cylinder (open top = atmosphere) that the inlet extension enters from the side; the pump
+# delivers into its bottom face (patch inlet), so the free surface, storage and air entry at the spout are modelled.
+# Air box below the Venturi outlet (all faces atmosphere), so the outlet can drain and draw air back.
+VOF = os.environ.get("VOF") == "1"
+if VOF:
+    R_SP = ES_SPIGOT_R if UP != "lr1" else SPIG_R
+    R_HEAD = float(os.environ.get("VOF_HEAD_D", "56")) / 2
+    H_TOP = float(os.environ.get("VOF_HEAD_TOP", "250"))
+    VX_BOT, VX_TOP = X_IN - R_SP - 15.0, X_IN + H_TOP
+    VYC = Y_IN + R_HEAD - 3.0                     # the inlet extension reaches 3 mm into the chamber
+    VBOX_L, VBOX_W = 80.0, 45.0
+    head = occ.addCylinder(VX_BOT, VYC, 0, VX_TOP - VX_BOT, 0, 0, R_HEAD)
+    vbox = occ.addBox(z_out - VBOX_L, -VBOX_W, -VBOX_W, VBOX_L, 2 * VBOX_W, 2 * VBOX_W)
+    parts += [(3, head), (3, vbox)]
+    # concept (2026-11-24): vertical air vent on top of the horizontal inlet bore just upstream of the bend, open at the
+    # same height as the head top, so air entering at the spout can leave before it reaches the Venturi.
+    # VOF_VENT_D = inside diameter (mm, 0 = no vent); VOF_VENT_Y = distance of its axis from the Venturi axis (mm).
+    VENT_D = float(os.environ.get("VOF_VENT_D", "0"))
+    VENT_Y = None
+    if VENT_D > 0:
+        if UP != "lr1":
+            raise SystemExit("VOF_VENT_D is only set up for the lr1 bend (straight horizontal inlet bore)")
+        VENT_Y = float(os.environ.get("VOF_VENT_Y", str(ES_END_Y + 8.0)))
+        assert ES_END_Y + VENT_D / 2 < VENT_Y < SPIG_Y - VENT_D, "vent must sit on the straight inlet bore"
+        parts.append((3, occ.addCylinder(X_IN, VENT_Y, 0, VX_TOP - X_IN, 0, 0, VENT_D / 2)))
+        assumptions += [f"VoF concept: air vent {VENT_D:.0f} mm ID on top of the inlet bore, axis {VENT_Y:.1f} mm from the "
+                        f"Venturi axis ({VENT_Y - ES_END_Y:.1f} mm upstream of the bend), open at +{H_TOP:.0f} mm"]
+    assumptions += [f"VoF: pump head {2 * R_HEAD:.0f} mm diameter from {VX_BOT - X_IN:.0f} to +{H_TOP:.0f} mm about the inlet centre "
+                    f"(open top), pump flow into its bottom; air box {VBOX_L:.0f} mm long, {2 * VBOX_W:.0f} mm wide below the outlet"]
+
 # ------------------------------------------------------------------ halve and fuse
 ZCUT = 0.0
 halves = []
@@ -319,12 +469,20 @@ bb = gmsh.model.getBoundingBox(3, vols[0][1])
 
 # ------------------------------------------------------------------ patches
 patches = {"inlet": [], "outlet": [], "symmetry": [], "wall_esig": [], "wall_elbow": [], "wall_venturi": []}
+if VOF:
+    patches = {"inlet": [], "atmosphere": [], "symmetry": [], "wall_head": [], "wall_esig": [], "wall_elbow": [], "wall_venturi": []}
 for _, s in gmsh.model.getBoundary(vols, oriented=False):
     s = abs(s)
     b = gmsh.model.getBoundingBox(2, s)
     cx, cy, cz = occ.getCenterOfMass(2, s)
     if abs(b[2] - ZCUT) < 1e-3 and abs(b[5] - ZCUT) < 1e-3:
         patches["symmetry"].append(s)
+    elif VOF and abs(b[0] - VX_BOT) < 1e-3 and abs(b[3] - VX_BOT) < 1e-3:
+        patches["inlet"].append(s)
+    elif VOF and ((abs(b[0] - VX_TOP) < 1e-3 and abs(b[3] - VX_TOP) < 1e-3) or b[3] <= z_out + 1e-3):
+        patches["atmosphere"].append(s)
+    elif VOF and cy > Y_IN + 0.05:
+        patches["wall_head"].append(s)
     elif abs(b[1] - Y_IN) < 1e-3 and abs(b[4] - Y_IN) < 1e-3:
         patches["inlet"].append(s)
     elif abs(b[0] - z_out) < 1e-3 and abs(b[3] - z_out) < 1e-3:
@@ -358,13 +516,16 @@ info = dict(
     frame="mm; Venturi axis = x, flow -x (down, gravity -x); leg toward the pump = +y, flow -y; z>=0 half",
     upstream=UP, venturi=TAG, vane=VANE, engage_mm=ENG,
     esig_end_face_y=ES_END_Y, venturi_inlet_x=VENT_IN_X, outlet_x=z_out,
-    inlet_y=Y_IN, inlet_centre_x=X_IN, inlet_radius=ES_SPIGOT_R if UP != "lr1" else SPIG_R,
+    inlet_y=Y_IN, inlet_centre_x=X_IN, inlet_radius=(PIPE_R if UP in ("npt1", "npt1t") else ES_SPIGOT_R if UP != "lr1" else SPIG_R),
     inlet_extension_mm=INLET_EXT, spigot_entry_y=SPIG_Y,
     port_x=VENT_IN_X - ks["port"], port_side="not modelled; wall pressure sampled all round",
     diffuser_start_mm=ks["diffuser_start"], diffuser_end_mm=ks["diffuser_end"],
     venturi_wall=[(z, r) for z, r, _ in wall], fluid_volume_mm3_half=vol_mm3[0],
     bbox_mm=[bb[0], bb[3], bb[1], bb[4], bb[5]], inside_point_mm=list(INSIDE), fine_box_mm=FINE,
     assumptions=assumptions)
+if VOF:
+    info["vof"] = dict(head_d_mm=2 * R_HEAD, head_axis_y_mm=VYC, head_bottom_x_mm=VX_BOT, head_top_x_mm=VX_TOP,
+                       box_mm=[z_out - VBOX_L, z_out, VBOX_W], vent_d_mm=VENT_D, vent_axis_y_mm=VENT_Y)
 json.dump(info, open(os.path.join(out_dir, "assembly_info.json"), "w"), indent=1)
 gmsh.finalize()
 shutil.rmtree(TMP, ignore_errors=True)

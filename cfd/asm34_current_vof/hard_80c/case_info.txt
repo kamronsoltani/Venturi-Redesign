@@ -1,0 +1,9 @@
+assembly asm34_current_vof
+Q_lpm 13.2
+level medium
+background_cell_m 0.0016
+U_inlet_m_s 0.145148
+k_inlet 7.90045e-05
+omega_inlet 5.27723
+wall_treatment wall functions (nutkWallFunction, omegaWallFunction)
+half_domain yes (symmetry z=0)

@@ -1,0 +1,16 @@
+2026-11-29 23:35:49 sweep start: asm1lrn076_R2_U_t13.5_n22_NPT1_zfix flows [20 30 25 35 6 10 15] level medium, 2000 iterations, 8 cores
+2026-11-29 23:35:49 Q20: start (mesh from: new; init from: uniform)
+2026-11-30 00:35:01 Q20: done. level_inlet_cm -7.659 static_inlet_cm -7.905 
+2026-11-30 00:35:01 Q30: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q20; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q20)
+2026-11-30 01:30:53 Q30: done. level_inlet_cm 5.221 static_inlet_cm 4.666 
+2026-11-30 01:30:54 Q25: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q20; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q20)
+2026-11-30 02:25:30 Q25: done. level_inlet_cm -1.721 static_inlet_cm -2.107 
+2026-11-30 02:25:30 Q35: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q20; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q30)
+2026-11-30 03:19:42 Q35: done. level_inlet_cm 13.82 static_inlet_cm 13.06 
+2026-11-30 03:19:43 Q6: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q20; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q20)
+2026-11-30 04:14:26 Q6: done. level_inlet_cm -18.27 static_inlet_cm -18.29 
+2026-11-30 04:14:27 Q10: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q20; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q6)
+2026-11-30 05:08:32 Q10: done. level_inlet_cm -16.29 static_inlet_cm -16.35 
+2026-11-30 05:08:32 Q15: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lrn076_R2_U_t13.5_n22_NPT1_zfix/Q10)
+2026-11-30 06:03:35 Q15: done. level_inlet_cm -12.69 static_inlet_cm -12.83 
+2026-11-30 06:03:35 sweep finished

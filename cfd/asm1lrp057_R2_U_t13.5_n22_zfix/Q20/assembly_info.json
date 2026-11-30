@@ -1,0 +1,212 @@
+{
+ "frame": "mm; Venturi axis = x, flow -x (down, gravity -x); leg toward the pump = +y, flow -y; z>=0 half",
+ "upstream": "lrp",
+ "venturi": "R2_U_t13.5_n22",
+ "vane": false,
+ "engage_mm": 18.0,
+ "esig_end_face_y": 56.999515820434226,
+ "venturi_inlet_x": 0.0,
+ "outlet_x": -125.0,
+ "inlet_y": 275.09951582043414,
+ "inlet_centre_x": 54.04988511173747,
+ "inlet_radius": 21.975,
+ "inlet_extension_mm": 130.0,
+ "spigot_entry_y": 145.09951582043414,
+ "port_x": -22.33,
+ "port_side": "not modelled; wall pressure sampled all round",
+ "diffuser_start_mm": 29.33,
+ "diffuser_end_mm": 115.4,
+ "venturi_wall": [
+  [
+   0.0,
+   15.6
+  ],
+  [
+   12.081464989287692,
+   8.625377354520804
+  ],
+  [
+   12.336900323518805,
+   8.481459520189192
+  ],
+  [
+   12.595293412906315,
+   8.342922289203292
+  ],
+  [
+   12.85653093421315,
+   8.20982641971847
+  ],
+  [
+   13.120498316722168,
+   8.08223028347681
+  ],
+  [
+   13.38707979248331,
+   7.960189840207072
+  ],
+  [
+   13.656158447085872,
+   7.843758613082489
+  ],
+  [
+   13.927616270933557,
+   7.7329876652471405
+  ],
+  [
+   14.201334210999832,
+   7.62792557742125
+  ],
+  [
+   14.477192223040928,
+   7.528618426595159
+  ],
+  [
+   14.755069324243529,
+   7.4351097658214
+  ],
+  [
+   15.034843646284102,
+   7.347440605113659
+  ],
+  [
+   15.316392488776593,
+   7.265649393461061
+  ],
+  [
+   15.599592373085022,
+   7.189772001965615
+  ],
+  [
+   15.884319096477409,
+   7.119841708110258
+  ],
+  [
+   16.170447786597258,
+   7.055889181164389
+  ],
+  [
+   16.457852956228713,
+   6.997942468733267
+  ],
+  [
+   16.746408558331396,
+   6.946026984457195
+  ],
+  [
+   17.035988041320735,
+   6.900165496865878
+  ],
+  [
+   17.32646440456959,
+   6.8603781193928555
+  ],
+  [
+   17.61771025410681,
+   6.826682301554371
+  ],
+  [
+   17.9095978584883,
+   6.799092821296544
+  ],
+  [
+   18.201999204816087,
+   6.777621778514224
+  ],
+  [
+   18.494786054880826,
+   6.762278589744353
+  ],
+  [
+   18.78783000140314,
+   6.753069984036159
+  ],
+  [
+   19.081002524349067,
+   6.75
+  ],
+  [
+   22.33,
+   6.75
+  ],
+  [
+   28.840995839315333,
+   6.75
+  ],
+  [
+   29.085386145643422,
+   6.752133256164607
+  ],
+  [
+   29.329701973810437,
+   6.758532374546734
+  ],
+  [
+   29.573868868352577,
+   6.769195405009418
+  ],
+  [
+   29.81781241919371,
+   6.7841190979847354
+  ],
+  [
+   115.4,
+   12.77
+  ],
+  [
+   122.0,
+   11.0
+  ],
+  [
+   125.0,
+   11.0
+  ]
+ ],
+ "fluid_volume_mm3_half": 233768,
+ "bbox_mm": [
+  -125.000005,
+  97.99989011173751,
+  -26.989262437116636,
+  275.0995208204341,
+  38.06182149632606
+ ],
+ "inside_point_mm": [
+  54.04988511173747,
+  125.09951582043414,
+  5.0
+ ],
+ "fine_box_mm": [
+  -126.0,
+  -20.0,
+  -1.0,
+  25.0,
+  40.0,
+  25.0
+ ],
+ "assumptions": [
+  "Parametric long-radius reducing bend (generated from the lr1 part): centreline arc radius 57.08 mm (0.75 x the measured 76.11 mm; R/D 1.30 on the 43.95 mm spigot bore)",
+  "Bore 43.95 -> 31.16 mm by the measured law r(t) (t = bend angle / 86.96 deg), 31 lofted circular sections; arc meets the port shoulder at 86.96 deg as in the real part",
+  "Straight spigot bore 88.3 mm long (as the real part), so the inlet moves with the radius; inlet centre 54.0 mm above and spigot entry 145.1 mm beside the Venturi inlet face",
+  "Long-radius reducing bend installed with the 1in port DOWN (spigot horizontal toward the pump)",
+  "R2_U_t13.5_n22 plain spigot press-fitted into the reducer's 1in port and seated on the port shoulder (18.0 mm deep); bore steps 31.16 -> 31.20 mm, flush",
+  "Inlet extension of 130 mm at the spigot bore stands in for the rubber coupler and pump spout",
+  "Half domain: symmetric about the bend plane (the chlorine port is not modelled)"
+ ],
+ "lrp": {
+  "bend_radius_mm": 57.08,
+  "default_radius_mm": 76.11,
+  "radius_ratio": 0.7499671528051505,
+  "r_over_d_spigot": 1.2987485779294652,
+  "phi_end_deg": 86.957,
+  "last_section_deg": 84.40168882054809,
+  "n_sections": 31,
+  "reduction_law": "r(t) = 21.975 -6.44246 t +0.10580 t^2 -0.05834 t^3, t = phi/phi_end",
+  "spigot_bore_mm": 43.95,
+  "spigot_straight_mm": 88.3,
+  "port_bore_mm": 31.16,
+  "bend_start_y": 56.999515820434226,
+  "spigot_axis_x": 54.04988511173747,
+  "centreline_length_mm": 86.62951446304494,
+  "source": "measured from lr1 STEP sections 2026-11-26"
+ }
+}

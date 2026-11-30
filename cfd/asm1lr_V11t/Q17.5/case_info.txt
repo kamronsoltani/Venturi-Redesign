@@ -1,0 +1,9 @@
+assembly asm1lr_V11t
+Q_lpm 17.5
+level medium
+background_cell_m 0.0016
+U_inlet_m_s 0.192256
+k_inlet 0.000138608
+omega_inlet 6.98678
+wall_treatment wall functions (nutkWallFunction, omegaWallFunction)
+half_domain yes (symmetry z=0)

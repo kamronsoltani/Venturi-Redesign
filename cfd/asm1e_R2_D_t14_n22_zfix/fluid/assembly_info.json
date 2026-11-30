@@ -1,0 +1,161 @@
+{
+ "frame": "mm; Venturi axis = x, flow -x (down, gravity -x); leg toward the pump = +y, flow -y; z>=0 half",
+ "upstream": "esig1",
+ "venturi": "R2_D_t14_n22",
+ "vane": false,
+ "engage_mm": 16.78608695652174,
+ "esig_end_face_y": 22.10391304347826,
+ "venturi_inlet_x": -15.88,
+ "outlet_x": -140.88,
+ "inlet_y": 393.3239130434783,
+ "inlet_centre_x": 8.645,
+ "inlet_radius": 21.965,
+ "inlet_extension_mm": 130.0,
+ "spigot_entry_y": 263.3239130434783,
+ "port_x": -56.510000000000005,
+ "port_side": "not modelled; wall pressure sampled all round",
+ "diffuser_start_mm": 47.63,
+ "diffuser_end_mm": 118.45,
+ "venturi_wall": [
+  [
+   0.0,
+   15.6
+  ],
+  [
+   21.310432556024605,
+   7.844192975801455
+  ],
+  [
+   21.581536860126047,
+   7.748666321203633
+  ],
+  [
+   21.8545452316193,
+   7.658725704485828
+  ],
+  [
+   22.12934258509926,
+   7.574409039695343
+  ],
+  [
+   22.40581308102379,
+   7.495751870128792
+  ],
+  [
+   22.683840174545388,
+   7.42278735334898
+  ],
+  [
+   22.963306664640083,
+   7.355546247207496
+  ],
+  [
+   23.244094743512996,
+   7.294056896878873
+  ],
+  [
+   23.526086046259678,
+   7.2383452229118355
+  ],
+  [
+   23.80916170076225,
+   7.1884347103025785
+  ],
+  [
+   24.093202377799425,
+   7.144346398594811
+  ],
+  [
+   24.378088341349166,
+   7.106098873010607
+  ],
+  [
+   24.663699499062847,
+   7.073708256615909
+  ],
+  [
+   24.949915452889634,
+   7.047188203523925
+  ],
+  [
+   25.2366155498297,
+   7.0265498931392845
+  ],
+  [
+   25.52367893279497,
+   7.011802025445432
+  ],
+  [
+   25.810984591555815,
+   7.002950817337176
+  ],
+  [
+   26.098411413752387,
+   7.0
+  ],
+  [
+   40.63,
+   7.0
+  ],
+  [
+   47.14132754257006,
+   7.0
+  ],
+  [
+   47.38555222445445,
+   7.002130365489238
+  ],
+  [
+   47.62970257950543,
+   7.008520813605932
+  ],
+  [
+   47.87370430351004,
+   7.019169399494354
+  ],
+  [
+   48.11748313748943,
+   7.034072882385944
+  ],
+  [
+   118.45,
+   11.95
+  ],
+  [
+   122.0,
+   11.0
+  ],
+  [
+   125.0,
+   11.0
+  ]
+ ],
+ "fluid_volume_mm3_half": 233520,
+ "bbox_mm": [
+  -140.880280238357,
+  38.17245847914928,
+  -15.665925271327755,
+  393.3241932818352,
+  32.63971179329524
+ ],
+ "inside_point_mm": [
+  0.0,
+  100.0,
+  5.0
+ ],
+ "fine_box_mm": [
+  -141.88,
+  -18.0,
+  -1.0,
+  16.0,
+  34.10391304347826,
+  25.0
+ ],
+ "assumptions": [
+  "1in E-Sig NPT male engaged 16.8 mm into the McMaster 4880K464 elbow (L1 10.2 mm + 3 wrench turns); thread cavity to the shoulder modelled as a 29.3 mm cylinder",
+  "R2_D_t14_n22 plain 33.4 mm spigot press-fitted and seated on the Venturi-leg socket shoulder (leg treated as a 1in slip socket); 26.4 mm elbow bore steps to the 31.2 mm Venturi mouth",
+  "1in E-Sig flat side down (spigot end high, S-curve drops to the elbow)",
+  "Inlet extension of 130 mm at the spigot bore stands in for the rubber coupler and pump spout",
+  "Half domain: symmetric about the bend plane (the chlorine port is not modelled)"
+ ]
+}

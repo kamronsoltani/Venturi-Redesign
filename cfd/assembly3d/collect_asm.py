@@ -11,6 +11,17 @@ UPSTREAM = {
     "asm34": "3/4in E-Sig (flat side down) + 3/4in threaded elbow",
     "asm1e": "1in E-Sig (flat side down) + 1in elbow",
     "asm1lr": "1in long-radius reducer",
+    "asm1p": "pipe rig: straight 1in Sch 40 pipe + 1in NPT elbow",
+    "asm1pt": "pipe rig, threaded 1in NPT rig variant of the Venturi (26 mm mouth, screwed in L1 + 2 turns)",
+    "asm34lr": "3/4in E-Sig (flat side down) + 3/4in long-radius elbow (no reduction)",
+    "asm1lrp057": "1in long-radius reducer, bend radius 57 mm (0.75x)",
+    "asm1lrp076": "1in long-radius reducer, parametric, bend radius 76 mm (1x, as measured)",
+    "asm1lrp114": "1in long-radius reducer, bend radius 114 mm (1.5x)",
+    "asm1lrp152": "1in long-radius reducer, bend radius 152 mm (2x)",
+    "asm1lrn114": "1in long-radius reducer with the printed 1in NPT female port (45-deg stop cone 31.16 -> 26.0 mm), 114 mm bend (1.5x), threaded NPT1 Venturi",
+    "asm1lrn076": "1in long-radius reducer with the printed 1in NPT female port (45-deg stop cone 31.16 -> 26.0 mm), 76 mm bend, threaded NPT1 Venturi",
+    "asm1et": "1in E-Sig (flat side down) + McMaster 1in NPT elbow, threaded NPT1 Venturi",
+    "asm34a": "3/4in E-Sig (flat side down) + slim 3/4in NPT F -> 1in NPT M adapter + McMaster 1in NPT elbow, threaded NPT1 Venturi",
 }
 
 

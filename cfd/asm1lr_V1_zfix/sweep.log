@@ -1,0 +1,39 @@
+2026-11-23 21:10:52 sweep start: asm1lr_V1_zfix flows [15] level medium, 2000 iterations, 8 cores
+2026-11-23 21:10:53 Q15: start (mesh from: new; init from: uniform)
+2026-11-23 22:07:06 Q15: done. level_inlet_cm -13.57 static_inlet_cm -13.71 
+2026-11-23 22:07:06 sweep finished
+2026-11-24 12:46:22 sweep start: asm1lr_V1_zfix flows [15] level medium, 2000 iterations, 8 cores
+2026-11-24 12:46:22 Q15: results exist, skipped
+2026-11-24 12:46:22 sweep finished
+2026-11-24 14:45:20 sweep start: asm1lr_V1_zfix flows [10] level medium, 2000 iterations, 8 cores
+2026-11-24 14:45:21 Q10: start (mesh from: new; init from: uniform)
+2026-11-24 15:16:25 Q10: done. level_inlet_cm -16.67 static_inlet_cm -16.73 
+2026-11-24 15:16:25 sweep finished
+2026-11-24 17:04:17 sweep start: asm1lr_V1_zfix flows [20] level medium, 2000 iterations, 8 cores
+2026-11-24 17:04:17 Q20: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10)
+2026-11-24 17:33:48 Q20: done. level_inlet_cm -8.773 static_inlet_cm -9.02 
+2026-11-24 17:33:48 sweep finished
+2026-11-24 19:24:11 sweep start: asm1lr_V1_zfix flows [12.5] level medium, 2000 iterations, 8 cores
+2026-11-24 19:24:11 Q12.5: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10)
+2026-11-24 19:53:05 Q12.5: done. level_inlet_cm -15.34 static_inlet_cm -15.43 
+2026-11-24 19:53:05 sweep finished
+2026-11-24 21:41:57 sweep start: asm1lr_V1_zfix flows [17.5] level medium, 2000 iterations, 8 cores
+2026-11-24 21:41:58 Q17.5: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q20)
+2026-11-24 22:12:59 Q17.5: done. level_inlet_cm -11.16 static_inlet_cm -11.35 
+2026-11-24 22:12:59 sweep finished
+2026-11-25 00:01:23 sweep start: asm1lr_V1_zfix flows [25] level medium, 2000 iterations, 8 cores
+2026-11-25 00:01:23 Q25: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q20)
+2026-11-25 00:30:46 Q25: done. level_inlet_cm -3.481 static_inlet_cm -3.867 
+2026-11-25 00:30:46 sweep finished
+2026-11-25 02:23:35 sweep start: asm1lr_V1_zfix flows [8] level medium, 2000 iterations, 8 cores
+2026-11-25 02:23:35 Q8: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10)
+2026-11-25 02:50:59 Q8: done. level_inlet_cm -17.62 static_inlet_cm -17.66 
+2026-11-25 02:50:59 sweep finished
+2026-11-25 04:40:21 sweep start: asm1lr_V1_zfix flows [30] level medium, 2000 iterations, 8 cores
+2026-11-25 04:40:21 Q30: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q25)
+2026-11-25 05:09:52 Q30: done. level_inlet_cm 2.817 static_inlet_cm 2.262 
+2026-11-25 05:09:52 sweep finished
+2026-11-25 07:01:54 sweep start: asm1lr_V1_zfix flows [6] level medium, 2000 iterations, 8 cores
+2026-11-25 07:01:54 Q6: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1lr_V1_zfix/Q8)
+2026-11-25 07:31:12 Q6: done. level_inlet_cm -18.45 static_inlet_cm -18.47 
+2026-11-25 07:31:12 sweep finished

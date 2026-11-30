@@ -58,3 +58,390 @@ V4,port axis,30.63,14.00
 V4,throat end (fillet R14),37.63,14.00
 V4,diffuser end,152.03,30.00
 V4,outlet face,153.00,30.00
+V12,inlet face (cone starts here),0.00,31.20
+V12,throat start (fillet R14),23.63,12.00
+V12,port axis,30.63,12.00
+V12,throat end (fillet R14),37.63,12.00
+V12,diffuser end,123.43,26.00
+V12,outlet face,125.00,26.00
+V11,inlet face (cone starts here),0.00,31.20
+V11,throat start (fillet R14),23.63,11.00
+V11,port axis,30.63,11.00
+V11,throat end (fillet R14),37.63,11.00
+V11,diffuser end,123.43,26.00
+V11,outlet face,125.00,26.00
+V10,inlet face (cone starts here),0.00,31.20
+V10,throat start (fillet R14),23.63,10.00
+V10,port axis,30.63,10.00
+V10,throat end (fillet R14),37.63,10.00
+V10,diffuser end,123.43,26.00
+V10,outlet face,125.00,26.00
+V11t,inlet face (cone starts here),0.00,31.20
+V11t,throat start (fillet R14),23.63,11.00
+V11t,port axis,30.63,11.00
+V11t,throat end (fillet R14),37.63,11.00
+V11t,diffuser end,123.43,23.00
+V11t,outlet face,125.00,23.00
+R1_t14_n26,inlet face (cone starts here),0.00,31.20
+R1_t14_n26,throat start (fillet R14),23.63,14.00
+R1_t14_n26,port axis,30.63,14.00
+R1_t14_n26,throat end (fillet R14),37.63,14.00
+R1_t14_n26,diffuser end,123.43,26.00
+R1_t14_n26,outlet face,125.00,26.00
+R1_t14_n23,inlet face (cone starts here),0.00,31.20
+R1_t14_n23,throat start (fillet R14),23.63,14.00
+R1_t14_n23,port axis,30.63,14.00
+R1_t14_n23,throat end (fillet R14),37.63,14.00
+R1_t14_n23,diffuser end,117.86,25.22
+R1_t14_n23,outlet nozzle end,122.00,23.00
+R1_t14_n23,outlet face,125.00,23.00
+R1_t14_n20,inlet face (cone starts here),0.00,31.20
+R1_t14_n20,throat start (fillet R14),23.63,14.00
+R1_t14_n20,port axis,30.63,14.00
+R1_t14_n20,throat end (fillet R14),37.63,14.00
+R1_t14_n20,diffuser end,113.42,24.60
+R1_t14_n20,outlet nozzle end,122.00,20.00
+R1_t14_n20,outlet face,125.00,20.00
+R1_t15_n26,inlet face (cone starts here),0.00,31.20
+R1_t15_n26,throat start (fillet R14),22.25,15.00
+R1_t15_n26,port axis,29.25,15.00
+R1_t15_n26,throat end (fillet R14),36.25,15.00
+R1_t15_n26,diffuser end,114.91,26.00
+R1_t15_n26,outlet face,125.00,26.00
+R1_t15_n23,inlet face (cone starts here),0.00,31.20
+R1_t15_n23,throat start (fillet R14),22.25,15.00
+R1_t15_n23,port axis,29.25,15.00
+R1_t15_n23,throat end (fillet R14),36.25,15.00
+R1_t15_n23,diffuser end,114.91,26.00
+R1_t15_n23,outlet nozzle start,116.40,26.00
+R1_t15_n23,outlet nozzle end,122.00,23.00
+R1_t15_n23,outlet face,125.00,23.00
+R1_t15_n20,inlet face (cone starts here),0.00,31.20
+R1_t15_n20,throat start (fillet R14),22.25,15.00
+R1_t15_n20,port axis,29.25,15.00
+R1_t15_n20,throat end (fillet R14),36.25,15.00
+R1_t15_n20,diffuser end,111.65,25.54
+R1_t15_n20,outlet nozzle end,122.00,20.00
+R1_t15_n20,outlet face,125.00,20.00
+R1_t16_n26,inlet face (cone starts here),0.00,31.20
+R1_t16_n26,throat start (fillet R14),20.88,16.00
+R1_t16_n26,port axis,27.88,16.00
+R1_t16_n26,throat end (fillet R14),34.88,16.00
+R1_t16_n26,diffuser end,106.38,26.00
+R1_t16_n26,outlet face,125.00,26.00
+R1_t16_n23,inlet face (cone starts here),0.00,31.20
+R1_t16_n23,throat start (fillet R14),20.88,16.00
+R1_t16_n23,port axis,27.88,16.00
+R1_t16_n23,throat end (fillet R14),34.88,16.00
+R1_t16_n23,diffuser end,106.38,26.00
+R1_t16_n23,outlet nozzle start,116.40,26.00
+R1_t16_n23,outlet nozzle end,122.00,23.00
+R1_t16_n23,outlet face,125.00,23.00
+R1_t16_n20,inlet face (cone starts here),0.00,31.20
+R1_t16_n20,throat start (fillet R14),20.88,16.00
+R1_t16_n20,port axis,27.88,16.00
+R1_t16_n20,throat end (fillet R14),34.88,16.00
+R1_t16_n20,diffuser end,106.38,26.00
+R1_t16_n20,outlet nozzle start,110.80,26.00
+R1_t16_n20,outlet nozzle end,122.00,20.00
+R1_t16_n20,outlet face,125.00,20.00
+R1_t12.5_n26,inlet face (cone starts here),0.00,31.20
+R1_t12.5_n26,throat start (fillet R14),25.69,12.50
+R1_t12.5_n26,port axis,32.69,12.50
+R1_t12.5_n26,throat end (fillet R14),39.69,12.50
+R1_t12.5_n26,diffuser end (outlet face),125.00,24.43
+R1_t12.5_n23,inlet face (cone starts here),0.00,31.20
+R1_t12.5_n23,throat start (fillet R14),25.69,12.50
+R1_t12.5_n23,port axis,32.69,12.50
+R1_t12.5_n23,throat end (fillet R14),39.69,12.50
+R1_t12.5_n23,diffuser end,120.50,23.80
+R1_t12.5_n23,outlet nozzle end,122.00,23.00
+R1_t12.5_n23,outlet face,125.00,23.00
+R1_t12.5_n20,inlet face (cone starts here),0.00,31.20
+R1_t12.5_n20,throat start (fillet R14),25.69,12.50
+R1_t12.5_n20,port axis,32.69,12.50
+R1_t12.5_n20,throat end (fillet R14),39.69,12.50
+R1_t12.5_n20,diffuser end,116.06,23.18
+R1_t12.5_n20,outlet nozzle end,122.00,20.00
+R1_t12.5_n20,outlet face,125.00,20.00
+R1_t13_n26,inlet face (cone starts here),0.00,31.20
+R1_t13_n26,throat start (fillet R14),25.00,13.00
+R1_t13_n26,port axis,32.00,13.00
+R1_t13_n26,throat end (fillet R14),39.00,13.00
+R1_t13_n26,diffuser end (outlet face),125.00,25.03
+R1_t13_n23,inlet face (cone starts here),0.00,31.20
+R1_t13_n23,throat start (fillet R14),25.00,13.00
+R1_t13_n23,port axis,32.00,13.00
+R1_t13_n23,throat end (fillet R14),39.00,13.00
+R1_t13_n23,diffuser end,119.62,24.27
+R1_t13_n23,outlet nozzle end,122.00,23.00
+R1_t13_n23,outlet face,125.00,23.00
+R1_t13_n20,inlet face (cone starts here),0.00,31.20
+R1_t13_n20,throat start (fillet R14),25.00,13.00
+R1_t13_n20,port axis,32.00,13.00
+R1_t13_n20,throat end (fillet R14),39.00,13.00
+R1_t13_n20,diffuser end,115.18,23.65
+R1_t13_n20,outlet nozzle end,122.00,20.00
+R1_t13_n20,outlet face,125.00,20.00
+R1_t13.5_n26,inlet face (cone starts here),0.00,31.20
+R1_t13.5_n26,throat start (fillet R14),24.32,13.50
+R1_t13.5_n26,port axis,31.32,13.50
+R1_t13.5_n26,throat end (fillet R14),38.32,13.50
+R1_t13.5_n26,diffuser end (outlet face),125.00,25.62
+R1_t13.5_n23,inlet face (cone starts here),0.00,31.20
+R1_t13.5_n23,throat start (fillet R14),24.32,13.50
+R1_t13.5_n23,port axis,31.32,13.50
+R1_t13.5_n23,throat end (fillet R14),38.32,13.50
+R1_t13.5_n23,diffuser end,118.74,24.75
+R1_t13.5_n23,outlet nozzle end,122.00,23.00
+R1_t13.5_n23,outlet face,125.00,23.00
+R1_t13.5_n20,inlet face (cone starts here),0.00,31.20
+R1_t13.5_n20,throat start (fillet R14),24.32,13.50
+R1_t13.5_n20,port axis,31.32,13.50
+R1_t13.5_n20,throat end (fillet R14),38.32,13.50
+R1_t13.5_n20,diffuser end,114.30,24.13
+R1_t13.5_n20,outlet nozzle end,122.00,20.00
+R1_t13.5_n20,outlet face,125.00,20.00
+R2_U_t12.5_n20,inlet face (cone starts here),0.00,31.20
+R2_U_t12.5_n20,throat start (fillet R14),16.19,12.50
+R2_U_t12.5_n20,port axis,23.19,12.50
+R2_U_t12.5_n20,throat end (fillet R14),30.19,12.50
+R2_U_t12.5_n20,diffuser end,114.10,24.23
+R2_U_t12.5_n20,outlet nozzle end,122.00,20.00
+R2_U_t12.5_n20,outlet face,125.00,20.00
+R2_U_t12.5_n22,inlet face (cone starts here),0.00,31.20
+R2_U_t12.5_n22,throat start (fillet R14),16.19,12.50
+R2_U_t12.5_n22,port axis,23.19,12.50
+R2_U_t12.5_n22,throat end (fillet R14),30.19,12.50
+R2_U_t12.5_n22,diffuser end,117.06,24.65
+R2_U_t12.5_n22,outlet nozzle end,122.00,22.00
+R2_U_t12.5_n22,outlet face,125.00,22.00
+R2_U_t13_n20,inlet face (cone starts here),0.00,31.20
+R2_U_t13_n20,throat start (fillet R14),15.76,13.00
+R2_U_t13_n20,port axis,22.76,13.00
+R2_U_t13_n20,throat end (fillet R14),29.76,13.00
+R2_U_t13_n20,diffuser end,113.27,24.68
+R2_U_t13_n20,outlet nozzle end,122.00,20.00
+R2_U_t13_n20,outlet face,125.00,20.00
+R2_U_t13_n22,inlet face (cone starts here),0.00,31.20
+R2_U_t13_n22,throat start (fillet R14),15.76,13.00
+R2_U_t13_n22,port axis,22.76,13.00
+R2_U_t13_n22,throat end (fillet R14),29.76,13.00
+R2_U_t13_n22,diffuser end,116.23,25.09
+R2_U_t13_n22,outlet nozzle end,122.00,22.00
+R2_U_t13_n22,outlet face,125.00,22.00
+R2_U_t13.5_n20,inlet face (cone starts here),0.00,31.20
+R2_U_t13.5_n20,throat start (fillet R14),15.33,13.50
+R2_U_t13.5_n20,port axis,22.33,13.50
+R2_U_t13.5_n20,throat end (fillet R14),29.33,13.50
+R2_U_t13.5_n20,diffuser end,112.44,25.12
+R2_U_t13.5_n20,outlet nozzle end,122.00,20.00
+R2_U_t13.5_n20,outlet face,125.00,20.00
+R2_U_t13.5_n22,inlet face (cone starts here),0.00,31.20
+R2_U_t13.5_n22,throat start (fillet R14),15.33,13.50
+R2_U_t13.5_n22,port axis,22.33,13.50
+R2_U_t13.5_n22,throat end (fillet R14),29.33,13.50
+R2_U_t13.5_n22,diffuser end,115.40,25.54
+R2_U_t13.5_n22,outlet nozzle end,122.00,22.00
+R2_U_t13.5_n22,outlet face,125.00,22.00
+R2_D_t13.5_n20,inlet face (cone starts here),0.00,31.20
+R2_D_t13.5_n20,throat start (fillet R14),24.32,13.50
+R2_D_t13.5_n20,port axis,41.32,13.50
+R2_D_t13.5_n20,throat end (fillet R14),48.32,13.50
+R2_D_t13.5_n20,diffuser end,116.37,23.02
+R2_D_t13.5_n20,outlet nozzle end,122.00,20.00
+R2_D_t13.5_n20,outlet face,125.00,20.00
+R2_D_t13.5_n22,inlet face (cone starts here),0.00,31.20
+R2_D_t13.5_n22,throat start (fillet R14),24.32,13.50
+R2_D_t13.5_n22,port axis,41.32,13.50
+R2_D_t13.5_n22,throat end (fillet R14),48.32,13.50
+R2_D_t13.5_n22,diffuser end,119.33,23.43
+R2_D_t13.5_n22,outlet nozzle end,122.00,22.00
+R2_D_t13.5_n22,outlet face,125.00,22.00
+R2_D_t14_n20,inlet face (cone starts here),0.00,31.20
+R2_D_t14_n20,throat start (fillet R14),23.63,14.00
+R2_D_t14_n20,port axis,40.63,14.00
+R2_D_t14_n20,throat end (fillet R14),47.63,14.00
+R2_D_t14_n20,diffuser end,115.49,23.49
+R2_D_t14_n20,outlet nozzle end,122.00,20.00
+R2_D_t14_n20,outlet face,125.00,20.00
+R2_D_t14_n22,inlet face (cone starts here),0.00,31.20
+R2_D_t14_n22,throat start (fillet R14),23.63,14.00
+R2_D_t14_n22,port axis,40.63,14.00
+R2_D_t14_n22,throat end (fillet R14),47.63,14.00
+R2_D_t14_n22,diffuser end,118.45,23.90
+R2_D_t14_n22,outlet nozzle end,122.00,22.00
+R2_D_t14_n22,outlet face,125.00,22.00
+R2_0_t12.5_n22,inlet face (cone starts here),0.00,31.20
+R2_0_t12.5_n22,throat start (fillet R14),25.69,12.50
+R2_0_t12.5_n22,port axis,32.69,12.50
+R2_0_t12.5_n22,throat end (fillet R14),39.69,12.50
+R2_0_t12.5_n22,diffuser end,119.02,23.60
+R2_0_t12.5_n22,outlet nozzle end,122.00,22.00
+R2_0_t12.5_n22,outlet face,125.00,22.00
+R2_0_t13_n22,inlet face (cone starts here),0.00,31.20
+R2_0_t13_n22,throat start (fillet R14),25.00,13.00
+R2_0_t13_n22,port axis,32.00,13.00
+R2_0_t13_n22,throat end (fillet R14),39.00,13.00
+R2_0_t13_n22,diffuser end,118.14,24.07
+R2_0_t13_n22,outlet nozzle end,122.00,22.00
+R2_0_t13_n22,outlet face,125.00,22.00
+R2_0_t13.5_n22,inlet face (cone starts here),0.00,31.20
+R2_0_t13.5_n22,throat start (fillet R14),24.32,13.50
+R2_0_t13.5_n22,port axis,31.32,13.50
+R2_0_t13.5_n22,throat end (fillet R14),38.32,13.50
+R2_0_t13.5_n22,diffuser end,117.26,24.54
+R2_0_t13.5_n22,outlet nozzle end,122.00,22.00
+R2_0_t13.5_n22,outlet face,125.00,22.00
+R2_0_t14_n22,inlet face (cone starts here),0.00,31.20
+R2_0_t14_n22,throat start (fillet R14),23.63,14.00
+R2_0_t14_n22,port axis,30.63,14.00
+R2_0_t14_n22,throat end (fillet R14),37.63,14.00
+R2_0_t14_n22,diffuser end,116.38,25.01
+R2_0_t14_n22,outlet nozzle end,122.00,22.00
+R2_0_t14_n22,outlet face,125.00,22.00
+R3_t13_d3,inlet face (cone starts here),0.00,31.20
+R3_t13_d3,throat start (fillet R14),25.00,13.00
+R3_t13_d3,port axis,32.00,13.00
+R3_t13_d3,throat end (fillet R14),39.00,13.00
+R3_t13_d3,diffuser end (outlet face),125.00,22.01
+R3_t13_d5,inlet face (cone starts here),0.00,31.20
+R3_t13_d5,throat start (fillet R14),25.00,13.00
+R3_t13_d5,port axis,32.00,13.00
+R3_t13_d5,throat end (fillet R14),39.00,13.00
+R3_t13_d5,diffuser end,113.30,26.00
+R3_t13_d5,outlet nozzle start,114.54,26.00
+R3_t13_d5,outlet nozzle end,122.00,22.00
+R3_t13_d5,outlet face,125.00,22.00
+R3_t13_d6,inlet face (cone starts here),0.00,31.20
+R3_t13_d6,throat start (fillet R14),25.00,13.00
+R3_t13_d6,port axis,32.00,13.00
+R3_t13_d6,throat end (fillet R14),39.00,13.00
+R3_t13_d6,diffuser end,100.85,26.00
+R3_t13_d6,outlet nozzle start,114.54,26.00
+R3_t13_d6,outlet nozzle end,122.00,22.00
+R3_t13_d6,outlet face,125.00,22.00
+R3_t13_c15,inlet face (cone starts here),0.00,31.20
+R3_t13_c15,throat start (fillet R14),33.96,13.00
+R3_t13_c15,port axis,40.96,13.00
+R3_t13_c15,throat end (fillet R14),47.96,13.00
+R3_t13_c15,diffuser end,120.00,23.07
+R3_t13_c15,outlet nozzle end,122.00,22.00
+R3_t13_c15,outlet face,125.00,22.00
+R3_t13_L8,inlet face (cone starts here),0.00,31.20
+R3_t13_L8,throat start (fillet R14),25.00,13.00
+R3_t13_L8,port axis,29.00,13.00
+R3_t13_L8,throat end (fillet R14),33.00,13.00
+R3_t13_L8,diffuser end,116.90,24.73
+R3_t13_L8,outlet nozzle end,122.00,22.00
+R3_t13_L8,outlet face,125.00,22.00
+R3_t13_L22,inlet face (cone starts here),0.00,31.20
+R3_t13_L22,throat start (fillet R14),25.00,13.00
+R3_t13_L22,port axis,36.00,13.00
+R3_t13_L22,throat end (fillet R14),47.00,13.00
+R3_t13_L22,diffuser end,119.80,23.18
+R3_t13_L22,outlet nozzle end,122.00,22.00
+R3_t13_L22,outlet face,125.00,22.00
+R3_t13_p35,inlet face (cone starts here),0.00,31.20
+R3_t13_p35,throat start (fillet R14),25.00,13.00
+R3_t13_p35,port axis,28.50,13.00
+R3_t13_p35,throat end (fillet R14),39.00,13.00
+R3_t13_p35,diffuser end,118.14,24.07
+R3_t13_p35,outlet nozzle end,122.00,22.00
+R3_t13_p35,outlet face,125.00,22.00
+R3_t13.5_d3,inlet face (cone starts here),0.00,31.20
+R3_t13.5_d3,throat start (fillet R14),24.32,13.50
+R3_t13.5_d3,port axis,31.32,13.50
+R3_t13.5_d3,throat end (fillet R14),38.32,13.50
+R3_t13.5_d3,diffuser end (outlet face),125.00,22.59
+R3_t13.5_d5,inlet face (cone starts here),0.00,31.20
+R3_t13.5_d5,throat start (fillet R14),24.32,13.50
+R3_t13.5_d5,port axis,31.32,13.50
+R3_t13.5_d5,throat end (fillet R14),38.32,13.50
+R3_t13.5_d5,diffuser end,109.75,26.00
+R3_t13.5_d5,outlet nozzle start,114.54,26.00
+R3_t13.5_d5,outlet nozzle end,122.00,22.00
+R3_t13.5_d5,outlet face,125.00,22.00
+R3_t13.5_d6,inlet face (cone starts here),0.00,31.20
+R3_t13.5_d6,throat start (fillet R14),24.32,13.50
+R3_t13.5_d6,port axis,31.32,13.50
+R3_t13.5_d6,throat end (fillet R14),38.32,13.50
+R3_t13.5_d6,diffuser end,97.78,26.00
+R3_t13.5_d6,outlet nozzle start,114.54,26.00
+R3_t13.5_d6,outlet nozzle end,122.00,22.00
+R3_t13.5_d6,outlet face,125.00,22.00
+R3_t13.5_c15,inlet face (cone starts here),0.00,31.20
+R3_t13.5_c15,throat start (fillet R14),33.03,13.50
+R3_t13.5_c15,port axis,40.03,13.50
+R3_t13.5_c15,throat end (fillet R14),47.03,13.50
+R3_t13.5_c15,diffuser end,119.06,23.57
+R3_t13.5_c15,outlet nozzle end,122.00,22.00
+R3_t13.5_c15,outlet face,125.00,22.00
+R3_t13.5_L8,inlet face (cone starts here),0.00,31.20
+R3_t13.5_L8,throat start (fillet R14),24.32,13.50
+R3_t13.5_L8,port axis,28.32,13.50
+R3_t13.5_L8,throat end (fillet R14),32.32,13.50
+R3_t13.5_L8,diffuser end,116.02,25.21
+R3_t13.5_L8,outlet nozzle end,122.00,22.00
+R3_t13.5_L8,outlet face,125.00,22.00
+R3_t13.5_L22,inlet face (cone starts here),0.00,31.20
+R3_t13.5_L22,throat start (fillet R14),24.32,13.50
+R3_t13.5_L22,port axis,35.32,13.50
+R3_t13.5_L22,throat end (fillet R14),46.32,13.50
+R3_t13.5_L22,diffuser end,118.91,23.65
+R3_t13.5_L22,outlet nozzle end,122.00,22.00
+R3_t13.5_L22,outlet face,125.00,22.00
+R3_t13.5_p35,inlet face (cone starts here),0.00,31.20
+R3_t13.5_p35,throat start (fillet R14),24.32,13.50
+R3_t13.5_p35,port axis,27.82,13.50
+R3_t13.5_p35,throat end (fillet R14),38.32,13.50
+R3_t13.5_p35,diffuser end,117.26,24.54
+R3_t13.5_p35,outlet nozzle end,122.00,22.00
+R3_t13.5_p35,outlet face,125.00,22.00
+R2_U_t13_n22_NPT1,inlet face (26.0 mm mouth of the 1in NPT rig variant),0.00,26.00
+R2_U_t13_n22_NPT1,cone starts here (mouth held 4.5 mm),4.50,26.00
+R2_U_t13_n22_NPT1,throat start (fillet R14),15.76,13.00
+R2_U_t13_n22_NPT1,port axis,22.76,13.00
+R2_U_t13_n22_NPT1,throat end (fillet R14),29.76,13.00
+R2_U_t13_n22_NPT1,diffuser end,116.23,25.09
+R2_U_t13_n22_NPT1,outlet nozzle end,122.00,22.00
+R2_U_t13_n22_NPT1,outlet face,125.00,22.00
+R2_U_t13.5_n22_NPT1,inlet face (26.0 mm mouth of the 1in NPT rig variant),0.00,26.00
+R2_U_t13.5_n22_NPT1,cone starts here (mouth held 4.5 mm),4.50,26.00
+R2_U_t13.5_n22_NPT1,throat start (fillet R14),15.33,13.50
+R2_U_t13.5_n22_NPT1,port axis,22.33,13.50
+R2_U_t13.5_n22_NPT1,throat end (fillet R14),29.33,13.50
+R2_U_t13.5_n22_NPT1,diffuser end,115.40,25.54
+R2_U_t13.5_n22_NPT1,outlet nozzle end,122.00,22.00
+R2_U_t13.5_n22_NPT1,outlet face,125.00,22.00
+R2_D_t14_n22_NPT1,inlet face (26.0 mm mouth of the 1in NPT rig variant),0.00,26.00
+R2_D_t14_n22_NPT1,cone starts here (mouth held 7.14 mm),7.14,26.00
+R2_D_t14_n22_NPT1,throat start (fillet R14),23.63,14.00
+R2_D_t14_n22_NPT1,port axis,40.63,14.00
+R2_D_t14_n22_NPT1,throat end (fillet R14),47.63,14.00
+R2_D_t14_n22_NPT1,diffuser end,118.45,23.90
+R2_D_t14_n22_NPT1,outlet nozzle end,122.00,22.00
+R2_D_t14_n22_NPT1,outlet face,125.00,22.00
+R1_t13.5_n20_NPT1,inlet face (26.0 mm mouth of the 1in NPT rig variant),0.00,26.00
+R1_t13.5_n20_NPT1,cone starts here (mouth held 7.14 mm),7.14,26.00
+R1_t13.5_n20_NPT1,throat start (fillet R14),24.32,13.50
+R1_t13.5_n20_NPT1,port axis,31.32,13.50
+R1_t13.5_n20_NPT1,throat end (fillet R14),38.32,13.50
+R1_t13.5_n20_NPT1,diffuser end,114.30,24.13
+R1_t13.5_n20_NPT1,outlet nozzle end,122.00,20.00
+R1_t13.5_n20_NPT1,outlet face,125.00,20.00
+R1_t13_n20_NPT1,inlet face (26.0 mm mouth of the 1in NPT rig variant),0.00,26.00
+R1_t13_n20_NPT1,cone starts here (mouth held 7.14 mm),7.14,26.00
+R1_t13_n20_NPT1,throat start (fillet R14),25.00,13.00
+R1_t13_n20_NPT1,port axis,32.00,13.00
+R1_t13_n20_NPT1,throat end (fillet R14),39.00,13.00
+R1_t13_n20_NPT1,diffuser end,115.18,23.65
+R1_t13_n20_NPT1,outlet nozzle end,122.00,20.00
+R1_t13_n20_NPT1,outlet face,125.00,20.00
+V1_NPT1,inlet face (26.0 mm mouth of the 1in NPT rig variant),0.00,26.00
+V1_NPT1,cone starts here (mouth held 7.14 mm),7.14,26.00
+V1_NPT1,throat start (fillet R14),23.63,14.00
+V1_NPT1,port axis,30.63,14.00
+V1_NPT1,throat end (fillet R14),37.63,14.00
+V1_NPT1,diffuser end,123.43,26.00
+V1_NPT1,outlet face,125.00,26.00

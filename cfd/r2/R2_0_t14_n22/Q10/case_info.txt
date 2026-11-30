@@ -1,0 +1,8 @@
+geometry R2_0_t14_n22
+Q_lpm 10
+level medium
+U_inlet_m_s 0.217997
+k_inlet 0.000178209
+omega_inlet 11.1597
+mixing_length_m 0.002184
+initial_U plug

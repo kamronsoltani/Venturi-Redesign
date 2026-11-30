@@ -1,0 +1,18 @@
+2026-11-27 00:41:28 sweep start: asm1p_V1_zfix flows [20 10 30 6 45 15 70 100] level medium, 2000 iterations, 8 cores
+2026-11-27 00:41:28 Q20: start (mesh from: new; init from: uniform)
+2026-11-27 01:15:33 Q20: done. level_inlet_cm -3.224 static_inlet_cm -5.063 
+2026-11-27 01:15:34 Q10: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q20; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q20)
+2026-11-27 01:47:10 Q10: done. level_inlet_cm -10.67 static_inlet_cm -11.13 
+2026-11-27 01:47:10 Q30: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q20)
+2026-11-27 02:18:29 Q30: done. level_inlet_cm 9.686 static_inlet_cm 5.549 
+2026-11-27 02:18:29 Q6: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q10)
+2026-11-27 02:48:44 Q6: done. level_inlet_cm -12.73 static_inlet_cm -12.9 
+2026-11-27 02:48:45 Q45: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q30)
+2026-11-27 03:12:06 Q45: done. level_inlet_cm 43.46 static_inlet_cm 34.15 
+2026-11-27 03:12:07 Q15: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q10)
+2026-11-27 03:31:42 Q15: done. level_inlet_cm -7.784 static_inlet_cm -8.819 
+2026-11-27 03:31:43 Q70: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q45)
+2026-11-27 03:50:56 Q70: done. level_inlet_cm 129.7 static_inlet_cm 107.1 
+2026-11-27 03:50:57 Q100: start (mesh from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q10; init from: /home/pickering/turitap_cfd/Venturi-Redesign/cfd/asm1p_V1_zfix/Q70)
+2026-11-27 04:10:17 Q100: done. level_inlet_cm 282.3 static_inlet_cm 236.4 
+2026-11-27 04:10:17 sweep finished

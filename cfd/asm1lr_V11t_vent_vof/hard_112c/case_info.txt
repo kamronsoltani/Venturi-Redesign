@@ -1,0 +1,9 @@
+assembly asm1lr_V11t_vent_vof
+Q_lpm 16.24
+level medium
+background_cell_m 0.0016
+U_inlet_m_s 0.178413
+k_inlet 0.000119367
+omega_inlet 6.48373
+wall_treatment wall functions (nutkWallFunction, omegaWallFunction)
+half_domain yes (symmetry z=0)

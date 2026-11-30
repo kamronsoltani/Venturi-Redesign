@@ -1,0 +1,8 @@
+geometry R1_t14_n26
+Q_lpm 70
+level medium
+U_inlet_m_s 1.52598
+k_inlet 0.00873226
+omega_inlet 78.1178
+mixing_length_m 0.002184
+initial_U plug

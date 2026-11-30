@@ -1,0 +1,8 @@
+geometry current
+Q_lpm 120
+level medium
+U_inlet_m_s 5.48844
+k_inlet 0.112961
+omega_inlet 406.968
+mixing_length_m 0.0015078
+initial_U plug
