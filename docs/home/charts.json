@@ -965,7 +965,7 @@
   {
    "name": "A (NPT print)",
    "asm": "asm1lrn076_R2_U_t13.5_n22_NPT1_zfix",
-   "train": "pipe rig threaded + NPT long-radius 1x (handpump train not run yet)",
+   "train": "pipe rig threaded + NPT long-radius 1x (handpump train running)",
    "note": "the printable A: 26 mm mouth, screwed in",
    "throat": 13.5,
    "profile": [
@@ -1002,8 +1002,18 @@
      22.0
     ]
    ],
-   "suction": [],
-   "level": [],
+   "suction": [
+    [
+     20.0,
+     2.794
+    ]
+   ],
+   "level": [
+    [
+     20.0,
+     -7.66
+    ]
+   ],
    "dose": [
     [
      6.0,
@@ -1043,9 +1053,128 @@
    "spread_6_60": 1.71,
    "spread_6_100": 1.71,
    "suction_6": 1.16,
-   "level_20": null,
+   "level_20": -7.7,
    "overflow_Q": null,
-   "qmax": 100.0
+   "qmax": 20.0
+  },
+  {
+   "name": "E (NPT, 1.5\u00d7 elbow)",
+   "asm": "asm1lrn114_R2_U_t13_n22_NPT1_zfix",
+   "train": "pipe rig threaded + NPT long-radius 1.5x",
+   "note": "the printable E on the 114 mm (1.5x) NPT elbow",
+   "throat": 13.0,
+   "profile": [
+    [
+     0.0,
+     26.0
+    ],
+    [
+     4.5,
+     26.0
+    ],
+    [
+     15.76,
+     13.0
+    ],
+    [
+     22.76,
+     13.0
+    ],
+    [
+     29.76,
+     13.0
+    ],
+    [
+     116.23,
+     25.09
+    ],
+    [
+     122.0,
+     22.0
+    ],
+    [
+     125.0,
+     22.0
+    ]
+   ],
+   "suction": [
+    [
+     20.0,
+     3.106
+    ],
+    [
+     25.0,
+     4.331
+    ],
+    [
+     30.0,
+     5.805
+    ],
+    [
+     35.0,
+     7.529
+    ]
+   ],
+   "level": [
+    [
+     20.0,
+     -9.68
+    ],
+    [
+     25.0,
+     -2.85
+    ],
+    [
+     30.0,
+     5.52
+    ],
+    [
+     35.0,
+     15.56
+    ]
+   ],
+   "dose": [
+    [
+     6.0,
+     1.605
+    ],
+    [
+     10.0,
+     1.169
+    ],
+    [
+     15.0,
+     1.008
+    ],
+    [
+     20.0,
+     1.0
+    ],
+    [
+     30.0,
+     1.064
+    ],
+    [
+     45.0,
+     1.149
+    ],
+    [
+     70.0,
+     1.349
+    ],
+    [
+     100.0,
+     1.604
+    ]
+   ],
+   "piped_mesh": "corrected",
+   "spread_6_30": 1.6,
+   "spread_6_60": 1.6,
+   "spread_6_100": 1.6,
+   "suction_6": 1.19,
+   "level_20": -9.7,
+   "overflow_Q": 30.2,
+   "qmax": 35.0
   },
   {
    "name": "Current part",

@@ -175,7 +175,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
   <div class="figs" data-cat="stage3"></div>
   <div class="grid2">
     <div class="panel"><h2>Water level at the spout vs flow <small>3-D CFD, steady</small></h2><div class="pb"><div id="r2"></div>
-      <p class="note">Above the bore top (+2.2 cm) the pump head fills and the dose jumps; above +5.8 cm the Afridev overflows. Green band: head full but no overflow. Candidates on the 1" long-radius reducer; the current part on its 3/4" train.</p></div></div>
+      <p class="note">Above the bore top (+2.2 cm) the pump head fills and the dose jumps; above +5.8 cm the Afridev overflows. Green band: head full but no overflow. Candidates on the 1" long-radius reducer; NPT prints on the 1× NPT elbow (E also on the 1.5×); the current part on its 3/4" train.</p></div></div>
     <div class="panel"><h2>Port suction vs flow <small>same trains</small></h2><div class="pb"><div id="r3"></div>
       <p class="note">All-round mean at the port. Suction draws the chlorine; at low flow it is set by the water column below the port.</p></div></div>
   </div>
@@ -200,7 +200,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 
   <div class="cat" id="c-designs"><h2>Designs &amp; bore profiles</h2><span>every design in one table</span></div>
   <div class="panel"><h2>Design comparison <small>3-D CFD; highlighted row = existing part</small></h2><div class="pb"><div class="tw"><table id="des"></table></div>
-    <p class="note">Spread = highest ÷ lowest dose on piped flow, measured points only (no extrapolation). Candidates and "V1 (pipe rig)": piped on the pipe rig, level on the 1" long-radius reducer. V1–V12: older 1" long-radius runs (piped spread to the flows run). Overflow = steady flow at which the Afridev level reaches +5.8 cm.</p></div></div>
+    <p class="note">Spread = highest ÷ lowest dose on piped flow, measured points only (no extrapolation). Candidates and V1: piped on the pipe rig, level on the 1" long-radius reducer. V1–V12: older 1" long-radius runs (piped spread to the flows run). Overflow = steady flow at which the Afridev level reaches +5.8 cm.</p></div></div>
   <div class="panel"><h2>Bore profiles <small>diameter along the flow, inlet face at 0 mm</small></h2><div class="pb"><div id="prof"></div>
     <p class="note">Station points joined by straight lines (fillets not drawn). The current part has a 3/4" inlet; the rest a 1" inlet. Click legend entries to compare.</p></div></div>
   <p class="note">Charts: click a legend entry to hide or show a design; hover a point for its value.</p>
@@ -229,7 +229,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const CLR={"Current part":"#24292f","E":"#7a3fb0","A":"#cf222e","E (NPT print)":"#c297ff","A (NPT print)":"#ff8f8f","F (NPT print)":"#7ee2a8","C (NPT print)":"#e3b341","F":"#1a7f37","C":"#b8860b","V1":"#0b5cad","V1 (older lr run)":"#6ea8de","V2":"#d55e00","V3":"#2da44e","V4":"#bf8700","V12":"#a371f7","V11t":"#e7298a","V10":"#8c564b"};
+const CLR={"Current part":"#24292f","E":"#7a3fb0","A":"#cf222e","E (NPT print)":"#c297ff","A (NPT print)":"#ff8f8f","F (NPT print)":"#7ee2a8","C (NPT print)":"#e3b341","E (NPT, 1.5× elbow)":"#8a5cd6","F":"#1a7f37","C":"#b8860b","V1":"#0b5cad","V1 (older lr run)":"#6ea8de","V2":"#d55e00","V3":"#2da44e","V4":"#bf8700","V12":"#a371f7","V11t":"#e7298a","V10":"#8c564b"};
 const OLD=["V1 (older lr run)","V2","V3","V4","V12","V11t","V10"];
 const RCATS=[["matrix","Test matrix"],["stage3","Stage 3 · Handpump"],["stage2","Stage 2 · Pipe rig"],["stage1","Stage 1 · 2-D shapes"],["bench","Bench & model check"],["designs","Designs & bore profiles"]];
 const LBL={done:"Done",active:"In progress",planned:"Planned",open:"Open",pass:"Pass",fail:"Not met",rule:"Rule"};
@@ -328,8 +328,8 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
     series:ser("level",names).map(s=>({...s,pts:s.pts.filter(p=>p[0]<=40)})),bands:[[2.2,5.8,"rgba(26,127,55,.16)"]],hl:[{y:5.8,t:"overflow +5.8 cm",c:"#cf222e",dash:"0"},{y:2.2,t:"bore top +2.2 cm",c:"#9a6700",below:1}]});
   const CAND=["Current part","V1","E","A","F","E (NPT print)","A (NPT print)","F (NPT print)"];
   chart($("o1"),{...doseOpt("o1",CAND),x:[6,100],xt:[6,10,20,30,45,70,100],y:[1,2.8],yt:[1,1.5,2,2.5]});
-  chart($("o2"),lvlOpt("o2",CAND));
-  chart($("r1"),{...doseOpt("r1"),x:[6,100],xt:[6,10,20,30,45,70,100],y:[1,2.8],yt:[1,1.5,2,2.5],hide:OLD});
+  chart($("o2"),lvlOpt("o2",CAND.concat(["E (NPT, 1.5× elbow)"])));
+  chart($("r1"),{...doseOpt("r1"),x:[6,100],xt:[6,10,20,30,45,70,100],y:[1,2.8],yt:[1,1.5,2,2.5],hide:OLD.concat(["E (NPT, 1.5× elbow)"])});
   chart($("r2"),{...lvlOpt("r2"),hide:OLD});
   chart($("r3"),{id:"r3",aria:"Port suction vs flow",x:[0,60],xt:[0,10,20,30,40,50,60],y:[0,26],yt:[0,5,10,15,20,25],xl:"flow, L/min",yl:"port suction, kPa",unit:" kPa",series:ser("suction"),hide:OLD});
   const hp=S.bench.rows.filter(r=>/Handpump/.test(r[0])),ot=S.bench.rows.filter(r=>!/Handpump/.test(r[0]));

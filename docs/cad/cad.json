@@ -276,15 +276,6 @@
   },
   {
    "group": "Prototypes A and B",
-   "name": "TuriTap_HP_A_safe_3-4in_inlet (early export, 95 kB)",
-   "file": "TuriTap_HP_A_safe_3-4in_inlet.step",
-   "path": "TuriTap_HP_A_safe_3-4in_inlet.step",
-   "step": "cad/step/TuriTap_HP_A_safe_3-4in_inlet.step",
-   "stl": "preview/TuriTap_HP_A_safe_3-4in_inlet.stl",
-   "kb": 95
-  },
-  {
-   "group": "Prototypes A and B",
    "name": "TuriTap_HP_A_safe_3-4in_inlet",
    "file": "TuriTap_HP_A_safe_3-4in_inlet.step",
    "path": "geometry/TuriTap_HP_A_safe_3-4in_inlet.step",
@@ -339,7 +330,7 @@
   },
   {
    "group": "Prototype C, integrated elbow",
-   "name": "TuriTap_HP_C_integrated_elbow_1in_crossvane_fluid",
+   "name": "TuriTap_HP_C_integrated_elbow_1in_crossvane_fluid (CFD fluid volume)",
    "file": "TuriTap_HP_C_integrated_elbow_1in_crossvane_fluid.step",
    "path": "geometry/prototype_C/TuriTap_HP_C_integrated_elbow_1in_crossvane_fluid.step",
    "step": "cad/step/geometry/prototype_C/TuriTap_HP_C_integrated_elbow_1in_crossvane_fluid.step",

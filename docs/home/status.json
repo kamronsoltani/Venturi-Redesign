@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 23:40 PST",
- "today": "2026-11-29",
+ "updated": "2026-11-30 00:40 PST",
+ "today": "2026-11-30",
  "strip": [
   [
    "Current phase",
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A fills at 28.8 (press-fit). NPT elbow 1×: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes). 1.5× NPT elbow: E fills at 28.1, overflows at 30.2 (~2 L/min margin); A queued",
+    "A fills at 28.8 (press-fit). NPT elbow 1×: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes). 1.5× NPT elbow: E fills at 28.1, overflows at 30.2 (~2 L/min margin); A running on the 1× NPT elbow (fill ~03:00)",
     "open"
    ],
    [
@@ -225,12 +225,12 @@
   ],
   [
    "NPT elbow fill/overflow: A, F, C, V1, B; A on the 1.5×",
-   "Nov 30 ~14:00",
-   "planned"
+   "Nov 30 ~21:00",
+   "active"
   ],
   [
    "Adapter trains (3/4in E-Sig + 3/4→1in adapter; 1in E-Sig), NPT prints",
-   "Dec 1 ~05:00",
+   "Dec 1 ~16:00",
    "planned"
   ],
   [
@@ -452,11 +452,11 @@
   ],
   [
    "Handpump",
-   "Press-fit long-radius elbow: A fills at 28.8 L/min, E at 27.1. NPT long-radius elbow (what will be printed): E fills at 26.0, right at the Afridev's ~26; A queued."
+   "Press-fit long-radius elbow: A fills at 28.8 L/min, E at 27.1. NPT long-radius elbow (what will be printed): E fills at 26.0 on the 1× (no margin) and 28.1 on the 1.5× (overflow 30.2, ~2 L/min margin); A on the 1× running (fill ~03:00)."
   ],
   [
    "Bend radius",
-   "A bigger bend lowers the Venturi and adds margin. On the 1.5× NPT elbow E's head fills at 28.1 L/min (1× NPT elbow: 26.0), ~2 L/min above the Afridev's ~26; it overflows at 30.2 L/min (measured to 35 L/min)."
+   "A bigger bend lowers the Venturi and adds margin: the 1.5× (114 mm) NPT elbow is what gives E its handpump margin."
   ],
   [
    "Print files",
@@ -552,7 +552,7 @@
       "done"
      ],
      [
-      "running (3/8)",
+      "running (4/8)",
       "active"
      ]
     ]
@@ -562,7 +562,7 @@
     "the printed elbow, 76 mm bend; fill/overflow 20–35 L/min (+6/10/15 for the pulse model on E, A)",
     [
      [
-      "running (0/7)",
+      "running (1/7)",
       "active"
      ],
      [
@@ -619,10 +619,10 @@
    ],
    [
     "Handpump: 1in E-Sig + McMaster elbow + NPT print",
-    "geometry being built (E, A, V1)",
+    "built 11-29; queued behind streams A/B (E, A, V1)",
     [
      [
-      "builder pending",
+      "queued",
       "planned"
      ],
      [
@@ -634,7 +634,7 @@
       "rule"
      ],
      [
-      "builder pending",
+      "queued",
       "planned"
      ],
      [
@@ -642,37 +642,37 @@
       "rule"
      ],
      [
-      "builder pending",
+      "queued",
       "planned"
      ]
     ]
    ],
    [
     "Handpump: 3/4in E-Sig + 3/4→1in adapter + McMaster + NPT print",
-    "geometry being built (all six)",
+    "built 11-29; queued behind streams A/B (all six; E/A/V1 also 6/10/15)",
     [
      [
-      "builder pending",
+      "queued",
       "planned"
      ],
      [
-      "builder pending",
+      "queued",
       "planned"
      ],
      [
-      "builder pending",
+      "queued",
       "planned"
      ],
      [
-      "builder pending",
+      "queued",
       "planned"
      ],
      [
-      "builder pending",
+      "queued",
       "planned"
      ],
      [
-      "builder pending",
+      "queued",
       "planned"
      ]
     ]
