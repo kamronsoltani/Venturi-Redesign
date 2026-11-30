@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 10:50 PST",
+ "updated": "2026-11-30 10:55 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -14,8 +14,8 @@
   ],
   [
    "Next result",
-   "3/4in E-Sig + adapter with E, first case (~09:15); E 1× low flows",
-   "Pipe-rig threaded set: done 08:12"
+   "C 1× NPT elbow Q30, E 1× Q15 (last low flow), adapter E Q30 (~11:20)",
+   "Pipe rig all six done 08:12; first adapter case 09:43"
   ],
   [
    "Bench test",
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "NPT prints: A on the 1× NPT elbow 28.0 / 30.4; E on the 1.5× NPT elbow 28.1 / 30.2; E on the 1× 26.1 / 28.3 (24.6 with vanes, so no vanes). Press-fit A 28.8 (fill / overflow, L/min)",
+    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; E print: 26.1 / 28.3 on the 1×, 28.1 / 30.2 on the 1.5× (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -103,7 +103,7 @@
   ],
   [
    "E and F are the flattest on piped flow.",
-   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71×, V1 1.81× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
+   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
    "Stage 2 · Pipe rig"
   ],
   [
@@ -169,7 +169,7 @@
    "Pipe rig: threaded prints, all six, 6–100",
    "2026-11-29",
    "2026-11-30",
-   "active"
+   "done"
   ],
   [
    "NPT long-radius elbows: E, A (1×, 1.5×); fill/overflow for the rest",
@@ -181,7 +181,7 @@
    "Adapter trains: 3/4in E-Sig + adapter; 1in E-Sig",
    "2026-11-30",
    "2026-12-01",
-   "planned"
+   "active"
   ],
   [
    "Max flow (to the cavitation limit)",
@@ -220,18 +220,18 @@
   ],
   [
    "Threaded prints of all six on the pipe rig, 6–100 L/min",
-   "Nov 30 ~09:00",
-   "active"
+   "Nov 30 08:12",
+   "done"
   ],
   [
-   "NPT elbow fill/overflow: A, F, C, V1, B; A on the 1.5×",
+   "NPT elbow fill/overflow: C, B, F, V1; A on the 1.5×",
    "Nov 30 ~21:00",
    "active"
   ],
   [
    "Adapter trains (3/4in E-Sig + 3/4→1in adapter; 1in E-Sig), NPT prints",
    "Dec 1 ~16:00",
-   "planned"
+   "active"
   ],
   [
    "Max flow per design; 3/4in overflow study",
@@ -246,7 +246,7 @@
    "planned"
   ],
   [
-   "Handpump: fill / overflow flow on the NPT long-radius elbow, E vs A; vanes on vs off",
+   "Handpump: fill / overflow on the 1× NPT long-radius elbow, A and E prints (no vanes)",
    "From Dec 1",
    "planned"
   ],
@@ -464,7 +464,7 @@
   ],
   [
    "Decisions (Nov 30)",
-   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exporting); lab PC on all 24 threads (3 cases at once; throughput about the same as 2). Open: E or A for the pipe-rig bench (E doses most evenly)."
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50); lab PC on all 24 threads (3 cases at once; throughput about the same as 2). Open: E or A for the pipe-rig bench (E doses most evenly)."
   ]
  ],
  "figures": [
@@ -576,11 +576,11 @@
       "planned"
      ],
      [
-      "running (0/4)",
+      "running (1/4)",
       "active"
      ],
      [
-      "running (5/7)",
+      "running (6/7)",
       "active"
      ],
      [
@@ -625,7 +625,7 @@
    ],
    [
     "Handpump: 1in E-Sig + McMaster elbow + NPT print",
-    "built 11-29; queued behind streams A/B (E, A, V1)",
+    "built 11-29; stream C since 08:14 (E, A, V1)",
     [
      [
       "queued",
@@ -655,7 +655,7 @@
    ],
    [
     "Handpump: 3/4in E-Sig + 3/4→1in adapter + McMaster + NPT print",
-    "built 11-29; queued behind streams A/B (all six; E/A/V1 also 6/10/15)",
+    "built 11-29; stream C since 08:14 (all six; E/A/V1 also 6/10/15)",
     [
      [
       "queued",
@@ -670,7 +670,7 @@
       "planned"
      ],
      [
-      "running (0/7)",
+      "running (1/7)",
       "active"
      ],
      [

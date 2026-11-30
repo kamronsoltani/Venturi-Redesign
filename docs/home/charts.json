@@ -727,6 +727,10 @@
      1.173
     ],
     [
+     10.0,
+     1.519
+    ],
+    [
      20.0,
      3.105
     ],
@@ -747,6 +751,10 @@
     [
      6.0,
      -18.09
+    ],
+    [
+     10.0,
+     -15.84
     ],
     [
      20.0,
@@ -896,7 +904,7 @@
   {
    "name": "C (NPT print)",
    "asm": "asm1lrn076_R1_t13.5_n20_NPT1_zfix",
-   "train": "pipe rig threaded + NPT long-radius 1x (handpump train not run yet)",
+   "train": "pipe rig threaded + NPT long-radius 1x (handpump train running)",
    "note": "the printable C: 26 mm mouth, screwed in",
    "throat": 13.5,
    "profile": [
@@ -933,8 +941,18 @@
      20.0
     ]
    ],
-   "suction": [],
-   "level": [],
+   "suction": [
+    [
+     20.0,
+     2.602
+    ]
+   ],
+   "level": [
+    [
+     20.0,
+     -6.65
+    ]
+   ],
    "dose": [
     [
      6.0,
@@ -973,10 +991,10 @@
    "spread_6_30": 1.71,
    "spread_6_60": 1.71,
    "spread_6_100": 1.71,
-   "suction_6": 1.06,
-   "level_20": null,
+   "suction_6": 1.07,
+   "level_20": -6.7,
    "overflow_Q": null,
-   "qmax": 100.0
+   "qmax": 20.0
   },
   {
    "name": "A (NPT print)",
