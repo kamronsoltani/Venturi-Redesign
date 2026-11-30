@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-11-30-ptB",
+  "date": "2026-11-30",
+  "time": "08:16",
+  "tag": "Simulation",
+  "title": "Pipe rig complete for all six NPT prints: E best (1.60×), B and V1 last (1.80×, 1.81×)",
+  "tldr": "Threaded B, the last print, doses 1.80× over 6–100 L/min. Final pipe-rig ranking: E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81× (current part 1.90×). Plot: home/npt_landscape.png.",
+  "body": [
+   [
+    "list",
+    [
+     "B's port sits downstream of the throat's lowest pressure, so its suction is the weakest of the six (2.2 kPa at 20 L/min vs 3.2 for E), which hurts most at 6 L/min.",
+     "Every print is within ~1.05× between 15 and 45 L/min; the 6 L/min end sets the spread for all but F (set at 100).",
+     "Lab PC now runs 3 cases at a time (WSL given all 24 CPU threads, 08:14): the adapter set-ups started on the new third stream.",
+     "Per your call, all six prints are being re-exported WITHOUT outlet vanes (the CFD of the prints never had vanes, so no result changes)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-30-ptV1",
   "date": "2026-11-30",
   "time": "03:12",

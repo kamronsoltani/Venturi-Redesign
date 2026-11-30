@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 04:40 PST",
+ "updated": "2026-11-30 08:16 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -9,13 +9,13 @@
   ],
   [
    "Lab PC",
-   "Running (2 cases at a time)",
-   "Stream A: A low flows 10/15, then E 1× 35/6/10/15, A 1.5×, F/V1 1×. Stream B: threaded B (last print), then C/B on the 1× NPT elbow. Adapter trains queue behind both"
+   "Running (3 cases at a time)",
+   "Stream A: E 1× low flows, then A 1.5×, F/V1 1×. Stream B: C/B on the 1× NPT elbow. Stream C (new, 24 threads): adapter set-ups, 3/4in E-Sig + adapter with E first"
   ],
   [
    "Next result",
-   "Threaded B on the pipe rig (~08:30); A on the 1× NPT elbow, low flows for the pulse model",
-   "Pipe-rig threaded set: Mon ~09:00"
+   "3/4in E-Sig + adapter with E, first case (~09:15); E 1× low flows",
+   "Pipe-rig threaded set: done 08:12"
   ],
   [
    "Bench test",
@@ -39,7 +39,7 @@
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
     "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
     "1.75× (print 1.81×)",
-    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, V1 1.81×; B running",
+    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81×",
     "open"
    ],
    [
@@ -448,7 +448,7 @@
  "summary": [
   [
    "Piped flow",
-   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < V1 1.81×; B running (~08:30)."
+   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×."
   ],
   [
    "Handpump",
@@ -468,6 +468,12 @@
   ]
  ],
  "figures": [
+  [
+   "stage2",
+   "NPT print set: all six on the pipe rig + handpump margin",
+   "home/npt_landscape.png",
+   "Left: relative dose vs piped flow, 6–100 L/min, for the six NPT prints on the pipe rig (3-D, port side) and the current part. Right: head level vs flow on the NPT long-radius elbows: A print on the 1×, E print on the 1.5× and 1×."
+  ],
   [
    "stage3",
    "Handpump trains and pulse model",
@@ -536,8 +542,8 @@
       "done"
      ],
      [
-      "running (2/8)",
-      "active"
+      "done 6–100",
+      "done"
      ],
      [
       "done 6–100",
@@ -562,20 +568,20 @@
     "the printed elbow, 76 mm bend; fill/overflow 20–35 L/min (+6/10/15 for the pulse model on E, A)",
     [
      [
-      "running (5/7)",
+      "done 6–35",
+      "done"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "running (0/4)",
       "active"
      ],
      [
-      "queued",
-      "planned"
-     ],
-     [
-      "queued",
-      "planned"
-     ],
-     [
-      "3/7 flows",
-      "open"
+      "running (5/7)",
+      "active"
      ],
      [
       "queued",
@@ -664,8 +670,8 @@
       "planned"
      ],
      [
-      "queued",
-      "planned"
+      "running (0/7)",
+      "active"
      ],
      [
       "queued",
