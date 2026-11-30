@@ -11,7 +11,7 @@
     "list",
     [
      "B's port sits downstream of the throat's lowest pressure, so its suction is the weakest of the six (2.2 kPa at 20 L/min vs 3.2 for E), which hurts most at 6 L/min.",
-     "Every print is within ~1.05× between 15 and 45 L/min; the 6 L/min end sets the spread for all but F (set at 100).",
+     "Every print stays within ~1.07× between 15 and 30 L/min (1.09–1.18× out to 45); the 6 L/min end sets the spread for all but F (set at 100).",
      "Lab PC now runs 3 cases at a time (WSL given all 24 CPU threads, 08:14): the adapter set-ups started on the new third stream.",
      "Per your call, all six prints are being re-exported WITHOUT outlet vanes (the CFD of the prints never had vanes, so no result changes)."
     ]
