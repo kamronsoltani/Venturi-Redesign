@@ -1,5 +1,28 @@
 [
  {
+  "id": "2026-11-29-vaneC",
+  "date": "2026-11-29",
+  "time": "19:22",
+  "tag": "Decision",
+  "title": "Vane test complete: outlet vanes make E worse on both rigs; print E without vanes",
+  "tldr": "Pipe rig: E's dose spread is 1.63× with vanes vs 1.61× without. Handpump (1× NPT elbow): the head fills at 24.6 L/min with vanes vs 26.0 without, inside the Afridev's range. The vanes block 13.5% of E's 22 mm outlet nozzle, so they cost head at every flow; they only help an open outlet like V1's. Independently checked.",
+  "body": [
+   [
+    "p",
+    "Plot: home/vane_test.png (left: pipe-rig dose curves with and without vanes; right: handpump head level on the 1× NPT elbow)."
+   ],
+   [
+    "list",
+    [
+     "Pipe rig, suction with vanes vs without: −1.8% at 6 L/min, −4% at 15–30, −6 to −8% at 45–100. The 6 L/min end, which sets the spread, loses least, so the spread widens slightly (+1.7%).",
+     "Handpump: head +1.5 / +2.3 / +3.1 cm at 20 / 25 / 30 L/min; fill 24.6 and overflow 26.7 L/min with vanes vs 26.0 / 28.3 without.",
+     "The vanes also make the high-flow runs more unsteady. The result is robust to that: the spread moves by < 0.001 within the swing.",
+     "Recommendation: print E (and the other nozzled designs) without outlet vanes. Bench check if you like: vanes on vs off on the NPT elbow, fill/overflow flow."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-29-ptF",
   "date": "2026-11-29",
   "time": "16:26",
