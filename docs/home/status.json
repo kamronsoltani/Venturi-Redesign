@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 16:26 PST",
+ "updated": "2026-11-29 16:36 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -10,11 +10,11 @@
   [
    "Lab PC",
    "Running (2 cases at a time)",
-   "Stream A: E vane test, then E/A on the NPT long-radius elbows. Stream B: threaded prints on the pipe rig (~1.1× throughput)"
+   "Stream A: vane test (pipe rig), then E on the 1.5× NPT elbow. Stream B: threaded C, then V1, B"
   ],
   [
    "Next result",
-   "Vane test, pipe-rig dosing (~19:30); E on the 1.5× NPT elbow after",
+   "Vane test complete (~19:30); E on the 1.5× NPT elbow (~22:00)",
    "Pipe-rig threaded set: Mon ~09:00"
   ],
   [
@@ -39,7 +39,7 @@
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
     "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
     "1.75× (pipe rig)",
-    "E and F 1.57×; NPT prints: E 1.61×, A 1.71×",
+    "E and F 1.57×; NPT prints: E 1.61×, F 1.64×, A 1.71×",
     "open"
    ],
    [
@@ -103,7 +103,7 @@
   ],
   [
    "E and F are the flattest on piped flow.",
-   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose within 2–3%: E 1.61×, A 1.71×. Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
+   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.61×, F 1.64×, A 1.71× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
    "Stage 2 · Pipe rig"
   ],
   [
@@ -210,13 +210,13 @@
   ],
   [
    "Vane test on E: NPT elbow fill/overflow + pipe-rig dosing",
-   "Nov 29 ~18:40",
+   "Nov 29 ~19:30",
    "active"
   ],
   [
    "E on the 1.5× NPT elbow",
-   "Nov 29 ~21:00",
-   "active"
+   "Nov 29 ~22:00",
+   "planned"
   ],
   [
    "Threaded prints of all six on the pipe rig, 6–100 L/min",
@@ -448,7 +448,7 @@
  "summary": [
   [
    "Piped flow",
-   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.61× ≈ F 1.64× < A 1.71×; C, V1, B running."
+   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.61× ≈ F 1.64× < A 1.71×; C running, V1 and B queued."
   ],
   [
    "Handpump",
@@ -459,16 +459,12 @@
    "A bigger bend lowers the Venturi and adds margin (+~2 L/min per 0.5× of radius); the 1.5× NPT elbow is being checked for E."
   ],
   [
-   "Running now",
-   "Vane test, then E on the 1.5× NPT elbow; in parallel the threaded F, C, V1, B on the pipe rig. Then every design on every NPT train (see Test matrix)."
-  ],
-  [
    "Print files",
    "NPT Venturis + NPT long-radius elbows (0.75×–2×): one Venturi print fits the pipe rig and the handpump; injector port on the left."
   ],
   [
    "Your decisions",
-   "E vs A for the bench (or both); vanes: drop for E (handpump fill 24.6 with vs 26.0 without; dosing half ~19:30); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%)?"
+   "E vs A for the bench (or both); vanes: drop for E (handpump fill 24.6 with vs 26.0 without; pipe-rig spread ~1.63× vs 1.61×, partial); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%)?"
   ]
  ],
  "figures": [
@@ -494,7 +490,7 @@
    "stage2",
    "Pipe rig: dose consistency 6–100 L/min",
    "home/pipe_rig.png",
-   "3-D CFD on the pipe rig (straight 1in pipe → McMaster 1in NPT elbow → Venturi), port-side sector, chlorine ∝ suction^0.73."
+   "3-D CFD on the pipe rig (straight 1in pipe → McMaster 1in NPT elbow → Venturi), port-side sector, chlorine ∝ suction^0.73. Modelled (seated) parts; the NPT print curves are on the Overview chart."
   ],
   [
    "stage1",
@@ -737,7 +733,7 @@
    ],
    [
     "History: press-fit long-radius elbow",
-    "rev3 straight-thread elbow; kept for reference",
+    "press-fit spigot model of the measured elbow; kept for reference",
     [
      [
       "6–100",

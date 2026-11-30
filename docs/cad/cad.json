@@ -433,8 +433,7 @@
    "Venturis · 1in NPT (print set)",
    "One Venturi print per design: fits the pipe rig's McMaster 1in NPT elbow and the NPT long-radius elbows. Screw in to the stop on the long-radius elbow: injector port ends on the left.",
    [
-    "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows",
-    "Test-rig adapters, 3/4in NPT female to 1in male"
+    "Venturis, 1in NPT male (A / B / C / E / F / V1): fit the pipe rig AND the NPT long-radius elbows"
    ],
    true
   ],
@@ -446,6 +445,14 @@
     "Long-radius elbows, earlier versions (rev3 straight thread; original press-fit)"
    ],
    true
+  ],
+  [
+   "Test-rig adapters",
+   "Slim adapters for the bench: 3/4in NPT female to 1in NPT or 1in BSPT male.",
+   [
+    "Test-rig adapters, 3/4in NPT female to 1in male"
+   ],
+   false
   ],
   [
    "Straight-thread set (rev3 elbow)",

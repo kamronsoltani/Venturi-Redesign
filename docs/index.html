@@ -321,7 +321,7 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
   $("rchips").innerHTML=RCATS.map(([k,t])=>`<a href="#results/${k}">${esc(t)}</a>`).join("");
   (S.figures||[]).forEach(([c,t,src,cap])=>{const box=document.querySelector(`.figs[data-cat="${c}"]`);if(!box)return;
     box.insertAdjacentHTML("beforeend",`<div class="panel"><h2>${esc(t)}</h2><div class="pb"><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(t)}" loading="lazy"></a><p class="cap">${esc(cap)}</p></div></div>`);});
-  const D=C.designs,ser=(key,names)=>D.filter(d=>!names||names.includes(d.name)).map(d=>({name:d.name,color:CLR[d.name]||"#444",pts:d[key]}));
+  const D=C.designs,ser=(key,names)=>D.filter(d=>!names||names.includes(d.name)).map(d=>({name:d.name,color:CLR[d.name]||"#444",pts:d[key]||[]})).filter(s=>s.pts.length);
   const doseOpt=(id,names)=>({id,aria:"Relative dose vs flow",x:[6,60],xlog:true,xt:[6,10,20,30,40,60],y:[1,3.6],yt:[1,1.5,2,2.5,3,3.5],xl:"flow, L/min (log scale)",yl:"relative dose",unit:"×",
     series:ser("dose",names),hl:[{y:2.67,t:"limit for 0.3–0.8 mg/L",c:"#cf222e"}]});
   const lvlOpt=(id,names)=>({id,aria:"Water level vs flow",x:[0,40],xt:[0,10,20,30,40],y:[-25,30],yt:[-20,-10,0,10,20,30],xl:"flow, L/min",yl:"level above spout centre, cm",unit:" cm",

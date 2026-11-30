@@ -787,7 +787,7 @@
    "spread_6_30": 1.6,
    "spread_6_60": 1.6,
    "spread_6_100": 1.6,
-   "suction_6": null,
+   "suction_6": 1.19,
    "level_20": -6.0,
    "overflow_Q": 28.2,
    "qmax": 30.0

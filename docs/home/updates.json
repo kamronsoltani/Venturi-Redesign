@@ -4,7 +4,7 @@
   "date": "2026-11-29",
   "time": "16:26",
   "tag": "Simulation",
-  "title": "Threaded NPT print of F on the pipe rig: 1.64× vs 1.57× modelled; E and F still tie",
+  "title": "Threaded F on the pipe rig: 1.64× vs 1.57× modelled; ties E's print",
   "tldr": "The NPT print version of F doses 1.64× over 6–100 L/min, against 1.57× for the modelled part. Among the threaded prints: E 1.61× ≈ F 1.64× (within F's uncertainty at 100 L/min) < A 1.71×. Independently checked.",
   "body": [
    [
