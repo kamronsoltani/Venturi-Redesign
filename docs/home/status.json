@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 03:12 PST",
+ "updated": "2026-11-30 03:22 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -14,7 +14,7 @@
   ],
   [
    "Next result",
-   "A on the 1× NPT elbow, overflow point (~03:30); threaded V1 (~03:30)",
+   "Threaded B on the pipe rig (~08:30); A on the 1× NPT elbow, low flows for the pulse model",
    "Pipe-rig threaded set: Mon ~09:00"
   ],
   [
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A fills at 28.8 (press-fit). NPT elbow 1×: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes). 1.5× NPT elbow: E fills at 28.1, overflows at 30.2 (~2 L/min margin); A on the 1× NPT elbow: fills at 27.9 (measured), overflow ~30.4 (35 L/min point ~03:30)",
+    "A fills at 28.8 (press-fit). NPT elbow 1×: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes). 1.5× NPT elbow: E fills at 28.1, overflows at 30.2 (~2 L/min margin); A on the 1× NPT elbow: fills at 28.0, overflows at 30.4 (measured)",
     "open"
    ],
    [
@@ -452,7 +452,7 @@
   ],
   [
    "Handpump",
-   "Press-fit long-radius elbow: A fills at 28.8 L/min, E at 27.1. NPT long-radius elbow (what will be printed): E fills at 26.0 on the 1× (no margin) and 28.1 on the 1.5× (overflow 30.2, ~2 L/min margin); A on the 1× NPT elbow fills at 27.9 L/min (measured; overflow ~30.4), the same margin as E on the 1.5×."
+   "Press-fit long-radius elbow: A fills at 28.8 L/min, E at 27.1. NPT long-radius elbow (what will be printed): E fills at 26.0 on the 1× (no margin) and 28.1 on the 1.5× (overflow 30.2, ~2 L/min margin); A on the 1× NPT elbow fills at 28.0 and overflows at 30.4 L/min (measured), the same margin as E on the 1.5×."
   ],
   [
    "Bend radius",
@@ -464,7 +464,7 @@
   ],
   [
    "Your decisions",
-   "E vs A for the bench (or both): on the plain 1× NPT elbow only A has handpump margin (fills 27.9 vs E 26.0), E needs the 1.5×; vanes: confirm printing E without them (worse on both rigs); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%)?"
+   "E vs A for the bench (or both): on the plain 1× NPT elbow only A has handpump margin (fills 28.0 vs E 26.0), E needs the 1.5×; vanes: confirm printing E without them (worse on both rigs); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%)?"
   ]
  ],
  "figures": [
@@ -562,7 +562,7 @@
     "the printed elbow, 76 mm bend; fill/overflow 20–35 L/min (+6/10/15 for the pulse model on E, A)",
     [
      [
-      "running (3/7)",
+      "running (4/7)",
       "active"
      ],
      [

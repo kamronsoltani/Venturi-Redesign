@@ -28,7 +28,7 @@
    [
     "list",
     [
-     "A's head at 20 / 25 / 30 L/min: −7.7 / −1.7 / +5.2 cm (bore top +2.2, overflow +5.8). Overflow ~30.4 L/min; the 35 L/min run (~03:30) will measure it.",
+     "A's head at 20 / 25 / 30 / 35 L/min: −7.7 / −1.7 / +5.2 / +13.8 cm (bore top +2.2, overflow +5.8). Measured at 03:22: fills at 28.0, overflows at 30.4 L/min.",
      "The NPT print's 26 mm mouth costs A ~1.0 L/min against the old press-fit part (28.9), as it did for E.",
      "Trade-off: on the pipe rig E's print doses more evenly (spread 1.61× vs A 1.71× over 6–100 L/min). So: A on the 1× elbow, or E on the 1.5× elbow, both give ~2 L/min handpump margin.",
      "Independently checked: A's first case passed (00:41); the 25 L/min point matched the forecast from 20/30 to 0.01 cm."
