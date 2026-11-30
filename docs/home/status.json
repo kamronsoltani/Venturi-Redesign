@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 19:54 PST",
+ "updated": "2026-11-29 20:36 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -39,7 +39,7 @@
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
     "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
     "1.75× (pipe rig)",
-    "E and F 1.57×; NPT prints: E 1.61×, F 1.64×, A 1.71×",
+    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×",
     "open"
    ],
    [
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A fills at 28.8 (press-fit). NPT elbow: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes); A and the 1.5× elbow being checked",
+    "A fills at 28.8 (press-fit). NPT elbow 1×: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes). 1.5× NPT elbow: E ~28.4 (estimate); A queued",
     "open"
    ],
    [
@@ -88,7 +88,7 @@
  "findings": [
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× elbow is being checked as the fix; outlet vanes make E worse on both rigs (handpump fill 24.6 vs 26.0 L/min; piped spread 1.63× vs 1.61×) - print without vanes.",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× elbow looks like the fix (first point: fill ~28.4 L/min). Outlet vanes make E worse on both rigs; print without vanes.",
    "Stage 3 · Handpump"
   ],
   [
@@ -103,7 +103,7 @@
   ],
   [
    "E and F are the flattest on piped flow.",
-   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.61×, F 1.64×, A 1.71× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
+   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
    "Stage 2 · Pipe rig"
   ],
   [
@@ -210,7 +210,7 @@
   ],
   [
    "Vane test on E: NPT elbow fill/overflow + pipe-rig dosing",
-   "Nov 29 ~19:30",
+   "Nov 29 19:20",
    "done"
   ],
   [
@@ -448,7 +448,7 @@
  "summary": [
   [
    "Piped flow",
-   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.61× ≈ F 1.64× < A 1.71×; C running, V1 and B queued."
+   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.605× ≈ F 1.64× < A 1.71×; C running (1.71× so far vs 1.67× modelled), V1 and B queued."
   ],
   [
    "Handpump",
@@ -456,7 +456,7 @@
   ],
   [
    "Bend radius",
-   "A bigger bend lowers the Venturi and adds margin (+~2 L/min per 0.5× of radius); the 1.5× NPT elbow is being checked for E."
+   "A bigger bend lowers the Venturi and adds margin (+~2 L/min per 0.5× of radius). On the 1.5× NPT elbow E's first point (20 L/min) puts its fill at ~28.4 L/min (estimate), ~2.4 above the Afridev's ~26; measured by ~23:30."
   ],
   [
    "Print files",
@@ -464,7 +464,7 @@
   ],
   [
    "Your decisions",
-   "E vs A for the bench (or both); vanes: recommend dropping them for E (worse on both rigs); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%)?"
+   "E vs A for the bench (or both); vanes: confirm printing E without them (worse on both rigs); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%)?"
   ]
  ],
  "figures": [
@@ -540,7 +540,7 @@
       "planned"
      ],
      [
-      "running (5/8)",
+      "running (6/8)",
       "active"
      ],
      [
@@ -604,7 +604,7 @@
       "rule"
      ],
      [
-      "running (0/4)",
+      "running (1/4)",
       "active"
      ],
      [
