@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 20:36 PST",
+ "updated": "2026-11-29 21:41 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -10,11 +10,11 @@
   [
    "Lab PC",
    "Running (2 cases at a time)",
-   "Stream A: E on the 1.5× NPT elbow, then A on the NPT elbows. Stream B: threaded C, then V1, B"
+   "Stream A: E on the 1.5× NPT elbow, then A on the NPT elbows. Stream B: threaded V1, then B"
   ],
   [
    "Next result",
-   "Threaded C (~21:40); E on the 1.5× NPT elbow (~23:30)",
+   "E on the 1.5× NPT elbow (~23:30); threaded V1 (~02:30)",
    "Pipe-rig threaded set: Mon ~09:00"
   ],
   [
@@ -39,7 +39,7 @@
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
     "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
     "1.75× (pipe rig)",
-    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×",
+    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×",
     "open"
    ],
    [
@@ -103,7 +103,7 @@
   ],
   [
    "E and F are the flattest on piped flow.",
-   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
+   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
    "Stage 2 · Pipe rig"
   ],
   [
@@ -448,7 +448,7 @@
  "summary": [
   [
    "Piped flow",
-   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.605× ≈ F 1.64× < A 1.71×; C running (1.71× so far vs 1.67× modelled), V1 and B queued."
+   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.605× < F 1.64× < A 1.71× ≈ C 1.71×; V1 running, B queued."
   ],
   [
    "Handpump",
@@ -540,20 +540,20 @@
       "planned"
      ],
      [
-      "running (6/8)",
+      "done 6–100",
+      "done"
+     ],
+     [
+      "done 6–100",
+      "done"
+     ],
+     [
+      "done 6–100",
+      "done"
+     ],
+     [
+      "running (0/8)",
       "active"
-     ],
-     [
-      "done 6–100",
-      "done"
-     ],
-     [
-      "done 6–100",
-      "done"
-     ],
-     [
-      "queued",
-      "planned"
      ]
     ]
    ],
@@ -604,7 +604,7 @@
       "rule"
      ],
      [
-      "running (1/4)",
+      "running (2/4)",
       "active"
      ],
      [

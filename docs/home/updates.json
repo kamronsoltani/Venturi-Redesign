@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-11-29-ptC",
+  "date": "2026-11-29",
+  "time": "21:41",
+  "tag": "Simulation",
+  "title": "Threaded C on the pipe rig: 1.71× vs 1.67× modelled; ties A",
+  "tldr": "The NPT print of C doses 1.71× over 6–100 L/min, against 1.67× for the modelled part. Threaded ranking so far: E 1.605× < F 1.64× < A 1.71× ≈ C 1.71×. Independently checked; V1 and B are next.",
+  "body": [
+   [
+    "list",
+    [
+     "C's suction vs the modelled part: unchanged at 6 L/min, −2.8% at 20 (the main cause of the wider spread), +2 to +3% at 70–100 L/min (those runs are unsteady but do not set the spread).",
+     "Like E and A, C's spread is set by the 6 L/min end.",
+     "E on the 1.5× NPT long-radius elbow, 30 L/min: head +5.5 cm (on the 1× elbow +8.7 cm), so E's head stays below the bore top to ~28 L/min; the measured fill point follows at 25/35 L/min."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-29-vaneC",
   "date": "2026-11-29",
   "time": "19:22",
