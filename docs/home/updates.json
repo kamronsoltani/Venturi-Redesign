@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-11-30-ptV1",
+  "date": "2026-11-30",
+  "time": "03:12",
+  "tag": "Simulation",
+  "title": "Threaded V1 on the pipe rig: 1.81× vs 1.75× modelled; last of the five so far",
+  "tldr": "The NPT print of V1 doses 1.81× over 6–100 L/min, against 1.75× for the modelled part. Threaded ranking: E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < V1 1.81×. Independently checked; B, the last print, is running.",
+  "body": [
+   [
+    "list",
+    [
+     "V1's suction vs the modelled part: +0.4% at 6, +1.4% at 10, −4.3 to −4.5% at 15–30, −2.6% at 45, +2.4% at 70, +0.5% at 100 L/min. The mid-flow drop widens the spread.",
+     "Same cause as the other prints (the 26 mm mouth feeds a flatter flow and the diffuser recovers less), stronger for V1, which has an open 26 mm outlet instead of a nozzle.",
+     "70 and 100 L/min run unsteady (as for the other designs) but do not set the spread; it stays 1.80–1.82× either way."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-30-lrnA",
   "date": "2026-11-30",
   "time": "02:28",

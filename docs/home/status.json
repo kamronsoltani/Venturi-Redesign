@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 02:28 PST",
+ "updated": "2026-11-30 03:12 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -10,7 +10,7 @@
   [
    "Lab PC",
    "Running (2 cases at a time)",
-   "Stream A: A on the 1× NPT elbow, then the rest of the NPT elbows. Stream B: threaded V1, then B. Adapter trains queue behind both"
+   "Stream A: A on the 1× NPT elbow, then the rest of the NPT elbows. Stream B: threaded B (last print), then C/B on the 1× NPT elbow. Adapter trains queue behind both"
   ],
   [
    "Next result",
@@ -448,7 +448,7 @@
  "summary": [
   [
    "Piped flow",
-   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.605× < F 1.64× < A 1.71× ≈ C 1.71×; V1 running, B queued."
+   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints: E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < V1 1.81×; B running (~08:30)."
   ],
   [
    "Handpump",
@@ -536,24 +536,24 @@
       "done"
      ],
      [
-      "queued",
-      "planned"
-     ],
-     [
-      "done 6–100",
-      "done"
-     ],
-     [
-      "done 6–100",
-      "done"
-     ],
-     [
-      "done 6–100",
-      "done"
-     ],
-     [
-      "running (7/8)",
+      "running (0/8)",
       "active"
+     ],
+     [
+      "done 6–100",
+      "done"
+     ],
+     [
+      "done 6–100",
+      "done"
+     ],
+     [
+      "done 6–100",
+      "done"
+     ],
+     [
+      "done 6–100",
+      "done"
      ]
     ]
    ],
