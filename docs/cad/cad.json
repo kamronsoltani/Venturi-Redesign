@@ -37,7 +37,7 @@
    "file": "TuriTap_HP_A_t13.5_n22_portUp_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1.step",
    "step": "cad/rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1.step",
-   "stl": "rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1.stl",
+   "stl": "rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1_installed.stl",
    "kb": 1248
   },
   {
@@ -46,7 +46,7 @@
    "file": "TuriTap_HP_B_t14_n22_portDown_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_B_t14_n22_portDown_NPT1.step",
    "step": "cad/rig/TuriTap_HP_B_t14_n22_portDown_NPT1.step",
-   "stl": "rig/TuriTap_HP_B_t14_n22_portDown_NPT1.stl",
+   "stl": "rig/TuriTap_HP_B_t14_n22_portDown_NPT1_installed.stl",
    "kb": 1394
   },
   {
@@ -55,7 +55,7 @@
    "file": "TuriTap_HP_C_t13.5_n20_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_C_t13.5_n20_NPT1.step",
    "step": "cad/rig/TuriTap_HP_C_t13.5_n20_NPT1.step",
-   "stl": "rig/TuriTap_HP_C_t13.5_n20_NPT1.stl",
+   "stl": "rig/TuriTap_HP_C_t13.5_n20_NPT1_installed.stl",
    "kb": 1371
   },
   {
@@ -64,7 +64,7 @@
    "file": "TuriTap_HP_E_t13_n22_portUp_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_E_t13_n22_portUp_NPT1.step",
    "step": "cad/rig/TuriTap_HP_E_t13_n22_portUp_NPT1.step",
-   "stl": "rig/TuriTap_HP_E_t13_n22_portUp_NPT1.stl",
+   "stl": "rig/TuriTap_HP_E_t13_n22_portUp_NPT1_installed.stl",
    "kb": 1255
   },
   {
@@ -73,7 +73,7 @@
    "file": "TuriTap_HP_F_t13_n20_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_F_t13_n20_NPT1.step",
    "step": "cad/rig/TuriTap_HP_F_t13_n20_NPT1.step",
-   "stl": "rig/TuriTap_HP_F_t13_n20_NPT1.stl",
+   "stl": "rig/TuriTap_HP_F_t13_n20_NPT1_installed.stl",
    "kb": 1239
   },
   {
@@ -82,7 +82,7 @@
    "file": "TuriTap_HP_V1_throat14_exit26_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_V1_throat14_exit26_NPT1.step",
    "step": "cad/rig/TuriTap_HP_V1_throat14_exit26_NPT1.step",
-   "stl": "rig/TuriTap_HP_V1_throat14_exit26_NPT1.stl",
+   "stl": "rig/TuriTap_HP_V1_throat14_exit26_NPT1_installed.stl",
    "kb": 1258
   },
   {

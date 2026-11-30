@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 03:22 PST",
+ "updated": "2026-11-30 04:40 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -10,7 +10,7 @@
   [
    "Lab PC",
    "Running (2 cases at a time)",
-   "Stream A: A on the 1× NPT elbow, then the rest of the NPT elbows. Stream B: threaded B (last print), then C/B on the 1× NPT elbow. Adapter trains queue behind both"
+   "Stream A: A low flows 10/15, then E 1× 35/6/10/15, A 1.5×, F/V1 1×. Stream B: threaded B (last print), then C/B on the 1× NPT elbow. Adapter trains queue behind both"
   ],
   [
    "Next result",
@@ -38,8 +38,8 @@
     "Piped dose spread, 6–100 L/min",
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
     "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
-    "1.75× (pipe rig)",
-    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×",
+    "1.75× (print 1.81×)",
+    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, V1 1.81×; B running",
     "open"
    ],
    [
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A fills at 28.8 (press-fit). NPT elbow 1×: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes). 1.5× NPT elbow: E fills at 28.1, overflows at 30.2 (~2 L/min margin); A on the 1× NPT elbow: fills at 28.0, overflows at 30.4 (measured)",
+    "NPT prints: A on the 1× NPT elbow 28.0 / 30.4; E on the 1.5× NPT elbow 28.1 / 30.2; E on the 1× 26.0 / 28.3 (24.6 with vanes, so no vanes). Press-fit A 28.8 (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -88,7 +88,7 @@
  "findings": [
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes.",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes.",
    "Stage 3 · Handpump"
   ],
   [
@@ -103,7 +103,7 @@
   ],
   [
    "E and F are the flattest on piped flow.",
-   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
+   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71×, V1 1.81× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
    "Stage 2 · Pipe rig"
   ],
   [
@@ -536,7 +536,7 @@
       "done"
      ],
      [
-      "running (0/8)",
+      "running (2/8)",
       "active"
      ],
      [
@@ -562,7 +562,7 @@
     "the printed elbow, 76 mm bend; fill/overflow 20–35 L/min (+6/10/15 for the pulse model on E, A)",
     [
      [
-      "running (4/7)",
+      "running (5/7)",
       "active"
      ],
      [
