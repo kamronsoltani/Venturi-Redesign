@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-11-30-flowmeter",
+  "date": "2026-11-30",
+  "time": "11:40",
+  "tag": "CAD",
+  "title": "Flow-meter adapters: 3/4 NPT to G3/4 coupling and G3/4 to 1in NPT adapter (old adapters removed)",
+  "tldr": "Two slim printed parts for the G3/4 flow meter on the pipe rig: a coupling from the 3/4in NPT supply to the meter inlet, and an adapter from the meter outlet to the 1in NPT elbow. The 11-28 adapters are off the site.",
+  "body": [
+   [
+    "list",
+    [
+     "Meter side: parallel G3/4 female, 17 mm deep, flat face for the meter's sealing ring (no tape there); PTFE tape on the NPT threads.",
+     "Coupling 35.0 mm long, adapter 37.8 mm, both 36 mm hex; bores 22 / 24.5 mm.",
+     "Checked: single valid solids, bores open, threads formed; the 3/4 NPT end fits its male with zero overlap. The G3/4 fit check (mating male turned a full turn) was still running at posting."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-30-novane",
   "date": "2026-11-30",
   "time": "10:50",

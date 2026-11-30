@@ -1,7 +1,7 @@
 {
  "groups": [
   "Venturis, 1in NPT male (A / B / C / E / F / V1), no outlet vanes: fit the pipe rig AND the NPT long-radius elbows",
-  "Test-rig adapters, 3/4in NPT female to 1in male",
+  "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)",
   "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
   "Long-radius elbows, earlier versions (rev3 straight thread; original press-fit)",
   "Flat-dose candidates A / B / C / E / F (drafts, 2026-11-26)",
@@ -14,22 +14,22 @@
  ],
  "items": [
   {
-   "group": "Test-rig adapters, 3/4in NPT female to 1in male",
-   "name": "3/4in NPT female to 1in BSPT (R1) male (hex 36 mm, 36.3 mm long, 25.4 mm bore)",
-   "file": "Adapter_3-4NPT_F_to_1BSPT_M.step",
-   "path": "docs/cad/rig/Adapter_3-4NPT_F_to_1BSPT_M.step",
-   "step": "cad/rig/Adapter_3-4NPT_F_to_1BSPT_M.step",
-   "stl": "rig/Adapter_3-4NPT_F_to_1BSPT_M.stl",
-   "kb": 1036
+   "group": "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)",
+   "name": "Coupling: 3/4in NPT female <-> G3/4 female, flat sealing face for the meter's washer (hex 36 mm, 35.0 mm long, 22 mm bore)",
+   "file": "Coupling_3-4NPT_F_to_G3-4_F.step",
+   "path": "docs/cad/rig/Coupling_3-4NPT_F_to_G3-4_F.step",
+   "step": "cad/rig/Coupling_3-4NPT_F_to_G3-4_F.step",
+   "stl": "rig/Coupling_3-4NPT_F_to_G3-4_F.stl",
+   "kb": 1159
   },
   {
-   "group": "Test-rig adapters, 3/4in NPT female to 1in male",
-   "name": "3/4in NPT female to 1in NPT male (hex 36 mm, 36.8 mm long, 25.4 mm bore)",
-   "file": "Adapter_3-4NPT_F_to_1NPT_M.step",
-   "path": "docs/cad/rig/Adapter_3-4NPT_F_to_1NPT_M.step",
-   "step": "cad/rig/Adapter_3-4NPT_F_to_1NPT_M.step",
-   "stl": "rig/Adapter_3-4NPT_F_to_1NPT_M.stl",
-   "kb": 1079
+   "group": "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)",
+   "name": "Adapter: G3/4 female (flat sealing face) -> 1in NPT male for the McMaster 1in NPT elbow (hex 36 mm, 37.8 mm long, 24.5 mm bore)",
+   "file": "Adapter_G3-4_F_to_1NPT_M.step",
+   "path": "docs/cad/rig/Adapter_G3-4_F_to_1NPT_M.step",
+   "step": "cad/rig/Adapter_G3-4_F_to_1NPT_M.step",
+   "stl": "rig/Adapter_G3-4_F_to_1NPT_M.stl",
+   "kb": 1069
   },
   {
    "group": "Venturis, 1in NPT male (A / B / C / E / F / V1), no outlet vanes: fit the pipe rig AND the NPT long-radius elbows",
@@ -438,10 +438,10 @@
    true
   ],
   [
-   "Test-rig adapters",
-   "Slim adapters for the bench: 3/4in NPT female to 1in NPT or 1in BSPT male.",
+   "Flow-meter adapters",
+   "For the GRODIA flow meter (G3/4 male both ends, flat sealing rings): coupling from the 3/4in NPT supply to the meter inlet, adapter from the meter outlet to the 1in NPT elbow. Parallel G3/4 (= Rp3/4) female, 17 mm deep, flat face: the meter washer seals there, no tape on that side; PTFE tape on the NPT threads.",
    [
-    "Test-rig adapters, 3/4in NPT female to 1in male"
+    "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)"
    ],
    false
   ],

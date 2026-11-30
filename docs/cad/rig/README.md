@@ -4,17 +4,23 @@ All parts are single solids (STEP + STL), checked after export: valid solid, wat
 threads fully formed, injector port open and clear of the fitting. Script: `../make_rig_parts.py`
 (threads from `../rigthreads.py`). Previews: `preview_adapters.png`, `preview_venturis_6.png`. Checks: `rig_parts_report_*.json`.
 
-## 1-2. Slim adapters (3/4in NPT female -> 1in male)
+## 1-2. Flow-meter adapters (2026-11-30; replace the 11-28 3/4 NPT -> 1in adapters)
 
-| File | Male end | Length | Hex | Bore |
+For the GRODIA 3/4in flow meter: G3/4 MALE on both ends with flat sealing rings (parallel BSPP, not tapered BSPT).
+Script `../make_flowmeter_adapters.py`, report `flowmeter_adapters_report_*.json`.
+
+| File | Ends | Length | Hex | Bore |
 |---|---|---|---|---|
-| `Adapter_3-4NPT_F_to_1NPT_M` | 1in NPT (11.5 TPI, 60 deg, 1:16 taper) | 36.8 mm | 36 mm AF | 25.4 mm |
-| `Adapter_3-4NPT_F_to_1BSPT_M` | 1in BSPT / ISO 7-1 R1 (11 TPI, 55 deg, 1:16 taper) | 36.3 mm | 36 mm AF | 25.4 mm |
+| `Coupling_3-4NPT_F_to_G3-4_F` | 3/4in NPT female (14 TPI, 60 deg, taper) <-> G3/4 female (14 TPI, 55 deg, parallel) | 35.0 mm | 36 mm AF | 22 mm |
+| `Adapter_G3-4_F_to_1NPT_M` | G3/4 female -> 1in NPT male (11.5 TPI, 60 deg, taper) for the McMaster 1in NPT elbow | 37.8 mm | 36 mm AF | 24.5 mm |
 
-- Female 3/4in NPT (14 TPI) 16 mm deep inside the hex; male thread below it; 45 deg chamfer under the hex.
-- Print male end down (no supports). Thread clearance for printing: 0.2 mm radial, 0.1 mm flank.
-- Minimum wall under the male thread root: 1.9 mm (NPT), 2.1 mm (BSPT); hex flat to female thread: 4.3 mm.
-- "BST" = BSP taper (R1), confirmed.
+- G3/4 female (= Rp3/4) 17 mm deep with a FLAT face: the meter's sealing ring seals on that face, so no tape on the G side.
+  A tapered R3/4 male would also fit (ISO 7-1 Rp/R pairing, sealed with tape). PTFE tape on the NPT threads.
+- 3/4 NPT female 16 mm deep (supply side). Print clearance 0.2 mm radial, 0.1 mm flank on every thread.
+- Checks: valid single solid, bore open end to end, threads formed (fill 0.53-0.70), hex flat to female thread >= 4.3 mm,
+  wall under the 1in NPT male root 1.9 mm. Fit check (mating male turned through 360 deg, fuzzy booleans): 3/4 NPT end
+  min overlap 0.000 mm3; G3/4 / R3/4 checks: see the report.
+- Print with the 1in NPT male end down (adapter) / either end down (coupling), no supports.
 
 ## 3. NPT variants of the prototype Venturis (`*_NPT1`)
 
