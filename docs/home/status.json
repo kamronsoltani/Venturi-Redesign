@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 22:55 PST",
+ "updated": "2026-11-29 23:40 PST",
  "today": "2026-11-29",
  "strip": [
   [
@@ -10,11 +10,11 @@
   [
    "Lab PC",
    "Running (2 cases at a time)",
-   "Stream A: E on the 1.5× NPT elbow, then A on the NPT elbows. Stream B: threaded V1, then B"
+   "Stream A: A on the 1× NPT elbow, then the rest of the NPT elbows. Stream B: threaded V1, then B. Adapter trains queue behind both"
   ],
   [
    "Next result",
-   "E on the 1.5× NPT elbow, overflow point (~23:35); threaded V1 (~02:30)",
+   "Threaded V1 (~03:30); A on the 1× NPT elbow, fill/overflow (~03:00)",
    "Pipe-rig threaded set: Mon ~09:00"
   ],
   [
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A fills at 28.8 (press-fit). NPT elbow 1×: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes). 1.5× NPT elbow: E fills at 28.1 (~2 L/min margin); A queued",
+    "A fills at 28.8 (press-fit). NPT elbow 1×: E fills at 26.0 (no margin; 24.6 with vanes, so no vanes). 1.5× NPT elbow: E fills at 28.1, overflows at 30.2 (~2 L/min margin); A queued",
     "open"
    ],
    [
@@ -88,7 +88,7 @@
  "findings": [
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× NPT elbow restores it: E fills at 28.1 L/min there. Outlet vanes make E worse on both rigs; print without vanes.",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.0 L/min (27.1 press-fit), so E has no margin there; A started ~2 L/min safer. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes.",
    "Stage 3 · Handpump"
   ],
   [
@@ -163,7 +163,7 @@
    "Vane test (E) + E on the 1.5× NPT elbow",
    "2026-11-29",
    "2026-11-29",
-   "active"
+   "done"
   ],
   [
    "Pipe rig: threaded prints, all six, 6–100",
@@ -215,8 +215,8 @@
   ],
   [
    "E on the 1.5× NPT elbow",
-   "Nov 29 ~23:30",
-   "active"
+   "Nov 29 23:35",
+   "done"
   ],
   [
    "Threaded prints of all six on the pipe rig, 6–100 L/min",
@@ -456,7 +456,7 @@
   ],
   [
    "Bend radius",
-   "A bigger bend lowers the Venturi and adds margin. On the 1.5× NPT elbow E's head fills at 28.1 L/min (1× NPT elbow: 26.0), ~2 L/min above the Afridev's ~26; overflow ~30.2 (35 L/min point due ~23:35)."
+   "A bigger bend lowers the Venturi and adds margin. On the 1.5× NPT elbow E's head fills at 28.1 L/min (1× NPT elbow: 26.0), ~2 L/min above the Afridev's ~26; it overflows at 30.2 L/min (measured to 35 L/min)."
   ],
   [
    "Print files",
@@ -552,7 +552,7 @@
       "done"
      ],
      [
-      "running (2/8)",
+      "running (3/8)",
       "active"
      ]
     ]
@@ -562,8 +562,8 @@
     "the printed elbow, 76 mm bend; fill/overflow 20–35 L/min (+6/10/15 for the pulse model on E, A)",
     [
      [
-      "queued",
-      "planned"
+      "running (0/7)",
+      "active"
      ],
      [
       "queued",
@@ -604,8 +604,8 @@
       "rule"
      ],
      [
-      "running (3/4)",
-      "active"
+      "done 20–35",
+      "done"
      ],
      [
       "– dropped",
