@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 08:22 PST",
+ "updated": "2026-11-30 09:15 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -463,8 +463,8 @@
    "NPT Venturis + NPT long-radius elbows (0.75×–2×): one Venturi print fits the pipe rig and the handpump; injector port on the left."
   ],
   [
-   "Your decisions",
-   "E vs A for the bench (or both): on the plain 1× NPT elbow only A has handpump margin (fills 28.0 vs E 26.1), E needs the 1.5×; vanes: confirm printing E without them (worse on both rigs); 1.5× (~114 mm) elbow practical?; give WSL all 24 CPU threads (~+30%)?"
+   "Decisions (Nov 30)",
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exporting); lab PC on all 24 threads (3 cases at once; throughput about the same as 2). Open: E or A for the pipe-rig bench (E doses most evenly)."
   ]
  ],
  "figures": [
