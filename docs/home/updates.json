@@ -12,7 +12,7 @@
     [
      "Meter side: parallel G3/4 female, 17 mm deep, flat face for the meter's sealing ring (no tape there); PTFE tape on the NPT threads.",
      "Coupling 35.0 mm long, adapter 37.8 mm, both 36 mm hex; bores 22 / 24.5 mm.",
-     "Checked: single valid solids, bores open, threads formed; the 3/4 NPT end fits its male with zero overlap. The G3/4 fit check (mating male turned a full turn) was still running at posting."
+     "Checked: single valid solids, bores open, threads formed, and a fit check with each mating male turned through a full turn: the meter's G3/4 male, a tapered R3/4 male and the 3/4 NPT supply male all fit with zero overlap (print clearance 0.2 mm radial, 0.1 mm flank)."
     ]
    ]
   ]

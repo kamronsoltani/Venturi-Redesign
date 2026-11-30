@@ -19,7 +19,8 @@ Script `../make_flowmeter_adapters.py`, report `flowmeter_adapters_report_*.json
 - 3/4 NPT female 16 mm deep (supply side). Print clearance 0.2 mm radial, 0.1 mm flank on every thread.
 - Checks: valid single solid, bore open end to end, threads formed (fill 0.53-0.70), hex flat to female thread >= 4.3 mm,
   wall under the 1in NPT male root 1.9 mm. Fit check (mating male turned through 360 deg, fuzzy booleans): 3/4 NPT end
-  min overlap 0.000 mm3; G3/4 / R3/4 checks: see the report.
+  min overlap 0.000 mm3; G3/4 parallel male (14 mm in, shoulder at the face) 0.000 mm3 on both parts; tapered R3/4 male
+  at hand-tight 0.000 mm3 on both parts (cad_threaded/fm_fitcheck.py, two fuzzy estimates per 10-deg phase, 2026-11-30 12:1x).
 - Print with the 1in NPT male end down (adapter) / either end down (coupling), no supports.
 
 ## 3. NPT variants of the prototype Venturis (`*_NPT1`)
