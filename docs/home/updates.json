@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-11-30-novane",
+  "date": "2026-11-30",
+  "time": "10:50",
+  "tag": "CAD",
+  "title": "All six NPT Venturi prints re-exported without outlet vanes",
+  "tldr": "Per your call, the A, B, C, E, F and V1 NPT prints and the 1× elbow + E assembly are now vane-free (same file names, CAD tab). Every part passed its checks; the CFD of the prints never had vanes, so no result changes.",
+  "body": [
+   [
+    "list",
+    [
+     "Checks on every part: single valid solid, injector port open, no fitting clash, thread fill 0.56 as before, and the water path open end to end, including where the vanes were.",
+     "Each part lost the vane volume (578–713 mm³: two crossing 1.2 mm plates); nothing else changed.",
+     "Assembly: E at the stop in the 1× NPT long-radius elbow, zero overlap, injector port on the left.",
+     "The vaned 11-28 files are kept in the CAD folder's archive (out_rig/with_vanes_2026-11-28) if ever needed."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-30-ptB",
   "date": "2026-11-30",
   "time": "08:16",

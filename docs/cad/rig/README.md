@@ -30,7 +30,9 @@ A, B, C, E, F and V1, for the pipe rig's McMaster-Carr 4880K464 1in NPT elbow.
   - for the first 7.1 mm on B, C, F and V1.
 - From there on everything is identical to the drafts in `../out_candidates`: cone, throat, port,
   diffuser, outlet nozzle, injector port and boss (same 1/4-28 thread, ferrule, nut and PTFE tube),
-  label, and the outlet vanes as drafted.
+  label. NO OUTLET VANES (re-exported 2026-11-30 at the user's call: the vane test showed vanes hurt the nozzled
+  outlet on both rigs; the CFD of these prints never had vanes). The vaned 11-28 files are archived in
+  out_rig/with_vanes_2026-11-28/. Checks: rig_parts_report_novane_*.json (all pass, incl. the old vane zone).
 - Minimum wall under the thread root is 1.58 mm, right at the tip, and it thickens quickly.
 - Tapered NPT has no fixed stop. Wrap the thread in PTFE tape and tighten until the injector port points
   sideways, perpendicular to the elbow's bend plane, as in the CFD port-side results.
