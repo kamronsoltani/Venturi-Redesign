@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-11-30-lrnC",
+  "date": "2026-11-30",
+  "time": "14:16",
+  "tag": "Simulation",
+  "title": "C's print on the 1× NPT elbow: fills at 26.5, overflows at 28.7 L/min (no margin)",
+  "tldr": "On the 1× NPT long-radius elbow, C's NPT print fills at 26.5 and overflows at 28.7 L/min, right at the Afridev's ~26 L/min limit. Of the prints measured on this elbow only A has margin (28.0 / 30.4); E sits at 26.1 / 28.3.",
+  "body": [
+   [
+    "list",
+    [
+     "C's head at 20 / 25 / 30 / 35 L/min: −6.7 / −0.1 / +8.0 / +17.6 cm.",
+     "C has A's 13.5 mm throat but a 20 mm outlet nozzle (A: 22 mm); the faster outlet jet carries away more energy, so C sits ~1 cm higher than A at every flow.",
+     "Next on this elbow: B, then F and V1. A on the 1.5× elbow and the 1in E-Sig + McMaster set-up are running."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-30-flowmeter",
   "date": "2026-11-30",
   "time": "11:40",
