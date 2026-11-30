@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-30",
+ "note": "flow-meter adapters (3/4 BSPT male both ends on the meter)",
+ "parts": [
+  {
+   "name": "Coupling_3-4NPT_F_to_G3-4_F",
+   "female_bottom": "NPT_3/4",
+   "female_top": "G3/4",
+   "length_mm": 35.0,
+   "hex_af_mm": 36.0,
+   "web_bore_mm": 22.0,
+   "female_depth_mm": 16.0,
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 21333.9,
+   "bottom_female_major_face_mm": 27.44,
+   "top_female_major_face_mm": 26.84,
+   "wall_hex_flat_to_female_major_mm": 4.28,
+   "bore_open": true,
+   "female_fill_bottom": 0.704,
+   "female_fill_top": 0.534,
+   "fit_overlap_bottom_mm3": 7.649,
+   "fit_overlap_top_mm3": 267.481,
+   "fit_overlap_R34_taper_male_mm3": 14.688
+  }
+ ]
+}

@@ -15,7 +15,7 @@
  "items": [
   {
    "group": "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)",
-   "name": "Coupling: 3/4in NPT female <-> G3/4 female, flat sealing face for the meter's washer (hex 36 mm, 35.0 mm long, 22 mm bore)",
+   "name": "Coupling: 3/4in NPT female <-> G3/4 female, flat sealing face for the meter's washer (hex 36 mm, 35.0 mm long, 22 mm bore; shown in print orientation)",
    "file": "Coupling_3-4NPT_F_to_G3-4_F.step",
    "path": "docs/cad/rig/Coupling_3-4NPT_F_to_G3-4_F.step",
    "step": "cad/rig/Coupling_3-4NPT_F_to_G3-4_F.step",
@@ -24,7 +24,7 @@
   },
   {
    "group": "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)",
-   "name": "Adapter: G3/4 female (flat sealing face) -> 1in NPT male for the McMaster 1in NPT elbow (hex 36 mm, 37.8 mm long, 24.5 mm bore)",
+   "name": "Adapter: G3/4 female (flat sealing face) -> 1in NPT male for the McMaster 1in NPT elbow (hex 36 mm, 37.8 mm long, 24.5 mm bore; shown in print orientation)",
    "file": "Adapter_G3-4_F_to_1NPT_M.step",
    "path": "docs/cad/rig/Adapter_G3-4_F_to_1NPT_M.step",
    "step": "cad/rig/Adapter_G3-4_F_to_1NPT_M.step",
@@ -443,7 +443,7 @@
    [
     "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)"
    ],
-   false
+   true
   ],
   [
    "Straight-thread set (rev3 elbow)",

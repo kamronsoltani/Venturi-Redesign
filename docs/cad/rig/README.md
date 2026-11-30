@@ -1,4 +1,4 @@
-# Test-rig parts (2026-11-28)
+# Test-rig parts (2026-11-28; flow-meter adapters 2026-11-30)
 
 All parts are single solids (STEP + STL), checked after export: valid solid, water path open end to end,
 threads fully formed, injector port open and clear of the fitting. Script: `../make_rig_parts.py`
@@ -7,7 +7,7 @@ threads fully formed, injector port open and clear of the fitting. Script: `../m
 ## 1-2. Flow-meter adapters (2026-11-30; replace the 11-28 3/4 NPT -> 1in adapters)
 
 For the GRODIA 3/4in flow meter: G3/4 MALE on both ends with flat sealing rings (parallel BSPP, not tapered BSPT).
-Script `../make_flowmeter_adapters.py`, report `flowmeter_adapters_report_*.json`.
+Script `make_flowmeter_adapters.py` and fit check `fm_fitcheck.py` (copies in this folder; they run from cad_threaded/), reports `flowmeter_adapters_report_*.json`.
 
 | File | Ends | Length | Hex | Bore |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ Script `../make_flowmeter_adapters.py`, report `flowmeter_adapters_report_*.json
 - Checks: valid single solid, bore open end to end, threads formed (fill 0.53-0.70), hex flat to female thread >= 4.3 mm,
   wall under the 1in NPT male root 1.9 mm. Fit check (mating male turned through 360 deg, fuzzy booleans): 3/4 NPT end
   min overlap 0.000 mm3; G3/4 parallel male (14 mm in, shoulder at the face) 0.000 mm3 on both parts; tapered R3/4 male
-  at hand-tight 0.000 mm3 on both parts (cad_threaded/fm_fitcheck.py, two fuzzy estimates per 10-deg phase, 2026-11-30 12:1x).
+  at hand-tight 0.000 mm3 on both parts (cad_threaded/fm_fitcheck.py, two fuzzy estimates per 10-deg phase, 2026-11-30 12:21).
 - Print with the 1in NPT male end down (adapter) / either end down (coupling), no supports.
 
 ## 3. NPT variants of the prototype Venturis (`*_NPT1`)

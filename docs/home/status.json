@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 11:54 PST",
+ "updated": "2026-11-30 12:38 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -14,16 +14,16 @@
   ],
   [
    "Next result",
-   "C on the 1× NPT elbow, fill/overflow (~14:00); 1in E-Sig + McMaster with E, first case (~13:30)",
-   "Pipe rig all six done 08:12; first adapter case 09:43"
+   "A on the 1.5× NPT elbow, first case (~13:05); C on the 1× NPT elbow, fill/overflow (~14:15); 1in E-Sig + McMaster with E, first case (~13:30)",
+   "Pipe rig all six done 08:12; E 1× NPT sweep done 11:13 (26.07 / 28.35)"
   ],
   [
    "Bench test",
-   "From Tue Dec 1",
-   "NPT prints on the pipe rig and the NPT elbow"
+   "E print on the pipe rig, Nov 30–Dec 1",
+   "Printing today with the flow-meter adapters; handpump from Dec 1"
   ]
  ],
- "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), now the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders). Bench tests of the NPT prints start Tue Dec 1 and feed the next iteration.",
+ "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), now the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders). Bench tests start with the E print on the pipe rig (Nov 30–Dec 1) and feed the next iteration.",
  "requirements": {
   "cols": [
    "Requirement",
@@ -241,9 +241,9 @@
  ],
  "actions_bench": [
   [
-   "Pipe rig: NPT prints of E and A, dose (or port suction) at 6–100 L/min",
-   "From Dec 1",
-   "planned"
+   "Pipe rig: E NPT print with the flow-meter adapters, dose 6–100 L/min vs CFD",
+   "Nov 30–Dec 1",
+   "active"
   ],
   [
    "Handpump: fill / overflow on the 1× NPT long-radius elbow, A and E prints (no vanes)",
@@ -460,11 +460,11 @@
   ],
   [
    "Print files",
-   "NPT Venturis + NPT long-radius elbows (0.75×–2×): one Venturi print fits the pipe rig and the handpump; injector port on the left."
+   "NPT Venturis + NPT long-radius elbows (0.75×–2×): one Venturi print fits the pipe rig and the handpump; injector port on the left; flow-meter adapters (G3/4) posted and fit-checked 12:21."
   ],
   [
    "Decisions (Nov 30)",
-   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50); lab PC on all 24 threads (3 cases at once; throughput about the same as 2). Open: E or A for the pipe-rig bench (E doses most evenly)."
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50); lab PC on all 24 threads (3 cases at once; ~5% slower than 2, no gain). E printed first for the pipe-rig dosing test (best spread 1.605×); 3/4in E-Sig + adapter set-up dropped 11:45."
   ]
  ],
  "figures": [
@@ -625,7 +625,7 @@
    ],
    [
     "Handpump: 1in E-Sig + McMaster elbow + NPT print",
-    "built 11-29; stream C since 08:14 (E, A, V1)",
+    "built 11-29; stream C since 11:53 (E, then A, V1)",
     [
      [
       "queued",
@@ -640,8 +640,8 @@
       "rule"
      ],
      [
-      "queued",
-      "planned"
+      "running (0/4)",
+      "active"
      ],
      [
       "– dropped",
