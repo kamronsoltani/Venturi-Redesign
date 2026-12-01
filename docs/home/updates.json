@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-12-01-maxdone",
+  "date": "2026-12-01",
+  "time": "06:55",
+  "tag": "Simulation",
+  "title": "Max-flow study complete: every print runs past 110 L/min",
+  "tldr": "On the pipe rig no print cavitates below 110 L/min: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min. Up to each print's limit the dose stays about as even as over 6–100 L/min (1.68–1.81×). The prints with the strongest suction (E, F) reach the vapour limit first.",
+  "body": [
+   [
+    "list",
+    [
+     "Limit = flow where the lowest pressure (at the throat entry) reaches −95 kPa, scaled with flow² from the highest run.",
+     "V1: −84.1 kPa at 130 and −91.1 kPa at 135 L/min; B: −83.4 / −89.5 kPa at 130 / 135.",
+     "Spread from 6 L/min to the limit: E 1.68×, A 1.71×, C 1.73×, F 1.74×, B 1.80×, V1 1.81×.",
+     "Lab PC now runs the 3/4in study (current part and the 3/4in A on bigger 3/4in long-radius bends)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-lrn-all",
   "date": "2026-12-01",
   "time": "06:25",

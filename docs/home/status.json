@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 06:25 PST",
+ "updated": "2026-12-01 06:55 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "1× NPT elbow set complete (all six). Max flow: V1 135 L/min (last). 3/4in study: current part on 3/4in long-radius elbows R 63 / 84 mm, then the 3/4in A on both"
+   "Max-flow study and 1× NPT elbow set complete. 3/4in study: current part on 3/4in long-radius elbows R 42 / 63 / 84 mm, then the 3/4in A on R 63 / 84"
   ],
   [
    "Next result",
-   "V1 max flow (~07:00); 3/4in study: does a bigger 3/4in bend or the 3/4in A shape stop the overflow? (~09:00–11:00)",
-   "On your bench elbow (1× NPT) V1 fills at 27.9 and overflows at 30.2 L/min, level with A (28.0 / 30.4)"
+   "3/4in study: does a bigger 3/4in bend or the 3/4in A shape stop the overflow? (~09:00–11:00)",
+   "Max flow complete: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min; the dose stays as even up to the limit as over 6–100"
   ],
   [
    "Bench test",
@@ -47,7 +47,7 @@
     "≥ 100 L/min",
     "–",
     "est. ~138",
-    "E ~110, F ~115, A ~120, C ~127, V1 ~138, B ~139 L/min; spread to the limit E 1.68×, A 1.71×, C 1.73×, F 1.74×, B 1.80×",
+    "E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min; spread to the limit E 1.68×, A 1.71×, C 1.73×, F 1.74×, B 1.80×, V1 1.81×",
     "pass"
    ],
    [
@@ -106,7 +106,7 @@
   ],
   [
    "Every print runs past 100 L/min before cavitating.",
-   "On the pipe rig the lowest pressure (at the throat entry) reaches −95 kPa at about 110 L/min for E, 115 for F, 120 for A, 127 for C, ~138 for V1 and ~139 for B. Up to that limit the dose spread stays 1.68× (E), 1.71× (A), 1.73× (C), 1.74× (F) and 1.80× (B); for F and C the high end overtakes the 6 L/min end.",
+   "On the pipe rig the lowest pressure (at the throat entry) reaches −95 kPa at about 112 L/min for E, 115 for F, 120 for A, 126 for C, 138 for V1 and 139 for B. Up to that limit the dose spread stays 1.68× (E), 1.71× (A), 1.73× (C), 1.74× (F), 1.80× (B) and 1.81× (V1); only for F and C does the high end overtake the 6 L/min end. The strongest-suction prints (E, F) reach the vapour limit first.",
    "Max flow · Pipe rig"
   ],
   [
@@ -466,7 +466,7 @@
  "summary": [
   [
    "Piped flow",
-   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~110, F ~115, A ~120, C ~127, V1 ~138, B ~139 L/min."
+   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min."
   ],
   [
    "Handpump",
@@ -726,8 +726,8 @@
       "done"
      ],
      [
-      "running (1/2)",
-      "active"
+      "done 130–135",
+      "done"
      ]
     ]
    ],
