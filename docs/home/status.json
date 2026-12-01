@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 00:07 PST",
+ "updated": "2026-12-01 00:37 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -10,20 +10,20 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "Stream A: F (last flow), then V1 on the 1× NPT elbow. Worker B: 1in E-Sig + McMaster with V1. Worker C: max-flow study (each print on the pipe rig up to its cavitation limit, ~112–138 L/min)"
+   "Stream A: V1 on the 1× NPT elbow (last print there). Worker B: 1in E-Sig + McMaster with V1 (last flow). Worker C: max-flow study, E done (~110 L/min), A running, then F, C, B, V1"
   ],
   [
    "Next result",
-   "Max flow E 105 L/min (~23:35); F on the 1× NPT elbow, overflow (~00:00); V1 on the 1× NPT elbow from ~00:00",
-   "On the 1× NPT elbow (measured): A 28.0 > B 26.7 > C 26.5 > E 26.1 > F 25.2; A 1.5× 30.2 / 32.4"
+   "Max flow A 115/120 (~03:00); V1 on the 1× NPT elbow, fill (~04:00); max flow F, C, B, V1 through the morning",
+   "E max flow: domain minimum −82.9 kPa at 105, −91.4 at 110 L/min (as predicted) → E's limit ~110 L/min"
   ],
   [
    "Bench test",
-   "E print on the pipe rig, Nov 30–Dec 1",
-   "Printing today with the flow-meter adapters; handpump from Dec 1"
+   "E print on the pipe rig, from today (Dec 1)",
+   "With the flow-meter adapters; handpump later on the 1× NPT elbow (A)"
   ]
  ],
- "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), now the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders). Bench tests start with the E print on the pipe rig (Nov 30–Dec 1) and feed the next iteration.",
+ "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), now the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders). Bench tests start with the E print on the pipe rig (from Dec 1) and feed the next iteration.",
  "requirements": {
   "cols": [
    "Requirement",
@@ -88,7 +88,7 @@
  "findings": [
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.1 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes. On the 1× NPT elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1, F below E: only A has margin.",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.1 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes. On the 1× NPT elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1 > F 25.2 (inside the range): only A has margin.",
    "Stage 3 · Handpump"
   ],
   [
@@ -192,7 +192,7 @@
    "Max flow (to the cavitation limit)",
    "2026-12-01",
    "2026-12-01",
-   "planned"
+   "active"
   ],
   [
    "3/4in overflow study",
@@ -229,7 +229,7 @@
    "done"
   ],
   [
-   "NPT elbow fill/overflow: F, V1 (C, B, A on the 1.5× done)",
+   "NPT elbow fill/overflow: V1 (F done 00:05)",
    "Dec 1 ~05:00",
    "active"
   ],
@@ -241,13 +241,13 @@
   [
    "Max flow per design; 3/4in overflow study",
    "Dec 1–2",
-   "planned"
+   "active"
   ]
  ],
  "actions_bench": [
   [
    "Pipe rig: E NPT print with the flow-meter adapters, dose 6–100 L/min vs CFD",
-   "Nov 30–Dec 1",
+   "From Dec 1",
    "active"
   ],
   [
@@ -457,7 +457,7 @@
   ],
   [
    "Handpump",
-   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 25.7 L/min)."
+   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 ~25.5 fill)."
   ],
   [
    "Bend radius",
@@ -477,7 +477,7 @@
    "stage2",
    "NPT print set: all six on the pipe rig + handpump margin",
    "home/npt_landscape.png",
-   "Left: relative dose vs piped flow, 6–100 L/min, for the six NPT prints on the pipe rig (3-D, port side) and the current part. Right: head level vs flow on the NPT long-radius elbows: A and E on the 1.5× and 1×, B and C on the 1×."
+   "Left: relative dose vs piped flow, 6–100 L/min, for the six NPT prints on the pipe rig (3-D, port side) and the current part. Right: head level vs flow on the NPT long-radius elbows: A and E on the 1.5× and 1×, B, C and F on the 1×."
   ],
   [
    "stage3",
@@ -593,8 +593,8 @@
       "done"
      ],
      [
-      "queued",
-      "planned"
+      "running (0/4)",
+      "active"
      ]
     ]
    ],
@@ -653,7 +653,7 @@
       "rule"
      ],
      [
-      "running (2/4)",
+      "running (3/4)",
       "active"
      ]
     ]
@@ -690,23 +690,23 @@
    ],
    [
     "Max flow, pipe rig (to cavitation)",
-    "two flows near each print's cavitation limit (domain minimum ~-85 / -95 kPa); queued behind the handpump runs",
+    "two flows near each print's cavitation limit (domain minimum ~-85 / -95 kPa); E done, then A, F, C, B, V1",
     [
      [
-      "queued",
-      "planned"
-     ],
-     [
-      "queued",
-      "planned"
-     ],
-     [
-      "queued",
-      "planned"
-     ],
-     [
-      "running (1/2)",
+      "running (0/2)",
       "active"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "done 105–110",
+      "done"
      ],
      [
       "queued",

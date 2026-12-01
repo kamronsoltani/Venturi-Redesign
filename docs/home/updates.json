@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01-lrnF",
+  "date": "2026-12-01",
+  "time": "00:36",
+  "tag": "Simulation",
+  "title": "F's print on the 1× NPT elbow fills at 25.2 L/min; max-flow study under way (E tops out at ~110 L/min)",
+  "tldr": "F's print on the 1× NPT elbow fills at 25.2 and overflows at 27.4 L/min, inside the Afridev's range. On that elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1 > F 25.2, so only A has margin. The max-flow study started: E reaches −91 kPa at 110 L/min, so ~110 L/min is its limit.",
+  "body": [
+   [
+    "list",
+    [
+     "F's head at 20 / 25 / 30 / 35 L/min: −5.2 / +1.8 / +10.8 / +21.5 cm.",
+     "Short McMaster elbow + 1in E-Sig: A fills at 24.9 / overflows 27.4, V1 fills ~25.5: not usable for any print.",
+     "Max flow (each print on the pipe rig up to its cavitation limit): E at 105 / 110 L/min reaches −82.9 / −91.4 kPa (predicted −82.7 / −90.8). Next A, F, C, B, V1."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-11-30-lrnB",
   "date": "2026-11-30",
   "time": "20:37",
@@ -11,7 +29,7 @@
     "list",
     [
      "B's head at 20 / 25 / 30 / 35 L/min: −6.6 / −0.2 / +7.3 / +16.1 cm.",
-     "Next: F and V1 on the 1× elbow, A and V1 on the short-elbow set-up, then the max-flow study (each print on the pipe rig up to ~118–150 L/min)."
+     "Next: F and V1 on the 1× elbow, A and V1 on the short-elbow set-up, then the max-flow study (each print on the pipe rig up to ~112–138 L/min)."
     ]
    ]
   ]
