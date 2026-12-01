@@ -457,7 +457,7 @@
   ],
   [
    "Handpump",
-   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 ~25.5 fill)."
+   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4)."
   ],
   [
    "Bend radius",
@@ -653,8 +653,8 @@
       "rule"
      ],
      [
-      "running (3/4)",
-      "active"
+      "done 20–35",
+      "done"
      ]
     ]
    ],
@@ -693,7 +693,7 @@
     "two flows near each print's cavitation limit (domain minimum ~-85 / -95 kPa); E done, then A, F, C, B, V1",
     [
      [
-      "running (0/2)",
+      "running (1/2)",
       "active"
      ],
      [
@@ -709,8 +709,8 @@
       "done"
      ],
      [
-      "queued",
-      "planned"
+      "running (0/2)",
+      "active"
      ],
      [
       "queued",
