@@ -1,10 +1,28 @@
 [
  {
+  "id": "2026-12-01-lrnV1",
+  "date": "2026-12-01",
+  "time": "04:54",
+  "tag": "Simulation",
+  "title": "V1 on the 1× NPT elbow fills at 27.8 L/min, level with A",
+  "tldr": "On your bench elbow (1× NPT long-radius) V1's print fills at 27.8 L/min and should overflow at ~30.2, almost the same as A (28.0 / 30.4). So two prints have handpump margin on that elbow: A and V1. C's limit on the pipe rig is ~127 L/min.",
+  "body": [
+   [
+    "list",
+    [
+     "V1's head at 20 / 25 / 30 L/min: −7.8 / −1.7 / +5.4 cm; 35 L/min running to pin down the overflow.",
+     "C max flow: −85.0 kPa at 120 and −92.7 kPa at 125 L/min, so its limit is ~127; spread 6–125 1.73×.",
+     "B: −83.4 kPa at 130 L/min (limit ~138); B 135 and V1 130 / 135 running."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-maxF",
   "date": "2026-12-01",
   "time": "04:35",
   "tag": "Simulation",
-  "title": "Max flow: F tops out at ~115 L/min, C near ~126; V1 on the 1× elbow still below overflow at 30 L/min",
+  "title": "Max flow: F tops out at ~115 L/min, C near ~126",
   "tldr": "F's print reaches −95.3 kPa at 115 L/min, so its limit is ~115, and at that flow its high end sets the spread (1.74×). C reaches −85 kPa at 120 L/min, so its limit is ~126. V1 on the 1× NPT elbow is still below overflow at 30 L/min, so its fill is ~28 L/min, about level with A.",
   "body": [
    [
@@ -21,7 +39,7 @@
   "date": "2026-12-01",
   "time": "03:13",
   "tag": "Simulation",
-  "title": "Max flow: A's print reaches ~120 L/min before cavitation; its dose stays as even as over 6–100",
+  "title": "Max flow: A's print reaches ~120 L/min before cavitation",
   "tldr": "A's print on the pipe rig reaches −94.8 kPa at 120 L/min (predicted −94.5), so its limit is ~120 L/min. Its dose spread from 6 to 120 L/min stays 1.71×, because the low-flow end still sets it. Limits so far: E ~110, A ~120 L/min; F, C, B and V1 are running.",
   "body": [
    [
@@ -40,7 +58,7 @@
   "date": "2026-12-01",
   "time": "01:44",
   "tag": "Simulation",
-  "title": "Short McMaster elbow + 1in E-Sig: all three prints overflow inside the pump range (set complete)",
+  "title": "Short McMaster elbow + 1in E-Sig: all three prints overflow",
   "tldr": "V1's print on the short McMaster elbow with the 1in E-Sig fills at 25.6 and overflows at 28.4 L/min. With E (23.3 / 25.7) and A (24.9 / 27.4), every print fills at or below the Afridev's ~26 L/min on that train, so it is not usable; the 1× NPT long-radius elbow stays the bench train. Max flow: A reaches −87.4 kPa at 115 L/min.",
   "body": [
    [
