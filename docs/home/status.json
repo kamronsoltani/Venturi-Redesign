@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:54 PST",
+ "updated": "2026-11-30 16:32 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -14,7 +14,7 @@
   ],
   [
    "Next result",
-   "B on the 1× NPT elbow, first case (~15:45); A on the 1.5× NPT elbow, fill (~16:30); 1in E-Sig + McMaster with E, fill (~16:00)",
+   "B on the 1× NPT elbow, first case (~15:45); A on the 1.5× NPT elbow, overflow (~18:15); 1in E-Sig + McMaster with E, fill (~16:00)",
    "On the 1× NPT elbow (measured): A 28.0 / 30.4, C 26.5 / 28.7, E 26.1 / 28.3: only A has margin"
   ],
   [
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; C 26.5 / 28.7; E 26.1 / 28.3 on the 1×, 28.1 / 30.2 on the 1.5× (fill / overflow, L/min)",
+    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; C 26.5 / 28.7; E 26.1 / 28.3 on the 1×, 28.1 / 30.2 on the 1.5×; A on the 1.5×: fills 30.2 (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -598,8 +598,8 @@
     "114 mm bend; fill / overflow (E, A only)",
     [
      [
-      "running (2/4)",
-      "active"
+      "3/4 flows",
+      "open"
      ],
      [
       "– dropped",
