@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 04:54 PST",
+ "updated": "2026-12-01 06:25 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "Stream A: V1 on the 1× NPT elbow, 35 L/min (last). Max flow: E ~110, F ~115, A ~120, C ~127 L/min done; B 135 and V1 130 running, then V1 135"
+   "1× NPT elbow set complete (all six). Max flow: V1 135 L/min (last). 3/4in study: current part on 3/4in long-radius elbows R 63 / 84 mm, then the 3/4in A on both"
   ],
   [
    "Next result",
-   "V1 on the 1× elbow: overflow (~06:20); B limit (~05:40); V1 max flow (~07:30)",
-   "V1 on the 1× NPT elbow fills at 27.8 L/min (A 28.0): your bench elbow now has two prints with margin. C limit ~127 L/min (−92.7 kPa at 125)"
+   "V1 max flow (~07:00); 3/4in study: does a bigger 3/4in bend or the 3/4in A shape stop the overflow? (~09:00–11:00)",
+   "On your bench elbow (1× NPT) V1 fills at 27.9 and overflows at 30.2 L/min, level with A (28.0 / 30.4)"
   ],
   [
    "Bench test",
@@ -47,7 +47,7 @@
     "≥ 100 L/min",
     "–",
     "est. ~138",
-    "E ~110, F ~115, A ~120, C ~127, B ~138 (est.) L/min; spread to the limit E 1.68×, A 1.71×, C 1.73×, F 1.74×",
+    "E ~110, F ~115, A ~120, C ~127, V1 ~138, B ~139 L/min; spread to the limit E 1.68×, A 1.71×, C 1.73×, F 1.74×, B 1.80×",
     "pass"
    ],
    [
@@ -63,7 +63,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "1× NPT elbow (your bench): A 28.0 / 30.4, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.3, F 25.2 / 27.4, V1 27.8 / ~30.2. 1.5×: A 30.2 / 32.4, E 28.1 / 30.2. Short McMaster elbow: all fill inside the pump range (fill / overflow, L/min)",
+    "1× NPT elbow (your bench): A 28.0 / 30.4, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.3, F 25.2 / 27.4, V1 27.9 / 30.2. 1.5×: A 30.2 / 32.4, E 28.1 / 30.2. Short McMaster elbow: all fill inside the pump range (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -106,7 +106,7 @@
   ],
   [
    "Every print runs past 100 L/min before cavitating.",
-   "On the pipe rig the lowest pressure (at the throat entry) reaches −95 kPa at about 110 L/min for E, 115 for F, 120 for A and 127 for C; B is ~138 (est.). Up to that limit the dose spread stays 1.68× (E), 1.71× (A), 1.73× (C) and 1.74× (F); for F and C the high end overtakes the 6 L/min end.",
+   "On the pipe rig the lowest pressure (at the throat entry) reaches −95 kPa at about 110 L/min for E, 115 for F, 120 for A, 127 for C, ~138 for V1 and ~139 for B. Up to that limit the dose spread stays 1.68× (E), 1.71× (A), 1.73× (C), 1.74× (F) and 1.80× (B); for F and C the high end overtakes the 6 L/min end.",
    "Max flow · Pipe rig"
   ],
   [
@@ -193,7 +193,7 @@
    "NPT long-radius elbows: E, A (1×, 1.5×); fill/overflow for the rest",
    "2026-11-29",
    "2026-12-01",
-   "active"
+   "done"
   ],
   [
    "1in E-Sig + McMaster elbow (E, A, V1); 3/4in E-Sig + adapter dropped",
@@ -244,7 +244,7 @@
   [
    "NPT elbow fill/overflow: V1 (F done 00:05)",
    "Dec 1 ~05:00 fill / ~06:20 overflow",
-   "active"
+   "done"
   ],
   [
    "1in E-Sig + McMaster elbow, NPT prints E / A / V1 (3/4in adapter set-up dropped)",
@@ -466,11 +466,11 @@
  "summary": [
   [
    "Piped flow",
-   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~110, F ~115, A ~120, C ~127, B ~138 (est.) L/min."
+   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~110, F ~115, A ~120, C ~127, V1 ~138, B ~139 L/min."
   ],
   [
    "Handpump",
-   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), V1 on the 1× +1.8, B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4)."
+   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), V1 on the 1× +1.9, B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4)."
   ],
   [
    "Bend radius",
@@ -606,8 +606,8 @@
       "done"
      ],
      [
-      "running (3/4)",
-      "active"
+      "done 20–35",
+      "done"
      ]
     ]
    ],
@@ -710,8 +710,8 @@
       "done"
      ],
      [
-      "running (1/2)",
-      "active"
+      "done 130–135",
+      "done"
      ],
      [
       "done 120–125",
@@ -726,7 +726,7 @@
       "done"
      ],
      [
-      "running (0/2)",
+      "running (1/2)",
       "active"
      ]
     ]

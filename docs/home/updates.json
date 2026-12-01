@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01-lrn-all",
+  "date": "2026-12-01",
+  "time": "06:25",
+  "tag": "Simulation",
+  "title": "1× NPT elbow set complete: A and V1 have handpump margin",
+  "tldr": "All six prints are now done on your bench elbow (1× NPT long-radius). Fill / overflow in L/min: A 28.0 / 30.4, V1 27.9 / 30.2, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.4, F 25.2 / 27.4. A and V1 are the two prints that stay below the bore top over the Afridev's range (to ~26 L/min).",
+  "body": [
+   [
+    "list",
+    [
+     "V1's head at 20 / 25 / 30 / 35 L/min: −7.8 / −1.7 / +5.4 / +14.0 cm, almost on top of A's curve.",
+     "Max flow: B −89.5 kPa at 135 (limit ~139), V1 −84.1 kPa at 130 L/min (limit ~138); V1 135 running.",
+     "Next: the 3/4in study (current part and the 3/4in A on bigger 3/4in long-radius bends)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-lrnV1",
   "date": "2026-12-01",
   "time": "04:54",

@@ -1327,7 +1327,7 @@
   {
    "name": "V1 (NPT print)",
    "asm": "asm1lrn076_V1_NPT1_zfix",
-   "train": "pipe rig threaded + NPT long-radius 1x (handpump train not run yet)",
+   "train": "pipe rig threaded + NPT long-radius 1x",
    "note": "the printable V1: 26 mm mouth, screwed in",
    "throat": 14.0,
    "profile": [
@@ -1360,8 +1360,42 @@
      26.0
     ]
    ],
-   "suction": [],
-   "level": [],
+   "suction": [
+    [
+     20.0,
+     2.316
+    ],
+    [
+     25.0,
+     3.138
+    ],
+    [
+     30.0,
+     4.148
+    ],
+    [
+     35.0,
+     5.329
+    ]
+   ],
+   "level": [
+    [
+     20.0,
+     -7.77
+    ],
+    [
+     25.0,
+     -1.72
+    ],
+    [
+     30.0,
+     5.44
+    ],
+    [
+     35.0,
+     14.01
+    ]
+   ],
    "dose": [
     [
      6.0,
@@ -1401,9 +1435,9 @@
    "spread_6_60": 1.81,
    "spread_6_100": 1.81,
    "suction_6": 1.06,
-   "level_20": null,
-   "overflow_Q": null,
-   "qmax": 100.0
+   "level_20": -7.8,
+   "overflow_Q": 30.2,
+   "qmax": 35.0
   },
   {
    "name": "A (NPT, 1.5\u00d7 elbow)",
