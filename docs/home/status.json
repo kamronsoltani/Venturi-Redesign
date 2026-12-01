@@ -703,7 +703,7 @@
    ],
    [
     "Max flow, pipe rig (to cavitation)",
-    "two flows near each print's cavitation limit (domain minimum -95 kPa); limits E ~110, F ~115, A ~120 L/min; C, B, V1 running",
+    "two flows near each print's cavitation limit (domain minimum -95 kPa); complete 12-01 06:50: limits E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min",
     [
      [
       "done 115–120",
