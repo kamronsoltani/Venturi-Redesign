@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 19:55 PST",
+ "updated": "2026-11-30 20:11 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "Stream A: F on the 1× NPT elbow, then V1. Stream B: B on the 1× NPT elbow (last flow). Stream C: 1in E-Sig + McMaster with A, then V1"
+   "Stream A: F, then V1 on the 1× NPT elbow. Streams B and C: 1in E-Sig + McMaster with A and V1. Then the max-flow study (each print on the pipe rig up to its cavitation limit, ~118–150 L/min)"
   ],
   [
    "Next result",
-   "B on the 1× NPT elbow, overflow (~20:15); F on the 1× NPT elbow, fill (~22:00); 1in E-Sig + McMaster with A, fill (~21:30)",
-   "On the 1× NPT elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1 (F tracking below E); A 1.5× 30.2 / 32.4"
+   "F on the 1× NPT elbow, fill (~22:00); 1in E-Sig + McMaster with A, fill (~21:30); max flow E/A from ~22:00",
+   "On the 1× NPT elbow (measured): A 28.0 > B 26.7 > C 26.5 > E 26.1 (F tracking below E); A 1.5× 30.2 / 32.4"
   ],
   [
    "Bench test",
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; on the 1.5×: 30.2 / 32.4. B 26.7 / ~29.1, C 26.5 / 28.7, E 26.1 / 28.3 on the 1×, E 28.1 / 30.2 on the 1.5×. Short McMaster elbow + 1in E-Sig: E 23.3 / 25.7 (fill / overflow, L/min)",
+    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; on the 1.5×: 30.2 / 32.4. B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.3 on the 1×, E 28.1 / 30.2 on the 1.5×. Short McMaster elbow + 1in E-Sig: E 23.3 / 25.7 (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -577,8 +577,8 @@
       "done"
      ],
      [
-      "running (3/4)",
-      "active"
+      "done 20–35",
+      "done"
      ],
      [
       "done 20–35",
@@ -653,8 +653,8 @@
       "rule"
      ],
      [
-      "queued",
-      "planned"
+      "running (0/4)",
+      "active"
      ]
     ]
    ],
