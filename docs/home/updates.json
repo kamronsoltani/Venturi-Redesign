@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-12-01-maxA",
+  "date": "2026-12-01",
+  "time": "03:13",
+  "tag": "Simulation",
+  "title": "Max flow: A's print reaches ~120 L/min before cavitation; its dose stays as even as over 6–100",
+  "tldr": "A's print on the pipe rig reaches −94.8 kPa at 120 L/min (predicted −94.5), so its limit is ~120 L/min. Its dose spread from 6 to 120 L/min stays 1.71×, because the low-flow end still sets it. Limits so far: E ~110, A ~120 L/min; F, C, B and V1 are running.",
+  "body": [
+   [
+    "list",
+    [
+     "A: lowest pressure −87.4 kPa at 115 and −94.8 kPa at 120 L/min; dose at 120 L/min is 1.70× its 20 L/min value.",
+     "E: limit ~110 L/min, spread 6–110 1.68×.",
+     "F: −79.2 kPa at 105 L/min (predicted −79.0), spread 6–105 1.66×; 115 L/min running.",
+     "C at 120 L/min running; then C 125, B and V1 at 130 / 135 L/min (done ~08:30)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-et-done",
   "date": "2026-12-01",
   "time": "01:44",

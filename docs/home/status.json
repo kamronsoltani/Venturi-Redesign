@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 01:56 PST",
+ "updated": "2026-12-01 03:13 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "Stream A: V1 on the 1× NPT elbow (last print there; 20 L/min done, 30 running). Max-flow workers: E done (~110 L/min), A at 120 and F at 105 running, then F 115, C, B, V1"
+   "Stream A: V1 on the 1× NPT elbow (last print there; 20 L/min done, 30 finishing). Max-flow workers: E done (~110), A done (~120 L/min); F at 115 and C at 120 running, then C 125, B, V1"
   ],
   [
    "Next result",
-   "Max flow A 120 / F 105 (~03:00); V1 on the 1× NPT elbow, fill (~06:15); max flow C, B, V1 through the morning",
-   "Short McMaster elbow + 1in E-Sig complete: V1 fills at 25.6 / overflows 28.4 (E 23.3, A 24.9): not usable. A max flow: −87.4 kPa at 115 L/min"
+   "Max flow F 115 / C 120 (~03:40); V1 on the 1× NPT elbow, fill (~06:15); max flow B, V1 through the morning (~08:30)",
+   "A max flow: −94.8 kPa at 120 L/min → limit ~120 L/min, spread 6–120 stays 1.71×. E ~110 L/min."
   ],
   [
    "Bench test",
@@ -593,7 +593,7 @@
       "done"
      ],
      [
-      "running (1/4)",
+      "running (2/4)",
       "active"
      ]
     ]
@@ -693,23 +693,23 @@
     "two flows near each print's cavitation limit (domain minimum ~-85 / -95 kPa); E done, then A, F, C, B, V1",
     [
      [
-      "running (1/2)",
+      "done 115–120",
+      "done"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "running (0/2)",
       "active"
-     ],
-     [
-      "queued",
-      "planned"
-     ],
-     [
-      "queued",
-      "planned"
      ],
      [
       "done 105–110",
       "done"
      ],
      [
-      "running (0/2)",
+      "running (1/2)",
       "active"
      ],
      [
