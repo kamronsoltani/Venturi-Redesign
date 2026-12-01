@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 22:41 PST",
+ "updated": "2026-11-30 22:55 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -10,11 +10,11 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "Stream A: F, then V1 on the 1× NPT elbow. Streams B and C: 1in E-Sig + McMaster with A and V1. Then the max-flow study (each print on the pipe rig up to its cavitation limit, ~118–150 L/min)"
+   "Stream A: F (last flow), then V1 on the 1× NPT elbow. Worker B: 1in E-Sig + McMaster with V1. Worker C: max-flow study (each print on the pipe rig up to its cavitation limit, ~112–138 L/min)"
   ],
   [
    "Next result",
-   "1in E-Sig + McMaster with A, fill (~21:10); F on the 1× NPT elbow, fill (~22:30); max flow starts ~22:45",
+   "Max flow E 105 L/min (~23:35); F on the 1× NPT elbow, overflow (~00:00); V1 on the 1× NPT elbow from ~00:00",
    "On the 1× NPT elbow (measured): A 28.0 > B 26.7 > C 26.5 > E 26.1 > F 25.2; A 1.5× 30.2 / 32.4"
   ],
   [
@@ -630,7 +630,7 @@
    ],
    [
     "Handpump: 1in E-Sig + McMaster elbow + NPT print",
-    "built 11-29; streams B/C: E done, A and V1 running",
+    "built 11-29; E and A done (both fill inside the pump range), V1 running",
     [
      [
       "done 20–35",
@@ -653,8 +653,8 @@
       "rule"
      ],
      [
-      "running (1/4)",
-      "active"
+      "2/4 flows",
+      "open"
      ]
     ]
    ],
