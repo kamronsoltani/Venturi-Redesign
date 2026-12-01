@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 22:31 PST",
+ "updated": "2026-11-30 22:41 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -15,7 +15,7 @@
   [
    "Next result",
    "1in E-Sig + McMaster with A, fill (~21:10); F on the 1× NPT elbow, fill (~22:30); max flow starts ~22:45",
-   "On the 1× NPT elbow (measured): A 28.0 > B 26.7 > C 26.5 > E 26.1 (F tracking below E); A 1.5× 30.2 / 32.4"
+   "On the 1× NPT elbow (measured): A 28.0 > B 26.7 > C 26.5 > E 26.1 > F 25.2; A 1.5× 30.2 / 32.4"
   ],
   [
    "Bench test",
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; on the 1.5×: 30.2 / 32.4. B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.3 on the 1×, E 28.1 / 30.2 on the 1.5×. Short McMaster elbow + 1in E-Sig: E 23.3 / 25.7, A 24.9 / 27.4 (fill / overflow, L/min)",
+    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; on the 1.5×: 30.2 / 32.4. B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.3, F 25.2 / ~27.4 on the 1×, E 28.1 / 30.2 on the 1.5×. Short McMaster elbow + 1in E-Sig: E 23.3 / 25.7, A 24.9 / 27.4 (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -457,7 +457,7 @@
   ],
   [
    "Handpump",
-   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), B on the 1× +0.7, C +0.5, E ~0, F below E. The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 25.7 L/min)."
+   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 25.7 L/min)."
   ],
   [
    "Bend radius",
@@ -589,7 +589,7 @@
       "done"
      ],
      [
-      "running (2/4)",
+      "running (3/4)",
       "active"
      ],
      [
