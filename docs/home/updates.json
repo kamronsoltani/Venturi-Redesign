@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01-w34",
+  "date": "2026-12-01",
+  "time": "13:56",
+  "tag": "Simulation",
+  "title": "3/4in: Prototype A fills at 25.7 L/min on 63 mm; wider outlets next",
+  "tldr": "Prototype A with a 3/4in inlet fills / overflows at 25.7 / 28.0 L/min on a 63 mm 3/4in bend (26.7 / 28.9 on 84 mm). Because its wider outlet is what beats the current part, a 2-D screen now tests outlets of 21–26 mm (same throat, the diffuser continued at 5°), and the 26 mm version is running in 3-D on the 84 mm bend.",
+  "body": [
+   [
+    "list",
+    [
+     "Prototype A 3/4in head at 20 / 25 / 30 L/min on 63 mm: −5.8 / +1.1 / +9.2 cm.",
+     "2-D screen: outlets 21, 23, 25, 26 mm and a 26 mm version with a 125 mm body; controls Prototype A 3/4in and the current part.",
+     "A wider outlet means a wider printed body below the socket (~31 mm across for 26 mm)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-a34r84",
   "date": "2026-12-01",
   "time": "13:12",
