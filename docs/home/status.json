@@ -15,7 +15,7 @@
   [
    "Next result",
    "A on the 1.5× NPT elbow, overflow (~18:15); B on the 1× NPT elbow, fill (~18:50); 1in E-Sig + McMaster: E last flow, then A",
-   "A 1.5×: 30.2 / ~32.4; 1in E-Sig + McMaster with E: 23.3 / ~25.7 (not usable)"
+   "A 1.5×: 30.2 / ~32.4; 1in E-Sig + McMaster with E: 23.3 / 25.7 (not usable)"
   ],
   [
    "Bench test",
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; on the 1.5×: 30.2 / ~32.4. C 26.5 / 28.7, E 26.1 / 28.3 on the 1×, E 28.1 / 30.2 on the 1.5×. Short McMaster elbow + 1in E-Sig: E 23.3 / ~25.7 (fill / overflow, L/min)",
+    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; on the 1.5×: 30.2 / ~32.4. C 26.5 / 28.7, E 26.1 / 28.3 on the 1×, E 28.1 / 30.2 on the 1.5×. Short McMaster elbow + 1in E-Sig: E 23.3 / 25.7 (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -93,7 +93,7 @@
   ],
   [
    "The short 1in NPT elbow is not a handpump train.",
-   "With the 1in E-Sig screwed into the McMaster 1in NPT elbow, E's print fills at 23.3 and overflows at ~25.7 L/min (press-fit 24.1 / 27.4–27.8), inside the Afridev's range: the long-radius elbow's extra drop is what keeps the head down.",
+   "With the 1in E-Sig screwed into the McMaster 1in NPT elbow, E's print fills at 23.3 and overflows at 25.7 L/min (press-fit 24.1 / 27.8 on the same fit), inside the Afridev's range: the long-radius elbow's extra drop is what keeps the head down.",
    "Stage 3 · Handpump"
   ],
   [
