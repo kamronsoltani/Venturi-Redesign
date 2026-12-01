@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 20:11 PST",
+ "updated": "2026-11-30 20:37 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -14,7 +14,7 @@
   ],
   [
    "Next result",
-   "F on the 1× NPT elbow, fill (~22:00); 1in E-Sig + McMaster with A, fill (~21:30); max flow E/A from ~22:00",
+   "1in E-Sig + McMaster with A, fill (~21:10); F on the 1× NPT elbow, fill (~22:30); max flow starts ~22:45",
    "On the 1× NPT elbow (measured): A 28.0 > B 26.7 > C 26.5 > E 26.1 (F tracking below E); A 1.5× 30.2 / 32.4"
   ],
   [
@@ -88,7 +88,7 @@
  "findings": [
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.1 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes.",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.1 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes. On the 1× NPT elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1, F below E: only A has margin.",
    "Stage 3 · Handpump"
   ],
   [
@@ -229,8 +229,8 @@
    "done"
   ],
   [
-   "NPT elbow fill/overflow: C, B, F, V1; A on the 1.5×",
-   "Nov 30 ~21:00",
+   "NPT elbow fill/overflow: F, V1 (C, B, A on the 1.5× done)",
+   "Dec 1 ~05:00",
    "active"
   ],
   [
@@ -457,7 +457,7 @@
   ],
   [
    "Handpump",
-   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), C on the 1× +0.5, E on the 1× ~0. The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 25.7 L/min)."
+   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), B on the 1× +0.7, C +0.5, E ~0, F below E. The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 25.7 L/min)."
   ],
   [
    "Bend radius",
@@ -477,7 +477,7 @@
    "stage2",
    "NPT print set: all six on the pipe rig + handpump margin",
    "home/npt_landscape.png",
-   "Left: relative dose vs piped flow, 6–100 L/min, for the six NPT prints on the pipe rig (3-D, port side) and the current part. Right: head level vs flow on the NPT long-radius elbows: A and E prints on the 1.5× and 1×, C on the 1×."
+   "Left: relative dose vs piped flow, 6–100 L/min, for the six NPT prints on the pipe rig (3-D, port side) and the current part. Right: head level vs flow on the NPT long-radius elbows: A and E on the 1.5× and 1×, B and C on the 1×."
   ],
   [
    "stage3",
@@ -630,7 +630,7 @@
    ],
    [
     "Handpump: 1in E-Sig + McMaster elbow + NPT print",
-    "built 11-29; stream C since 11:53 (E, then A, V1)",
+    "built 11-29; streams B/C: E done, A and V1 running",
     [
      [
       "running (2/4)",
@@ -685,6 +685,36 @@
      [
       "–",
       "rule"
+     ]
+    ]
+   ],
+   [
+    "Max flow, pipe rig (to cavitation)",
+    "two flows near each print's cavitation limit (port-wall ~-85 / -95 kPa); queued behind the handpump runs",
+    [
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
+     ],
+     [
+      "queued",
+      "planned"
      ]
     ]
    ],
