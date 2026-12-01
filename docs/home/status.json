@@ -747,10 +747,10 @@
    ],
    [
     "3/4in study: 3/4in long-radius elbows R 42 / 63 / 84 mm",
-    "can a 3/4in body avoid the overflow? Current part (not a column): R 63 3/3, R 84 3/3, R 42 check 1/1 (fills ~18 / ~19.8 / ~21–22 L/min on R 42 / 63 / 84); A column = the 3/4in A shape (A_3-4in) on R 63 / 84",
+    "can a 3/4in body avoid the overflow? Current part (not a column): R 63 3/3, R 84 3/3, R 42 check 1/1 (fills ~18 / ~19.8 / ~21–22 L/min on R 42 / 63 / 84); A column = the 3/4in A shape (A_3-4in) on R 84 / 63 / 42",
     [
      [
-      "1/6 cases · running",
+      "1/9 cases · running",
       "active"
      ],
      [
