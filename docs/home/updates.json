@@ -1,5 +1,22 @@
 [
  {
+  "id": "2026-12-01-maxF",
+  "date": "2026-12-01",
+  "time": "04:35",
+  "tag": "Simulation",
+  "title": "Max flow: F tops out at ~115 L/min, C near ~126; V1 on the 1× elbow still below overflow at 30 L/min",
+  "tldr": "F's print reaches −95.3 kPa at 115 L/min, so its limit is ~115, and at that flow its high end sets the spread (1.74×). C reaches −85 kPa at 120 L/min, so its limit is ~126. V1 on the 1× NPT elbow is still below overflow at 30 L/min, so its fill is ~28 L/min, about level with A.",
+  "body": [
+   [
+    "list",
+    [
+     "Limits so far: E ~110, F ~115, A ~120 L/min; C 125 and B 130 running, then B 135 and V1 130 / 135.",
+     "V1 on the 1× NPT elbow: head −7.8 cm at 20 and +5.4 cm at 30 L/min (overflow is +5.8); 25 and 35 L/min running."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-maxA",
   "date": "2026-12-01",
   "time": "03:13",
