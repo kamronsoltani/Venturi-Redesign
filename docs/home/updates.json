@@ -1,11 +1,29 @@
 [
  {
+  "id": "2026-12-01-a34b",
+  "date": "2026-12-01",
+  "time": "12:36",
+  "tag": "Simulation",
+  "title": "Prototype A 3/4in: fill ~26.6 L/min on 84 mm, ~24.5 on 42 mm",
+  "tldr": "Prototype A with a 3/4in inlet (not the new design A: it has a 14 mm throat and a 19 mm outlet) on 3/4in long-radius bends. At 25 L/min its head is −0.42 cm on 84 mm, +1.10 on 63 mm and +2.94 on 42 mm. Estimated fill ~26.6 / ~25.5–26 / ~24.5 L/min. Only the 84 mm bend reaches the top of the Afridev's range.",
+  "body": [
+   [
+    "list",
+    [
+     "84 mm bend: head −7.33 cm at 20 and −0.42 cm at 25 L/min; 30 L/min running (overflow, est. ~28.7).",
+     "Naming fix: earlier posts called this shape '3/4in A'. It is the original Prototype A, not the NPT-print design A.",
+     "Next: 20 / 30 L/min on the 63 and 42 mm bends."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-a34",
   "date": "2026-12-01",
   "time": "10:56",
   "tag": "Simulation",
-  "title": "3/4in A shape stays below the bore top at 25 L/min",
-  "tldr": "On an 84 mm 3/4in long-radius bend the 3/4in version of A is still below the bore top at 25 L/min, while the current part on the same bend is 11.7 cm higher. Estimated fill ~26.5 and overflow ~28.5 L/min, at the edge of the Afridev's range. The current part on 3/4in bends fills at 19.9 (63 mm) and 20.9 L/min (84 mm). Independently checked.",
+  "title": "Prototype A (3/4in inlet) stays below the bore top at 25 L/min",
+  "tldr": "On an 84 mm 3/4in long-radius bend Prototype A with a 3/4in inlet is still below the bore top at 25 L/min, while the current part on the same bend is 11.7 cm higher. Estimated fill ~26.5 and overflow ~28.5 L/min, at the edge of the Afridev's range. The current part on 3/4in bends fills at 19.9 (63 mm) and 20.9 L/min (84 mm). Independently checked.",
   "body": [
    [
     "list",
@@ -23,14 +41,14 @@
   "time": "08:35",
   "tag": "Simulation",
   "title": "3/4in bends: current part fills at only ~20 L/min on R 63",
-  "tldr": "First 3/4in-study results: on a generated 3/4in long-radius elbow the current part fills at ~18 L/min with a 42 mm bend, ~19.8 with 63 mm and ~21–22 with 84 mm. Only the lower-hanging Venturi helps (~2 cm of head per 21 mm of radius), so a bigger 3/4in bend alone cannot reach the Afridev's ~26 L/min. The 3/4in A shape is running next.",
+  "tldr": "First 3/4in-study results: on a generated 3/4in long-radius elbow the current part fills at ~18 L/min with a 42 mm bend, 19.9 with 63 mm and 20.9 with 84 mm. Only the lower-hanging Venturi helps (~2 cm of head per 21 mm of radius), so a bigger 3/4in bend alone cannot reach the Afridev's ~26 L/min. Prototype A (3/4in inlet, 14 mm throat, 19 mm outlet) is running next.",
   "body": [
    [
     "list",
     [
      "Head at 20 L/min: +4.4 cm (R 42), +2.5 cm (R 63), +0.5 cm (R 84); R 63 at 15 L/min −6.1 cm.",
      "Checked independently: the bend loss is not lower on the bigger bend; the gain is the Venturi sitting 21 mm lower.",
-     "Running: current part at 15 / 25 L/min, and the 3/4in A shape (A_3-4in) on the 84 and 63 mm bends at 20 / 25 / 30 L/min."
+     "Running: current part at 15 / 25 L/min, and Prototype A (3/4in inlet) (A_3-4in) on the 84 and 63 mm bends at 20 / 25 / 30 L/min."
     ]
    ]
   ]
@@ -49,7 +67,7 @@
      "Limit = flow where the lowest pressure (at the throat entry) reaches −95 kPa, scaled with flow² from the highest run.",
      "V1: −84.1 kPa at 130 and −91.1 kPa at 135 L/min; B: −83.4 / −89.5 kPa at 130 / 135.",
      "Spread from 6 L/min to the limit: E 1.68×, A 1.71×, C 1.73×, F 1.74×, B 1.80×, V1 1.81× (for E, F and C the high end sets it).",
-     "Lab PC now runs the 3/4in study (current part and the 3/4in A on bigger 3/4in long-radius bends)."
+     "Lab PC now runs the 3/4in study (current part and Prototype A 3/4in on bigger 3/4in long-radius bends)."
     ]
    ]
   ]
@@ -67,7 +85,7 @@
     [
      "V1's head at 20 / 25 / 30 / 35 L/min: −7.8 / −1.7 / +5.4 / +14.0 cm, almost on top of A's curve.",
      "Max flow: B −89.5 kPa at 135 (limit ~139), V1 −84.1 kPa at 130 L/min (limit ~138); V1 135 running.",
-     "Next: the 3/4in study (current part and the 3/4in A on bigger 3/4in long-radius bends)."
+     "Next: the 3/4in study (current part and Prototype A 3/4in on bigger 3/4in long-radius bends)."
     ]
    ]
   ]
