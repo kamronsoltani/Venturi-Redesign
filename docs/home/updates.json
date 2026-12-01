@@ -12,7 +12,7 @@
     [
      "Limit = flow where the lowest pressure (at the throat entry) reaches −95 kPa, scaled with flow² from the highest run.",
      "V1: −84.1 kPa at 130 and −91.1 kPa at 135 L/min; B: −83.4 / −89.5 kPa at 130 / 135.",
-     "Spread from 6 L/min to the limit: E 1.68×, A 1.71×, C 1.73×, F 1.74×, B 1.80×, V1 1.81×.",
+     "Spread from 6 L/min to the limit: E 1.68×, A 1.71×, C 1.73×, F 1.74×, B 1.80×, V1 1.81× (for E, F and C the high end sets it).",
      "Lab PC now runs the 3/4in study (current part and the 3/4in A on bigger 3/4in long-radius bends)."
     ]
    ]

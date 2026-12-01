@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 06:55 PST",
+ "updated": "2026-12-01 07:55 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -15,7 +15,7 @@
   [
    "Next result",
    "3/4in study: does a bigger 3/4in bend or the 3/4in A shape stop the overflow? (~09:00–11:00)",
-   "Max flow complete: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min; the dose stays as even up to the limit as over 6–100"
+   "3/4in study: the current part fills at ~20 L/min on a 63 mm 3/4in bend and ~21–22 on 84 mm (only the lower Venturi helps); the 3/4in A shape next"
   ],
   [
    "Bench test",
@@ -46,7 +46,7 @@
     "Max piped flow (no cavitation, domain minimum above −95 kPa)",
     "≥ 100 L/min",
     "–",
-    "est. ~138",
+    "~138",
     "E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min; spread to the limit E 1.68×, A 1.71×, C 1.73×, F 1.74×, B 1.80×, V1 1.81×",
     "pass"
    ],
@@ -106,7 +106,7 @@
   ],
   [
    "Every print runs past 100 L/min before cavitating.",
-   "On the pipe rig the lowest pressure (at the throat entry) reaches −95 kPa at about 112 L/min for E, 115 for F, 120 for A, 126 for C, 138 for V1 and 139 for B. Up to that limit the dose spread stays 1.68× (E), 1.71× (A), 1.73× (C), 1.74× (F), 1.80× (B) and 1.81× (V1); only for F and C does the high end overtake the 6 L/min end. The strongest-suction prints (E, F) reach the vapour limit first.",
+   "On the pipe rig the lowest pressure (at the throat entry) reaches −95 kPa at about 112 L/min for E, 115 for F, 120 for A, 126 for C, 138 for V1 and 139 for B. Up to that limit the dose spread stays 1.68× (E), 1.71× (A), 1.73× (C), 1.74× (F), 1.80× (B) and 1.81× (V1); for E, F and C the high end overtakes the 6 L/min end. The strongest-suction prints (E, F) reach the vapour limit first.",
    "Max flow · Pipe rig"
   ],
   [
@@ -732,6 +732,36 @@
     ]
    ],
    [
+    "3/4in study: 3/4in long-radius elbows R 42 / 63 / 84 mm",
+    "can a 3/4in body avoid the overflow? Current part (not a column): R 63 1/3, R 84 1/3, R 42 check 0/1; A column = the 3/4in A shape (A_3-4in) on R 63 / 84",
+    [
+     [
+      "0/6 cases",
+      "planned"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ],
+     [
+      "–",
+      "rule"
+     ]
+    ]
+   ],
+   [
     "History: pipe rig, seated model",
     "press-fit model (scrapped 11-29); kept for reference",
     [
@@ -822,6 +852,6 @@
     ]
    ]
   ],
-  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done) and a 3/4in long-radius elbow 6–60. Updated at each post."
+  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Updated at each post."
  }
 }
