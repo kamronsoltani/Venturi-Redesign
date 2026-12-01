@@ -11,7 +11,7 @@
     "list",
     [
      "E's head at 20 / 25 / 30 L/min: −2.4 / +4.7 / +13.5 cm (the 35 L/min point follows).",
-     "The short elbow drops the Venturi far less than the long-radius elbow, so the head sits ~4–5 cm higher at every flow.",
+     "The short elbow drops the Venturi far less than the long-radius elbow, so the head sits 3.6–4.8 cm higher at every flow.",
      "A and V1 on this set-up follow for the record; they are not expected to change the conclusion."
     ]
    ]
@@ -115,7 +115,7 @@
   "time": "02:28",
   "tag": "Simulation",
   "title": "A's NPT print fills at 28.0 L/min on the 1× NPT elbow: margin without the bigger elbow",
-  "tldr": "On the 1× NPT long-radius elbow, A's head reaches the bore top at 28.0 L/min and overflows at 30.4 (measured 03:22), ~2 L/min above the Afridev's ~26. E's print needs the 1.5× elbow for the same margin (28.1); on the 1× it fills at 26.0.",
+  "tldr": "On the 1× NPT long-radius elbow, A's head reaches the bore top at 28.0 L/min and overflows at 30.4 (measured 03:22), ~2 L/min above the Afridev's ~26. E's print needs the 1.5× elbow for the same margin (28.1); on the 1× it fills at 26.1.",
   "body": [
    [
     "list",

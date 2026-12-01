@@ -156,7 +156,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
     <div class="panel"><h2>Piped flow: dose consistency <a class="r" href="#results/stage2">Pipe-rig results →</a></h2><div class="pb"><div id="o1"></div>
       <p class="note">Relative dose (each design ÷ its own minimum), 3-D CFD on the pipe rig; flatter is better. Light lines: the NPT print versions (screwed in, 26 mm mouth).</p></div></div>
     <div class="panel"><h2>Handpump: water level vs overflow <a class="r" href="#results/stage3">Handpump results →</a></h2><div class="pb"><div id="o2"></div>
-      <p class="note">Level at the pump spout on the 1" long-radius elbow (press-fit; light lines: E and A prints on the 1× NPT elbow, E also on the 1.5×). Above the bore top the dose jumps; above +5.8 cm the Afridev overflows.</p></div></div>
+      <p class="note">Level at the pump spout on the 1" long-radius elbow (press-fit; light lines: A, C and E prints on the 1× NPT elbow, A and E also on the 1.5×). Above the bore top the dose jumps; above +5.8 cm the Afridev overflows.</p></div></div>
   </div>
   <div class="panel" style="margin-top:16px"><h2>Requirements <small>targets vs the current part, V1 and the best design so far</small></h2><div class="pb"><div class="tw"><table id="req"></table></div><p class="note" id="reqNote"></p></div></div>
   <div class="panel"><h2>Key findings <small>by area</small></h2><div class="pb" id="find"></div></div>
@@ -229,7 +229,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const CLR={"Current part":"#24292f","E":"#7a3fb0","A":"#cf222e","E (NPT print)":"#c297ff","A (NPT print)":"#ff8f8f","F (NPT print)":"#7ee2a8","C (NPT print)":"#e3b341","E (NPT, 1.5× elbow)":"#8a5cd6","V1 (NPT print)":"#5b9bd5","B (NPT print)":"#b07a5e","F":"#1a7f37","C":"#b8860b","V1":"#0b5cad","V1 (older lr run)":"#6ea8de","V2":"#d55e00","V3":"#2da44e","V4":"#bf8700","V12":"#a371f7","V11t":"#e7298a","V10":"#8c564b"};
+const CLR={"Current part":"#24292f","E":"#7a3fb0","A":"#cf222e","E (NPT print)":"#c297ff","A (NPT print)":"#ff8f8f","F (NPT print)":"#7ee2a8","C (NPT print)":"#e3b341","E (NPT, 1.5× elbow)":"#8a5cd6","A (NPT, 1.5× elbow)":"#e05a5a","V1 (NPT print)":"#5b9bd5","B (NPT print)":"#b07a5e","F":"#1a7f37","C":"#b8860b","V1":"#0b5cad","V1 (older lr run)":"#6ea8de","V2":"#d55e00","V3":"#2da44e","V4":"#bf8700","V12":"#a371f7","V11t":"#e7298a","V10":"#8c564b"};
 const OLD=["V1 (older lr run)","V2","V3","V4","V12","V11t","V10"];
 const RCATS=[["matrix","Test matrix"],["stage3","Stage 3 · Handpump"],["stage2","Stage 2 · Pipe rig"],["stage1","Stage 1 · 2-D shapes"],["bench","Bench & model check"],["designs","Designs & bore profiles"]];
 const LBL={done:"Done",active:"In progress",planned:"Planned",open:"Open",pass:"Pass",fail:"Not met",rule:"Rule"};
@@ -326,10 +326,10 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
     series:ser("dose",names),hl:[{y:2.67,t:"limit for 0.3–0.8 mg/L",c:"#cf222e"}]});
   const lvlOpt=(id,names)=>({id,aria:"Water level vs flow",x:[0,40],xt:[0,10,20,30,40],y:[-25,30],yt:[-20,-10,0,10,20,30],xl:"flow, L/min",yl:"level above spout centre, cm",unit:" cm",
     series:ser("level",names).map(s=>({...s,pts:s.pts.filter(p=>p[0]<=40)})),bands:[[2.2,5.8,"rgba(26,127,55,.16)"]],hl:[{y:5.8,t:"overflow +5.8 cm",c:"#cf222e",dash:"0"},{y:2.2,t:"bore top +2.2 cm",c:"#9a6700",below:1}]});
-  const CAND=["Current part","V1","E","A","F","E (NPT print)","A (NPT print)","F (NPT print)","C (NPT print)","V1 (NPT print)"];
+  const CAND=["Current part","V1","E","A","F","E (NPT print)","A (NPT print)","F (NPT print)","C (NPT print)","V1 (NPT print)","B (NPT print)"];
   chart($("o1"),{...doseOpt("o1",CAND),x:[6,100],xt:[6,10,20,30,45,70,100],y:[1,2.8],yt:[1,1.5,2,2.5]});
-  chart($("o2"),lvlOpt("o2",CAND.concat(["E (NPT, 1.5× elbow)"])));
-  chart($("r1"),{...doseOpt("r1"),x:[6,100],xt:[6,10,20,30,45,70,100],y:[1,2.8],yt:[1,1.5,2,2.5],hide:OLD.concat(["E (NPT, 1.5× elbow)"])});
+  chart($("o2"),lvlOpt("o2",CAND.concat(["E (NPT, 1.5× elbow)","A (NPT, 1.5× elbow)"])));
+  chart($("r1"),{...doseOpt("r1"),x:[6,100],xt:[6,10,20,30,45,70,100],y:[1,2.8],yt:[1,1.5,2,2.5],hide:OLD.concat(["E (NPT, 1.5× elbow)","A (NPT, 1.5× elbow)"])});
   chart($("r2"),{...lvlOpt("r2"),hide:OLD});
   chart($("r3"),{id:"r3",aria:"Port suction vs flow",x:[0,60],xt:[0,10,20,30,40,50,60],y:[0,26],yt:[0,5,10,15,20,25],xl:"flow, L/min",yl:"port suction, kPa",unit:" kPa",series:ser("suction"),hide:OLD});
   const hp=S.bench.rows.filter(r=>/Handpump/.test(r[0])),ot=S.bench.rows.filter(r=>!/Handpump/.test(r[0]));
@@ -348,7 +348,7 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
   $("benchT").innerHTML=table(["Run","Flow, L/min","Dose, mg/L"],S.bench.rows.map(r=>[esc(r[0]),r[1].toFixed(2),r[2].toFixed(2)]),[1,2]);
   const P=D.filter(d=>d.profile);
   chart($("prof"),{id:"prof",W:940,H:330,aria:"Bore profiles",x:[0,155],xt:[0,25,50,75,100,125,150],y:[8,32],yt:[10,15,20,25,30],xl:"distance from inlet face, mm",yl:"bore diameter, mm",unit:" mm",xu:"mm",
-    series:P.filter(d=>d.name!=="V1 (older lr run)"&&d.name!=="E (NPT, 1.5× elbow)").map(d=>({name:d.name,color:CLR[d.name]||"#444",pts:d.profile})),hide:OLD});
+    series:P.filter(d=>d.name!=="V1 (older lr run)"&&d.name!=="E (NPT, 1.5× elbow)"&&d.name!=="A (NPT, 1.5× elbow)").map(d=>({name:d.name,color:CLR[d.name]||"#444",pts:d.profile})),hide:OLD});
   const f=v=>v==null?"–":typeof v==="number"?String(+v.toFixed(2)):esc(v);
   $("des").innerHTML=table(["Design","Throat, mm","Train in CFD","Piped spread 6–30","Piped spread 6–60","Piped spread 6–100","Suction at 6 L/min, kPa","Level at 20 L/min, cm","Overflows above, L/min","Notes"],
     D.map(d=>[`<i class="swatch" style="background:${CLR[d.name]||"#444"}"></i><b>${esc(d.name)}</b>`,f(d.throat),esc(d.train),f(d.spread_6_30),f(d.spread_6_60),f(d.spread_6_100),f(d.suction_6),f(d.level_20),f(d.overflow_Q),esc(d.note)]),[1,3,4,5,6,7,8],k=>D[k].name==="Current part"?"cur":"");
