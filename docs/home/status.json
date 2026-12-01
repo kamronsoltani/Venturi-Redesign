@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 18:56 PST",
+ "updated": "2026-11-30 19:55 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "Stream A: A on the 1.5× NPT elbow, then F/V1 on the 1×. Stream B: B on the 1× NPT elbow (C done). Stream C: 1in E-Sig + McMaster elbow with E, A, V1 (3/4in E-Sig + adapter set-up dropped)"
+   "Stream A: F on the 1× NPT elbow, then V1. Stream B: B on the 1× NPT elbow (last flow). Stream C: 1in E-Sig + McMaster with A, then V1"
   ],
   [
    "Next result",
-   "F on the 1× NPT elbow, first case (~19:50); B on the 1× NPT elbow, fill (~18:50); 1in E-Sig + McMaster: E last flow, then A",
-   "A 1.5×: 30.2 / 32.4; 1in E-Sig + McMaster with E: 23.3 / 25.7 (not usable)"
+   "B on the 1× NPT elbow, overflow (~20:15); F on the 1× NPT elbow, fill (~22:00); 1in E-Sig + McMaster with A, fill (~21:30)",
+   "On the 1× NPT elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1 (F tracking below E); A 1.5× 30.2 / 32.4"
   ],
   [
    "Bench test",
@@ -589,7 +589,7 @@
       "done"
      ],
      [
-      "running (0/4)",
+      "running (1/4)",
       "active"
      ],
      [
@@ -633,7 +633,7 @@
     "built 11-29; stream C since 11:53 (E, then A, V1)",
     [
      [
-      "running (1/4)",
+      "running (2/4)",
       "active"
      ],
      [
