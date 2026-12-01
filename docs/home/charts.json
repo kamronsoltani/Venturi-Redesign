@@ -1174,7 +1174,7 @@
   {
    "name": "B (NPT print)",
    "asm": "asm1lrn076_R2_D_t14_n22_NPT1_zfix",
-   "train": "pipe rig threaded + NPT long-radius 1x (handpump train running)",
+   "train": "pipe rig threaded + NPT long-radius 1x",
    "note": "the printable B: 26 mm mouth, port down",
    "throat": 14.0,
    "profile": [
@@ -1217,6 +1217,10 @@
      2.13
     ],
     [
+     25.0,
+     2.927
+    ],
+    [
      30.0,
      3.927
     ]
@@ -1225,6 +1229,10 @@
     [
      20.0,
      -6.55
+    ],
+    [
+     25.0,
+     -0.18
     ],
     [
      30.0,
@@ -1271,7 +1279,7 @@
    "spread_6_100": 1.8,
    "suction_6": 0.96,
    "level_20": -6.5,
-   "overflow_Q": null,
+   "overflow_Q": 29.1,
    "qmax": 30.0
   },
   {

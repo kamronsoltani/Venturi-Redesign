@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 18:14 PST",
+ "updated": "2026-11-30 18:56 PST",
  "today": "2026-11-30",
  "strip": [
   [
@@ -55,7 +55,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills ~29 L/min (press-fit long-radius)",
-    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; on the 1.5×: 30.2 / 32.4. C 26.5 / 28.7, E 26.1 / 28.3 on the 1×, E 28.1 / 30.2 on the 1.5×. Short McMaster elbow + 1in E-Sig: E 23.3 / 25.7 (fill / overflow, L/min)",
+    "A print on the 1× NPT elbow (your bench): 28.0 / 30.4; on the 1.5×: 30.2 / 32.4. B 26.7 / ~29.1, C 26.5 / 28.7, E 26.1 / 28.3 on the 1×, E 28.1 / 30.2 on the 1.5×. Short McMaster elbow + 1in E-Sig: E 23.3 / 25.7 (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -577,7 +577,7 @@
       "done"
      ],
      [
-      "running (2/4)",
+      "running (3/4)",
       "active"
      ],
      [
@@ -589,8 +589,8 @@
       "done"
      ],
      [
-      "queued",
-      "planned"
+      "running (0/4)",
+      "active"
      ],
      [
       "queued",
@@ -633,7 +633,7 @@
     "built 11-29; stream C since 11:53 (E, then A, V1)",
     [
      [
-      "running (0/4)",
+      "running (1/4)",
       "active"
      ],
      [
