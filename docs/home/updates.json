@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01-a34",
+  "date": "2026-12-01",
+  "time": "10:56",
+  "tag": "Simulation",
+  "title": "3/4in A shape stays below the bore top at 25 L/min",
+  "tldr": "On an 84 mm 3/4in long-radius bend the 3/4in version of A is still below the bore top at 25 L/min, while the current part on the same bend is 11.7 cm higher. Estimated fill ~26.5 and overflow ~28.5 L/min, at the edge of the Afridev's range. The current part on 3/4in bends fills at 19.9 (63 mm) and 20.9 L/min (84 mm). Independently checked.",
+  "body": [
+   [
+    "list",
+    [
+     "Why: A's wider outlet (19.0 vs 17.2 mm) cuts the outlet velocity head 1.5× (8.6 cm) and its body loses 3.1 cm less; both sit at the same height.",
+     "Current part, fill / overflow: 19.9 / 21.7 (63 mm bend), 20.9 / 22.6 L/min (84 mm bend).",
+     "Running: the 3/4in A at 20 / 30 L/min on 84 mm, and on the 63 and 42 mm bends."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-34lr",
   "date": "2026-12-01",
   "time": "08:35",
