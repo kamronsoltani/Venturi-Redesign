@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 00:37 PST",
+ "updated": "2026-12-01 01:57 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "Stream A: V1 on the 1× NPT elbow (last print there). Worker B: 1in E-Sig + McMaster with V1 (last flow). Worker C: max-flow study, E done (~110 L/min), A running, then F, C, B, V1"
+   "Stream A: V1 on the 1× NPT elbow (last print there; 20 L/min done, 30 running). Max-flow workers: E done (~110 L/min), A at 120 and F at 105 running, then F 115, C, B, V1"
   ],
   [
    "Next result",
-   "Max flow A 115/120 (~03:00); V1 on the 1× NPT elbow, fill (~04:00); max flow F, C, B, V1 through the morning",
-   "E max flow: domain minimum −82.9 kPa at 105, −91.4 at 110 L/min (as predicted) → E's limit ~110 L/min"
+   "Max flow A 120 / F 105 (~03:00); V1 on the 1× NPT elbow, fill (~06:15); max flow C, B, V1 through the morning",
+   "Short McMaster elbow + 1in E-Sig complete: V1 fills at 25.6 / overflows 28.4 (E 23.3, A 24.9): not usable. A max flow: −87.4 kPa at 115 L/min"
   ],
   [
    "Bench test",
@@ -186,7 +186,7 @@
    "1in E-Sig + McMaster elbow (E, A, V1); 3/4in E-Sig + adapter dropped",
    "2026-11-30",
    "2026-12-01",
-   "active"
+   "done"
   ],
   [
    "Max flow (to the cavitation limit)",
@@ -235,8 +235,8 @@
   ],
   [
    "1in E-Sig + McMaster elbow, NPT prints E / A / V1 (3/4in adapter set-up dropped)",
-   "Dec 1 ~05:00",
-   "active"
+   "Dec 1 01:33",
+   "done"
   ],
   [
    "Max flow per design; 3/4in overflow study",
@@ -593,7 +593,7 @@
       "done"
      ],
      [
-      "running (0/4)",
+      "running (1/4)",
       "active"
      ]
     ]
@@ -630,7 +630,7 @@
    ],
    [
     "Handpump: 1in E-Sig + McMaster elbow + NPT print",
-    "built 11-29; E and A done (both fill inside the pump range), V1 running",
+    "built 11-29; complete 12-01 01:33: E, A, V1 all fill inside the pump range (not usable)",
     [
      [
       "done 20–35",
