@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01-34lr",
+  "date": "2026-12-01",
+  "time": "08:35",
+  "tag": "Simulation",
+  "title": "3/4in bends: current part fills at only ~20 L/min on R 63",
+  "tldr": "First 3/4in-study results: on a generated 3/4in long-radius elbow the current part fills at ~18 L/min with a 42 mm bend, ~19.8 with 63 mm and ~21–22 with 84 mm. Only the lower-hanging Venturi helps (~2 cm of head per 21 mm of radius), so a bigger 3/4in bend alone cannot reach the Afridev's ~26 L/min. The 3/4in A shape is running next.",
+  "body": [
+   [
+    "list",
+    [
+     "Head at 20 L/min: +4.4 cm (R 42), +2.5 cm (R 63), +0.5 cm (R 84); R 63 at 15 L/min −6.1 cm.",
+     "Checked independently: the bend loss is not lower on the bigger bend; the gain is the Venturi sitting 21 mm lower.",
+     "Running: current part at 15 / 25 L/min, and the 3/4in A shape (A_3-4in) on the 84 and 63 mm bends at 20 / 25 / 30 L/min."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-maxdone",
   "date": "2026-12-01",
   "time": "06:55",
@@ -113,7 +131,7 @@
   "date": "2026-12-01",
   "time": "00:36",
   "tag": "Simulation",
-  "title": "F's print on the 1× NPT elbow fills at 25.2 L/min; max-flow study under way (E tops out at ~110 L/min)",
+  "title": "F fills at 25.2 L/min on the 1× NPT elbow; E tops out at ~110",
   "tldr": "F's print on the 1× NPT elbow fills at 25.2 and overflows at 27.4 L/min, inside the Afridev's range. On that elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1 > F 25.2, so only A has margin. The max-flow study started: E reaches −91 kPa at 110 L/min, so ~110 L/min is its limit.",
   "body": [
    [

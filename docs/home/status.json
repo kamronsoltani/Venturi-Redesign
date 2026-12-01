@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 07:55 PST",
+ "updated": "2026-12-01 08:35 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -14,7 +14,7 @@
   ],
   [
    "Next result",
-   "3/4in study: does a bigger 3/4in bend or the 3/4in A shape stop the overflow? (~09:00–11:00)",
+   "3/4in study: current-part overflow on R 63 (~09:45); first 3/4in A level on R 84 (~10:00)",
    "3/4in study: the current part fills at ~20 L/min on a 63 mm 3/4in bend and ~21–22 on 84 mm (only the lower Venturi helps); the 3/4in A shape next"
   ],
   [
@@ -62,7 +62,7 @@
     "Handpump: no overflow (Afridev, to ~26 L/min)",
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
-    "Fills ~29 L/min (press-fit long-radius)",
+    "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
     "1× NPT elbow (your bench): A 28.0 / 30.4, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.3, F 25.2 / 27.4, V1 27.9 / 30.2. 1.5×: A 30.2 / 32.4, E 28.1 / 30.2. Short McMaster elbow: all fill inside the pump range (fill / overflow, L/min)",
     "open"
    ],
@@ -111,7 +111,7 @@
   ],
   [
    "Bend radius sets the handpump margin.",
-   "A bigger bend drops the Venturi further below the pump spout and the head level follows. Press-fit fill / overflow (L/min) at 0.75×, 1×, 1.5×, 2×: E 25.6/28.1, 27.0/29.5, 29.3/31.5, 31.4/33.4; A 27.5/30.3, 28.8/31.4, 31.2/33.6, 33.4/35.6.",
+   "A bigger bend drops the Venturi further below the pump spout and the head level follows. Press-fit fill / overflow (L/min) at 0.75×, 1×, 1.5×, 2×: E 25.6/28.1, 27.0/29.5, 29.3/31.5, 31.4/33.4; A 27.5/30.3, 28.8/31.4, 31.2/33.6, 33.4/35.6. On 3/4in bends the current part gains only ~2 cm of head per 21 mm of radius (it fills at ~20 L/min on a 63 mm bend), because only the lower Venturi helps.",
    "Stage 3 · Handpump"
   ],
   [
@@ -205,13 +205,13 @@
    "Max flow (to the cavitation limit)",
    "2026-12-01",
    "2026-12-01",
-   "active"
+   "done"
   ],
   [
    "3/4in overflow study",
    "2026-12-01",
    "2026-12-02",
-   "planned"
+   "active"
   ],
   [
    "Bench tests (user), compare + iterate",
@@ -242,8 +242,8 @@
    "done"
   ],
   [
-   "NPT elbow fill/overflow: V1 (F done 00:05)",
-   "Dec 1 ~05:00 fill / ~06:20 overflow",
+   "NPT elbow fill/overflow: V1 (last of six)",
+   "Dec 1 06:12",
    "done"
   ],
   [
@@ -252,7 +252,12 @@
    "done"
   ],
   [
-   "Max flow per design; 3/4in overflow study",
+   "Max flow, all six",
+   "Dec 1 06:50",
+   "done"
+  ],
+  [
+   "3/4in study: current part on 3/4in bends R 42 / 63 / 84 mm, then the 3/4in A on R 84 / 63",
    "Dec 1–2",
    "active"
   ]
@@ -477,6 +482,10 @@
    "A bigger bend lowers the Venturi and adds margin: the 1.5× (114 mm) NPT elbow is what gives E its handpump margin."
   ],
   [
+   "3/4in study",
+   "The current part fills at ~18 L/min on a 42 mm 3/4in bend, ~19.8 on 63 mm and ~21–22 on 84 mm: only the lower Venturi helps, still under the Afridev's ~26. The 3/4in A shape is running on the 84 and 63 mm bends."
+  ],
+  [
    "Print files",
    "NPT Venturis + NPT long-radius elbows (0.75×–2×): one Venturi print fits the pipe rig and the handpump; injector port on the left; flow-meter adapters (G3/4) posted and fit-checked 12:21."
   ],
@@ -490,7 +499,7 @@
    "stage2",
    "NPT print set: all six on the pipe rig + handpump margin",
    "home/npt_landscape.png",
-   "Left: relative dose vs piped flow, 6–100 L/min, for the six NPT prints on the pipe rig (3-D, port side) and the current part. Right: head level vs flow on the NPT long-radius elbows: A and E on the 1.5× and 1×, B, C and F on the 1×."
+   "Left: relative dose vs piped flow, 6–100 L/min, for the six NPT prints on the pipe rig (3-D, port side) and the current part. Right: head level vs flow on the NPT long-radius elbows: A and E on the 1.5× and 1×, B, C, F and V1 on the 1×."
   ],
   [
    "stage3",
@@ -733,11 +742,11 @@
    ],
    [
     "3/4in study: 3/4in long-radius elbows R 42 / 63 / 84 mm",
-    "can a 3/4in body avoid the overflow? Current part (not a column): R 63 1/3, R 84 1/3, R 42 check 0/1; A column = the 3/4in A shape (A_3-4in) on R 63 / 84",
+    "can a 3/4in body avoid the overflow? Current part (not a column): R 63 2/3, R 84 1/3, R 42 check 1/1 (fills ~18 / ~19.8 / ~21–22 L/min on R 42 / 63 / 84); A column = the 3/4in A shape (A_3-4in) on R 63 / 84",
     [
      [
-      "0/6 cases",
-      "planned"
+      "0/6 cases · running",
+      "active"
      ],
      [
       "–",
