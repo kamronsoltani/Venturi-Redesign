@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 13:56 PST",
+ "updated": "2026-12-01 14:41 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "3/4in study: Prototype A 3/4in done on 84 / 63 mm bends (42 mm finishing); 2-D screen of wider outlets (7 cases); 26 mm outlet on the 84 mm bend in 3-D"
+   "3/4in study: 26 mm and 23 mm outlets in 3-D on the 84 mm bend; 2-D wide-outlet screen at 20 / 30 L/min (~16:10)"
   ],
   [
    "Next result",
-   "Prototype A 3/4in on 42 mm (~14:25); 2-D outlet ranking at 25 L/min (~14:30), full screen ~16:10; 26 mm outlet on 84 mm in 3-D (~15:30)",
-   "Prototype A 3/4in: fill / overflow 26.7 / 28.9 (84 mm bend), 25.7 / 28.0 L/min (63 mm)"
+   "23 / 26 mm outlets on the 84 mm 3/4in bend, first point at 25 L/min (~15:30)",
+   "2-D: a 23–26 mm outlet lowers the 3/4in head 4.3–4.7 cm at 25 L/min vs Prototype A 3/4in (19 mm)"
   ],
   [
    "Bench test",
@@ -111,7 +111,7 @@
   ],
   [
    "A 3/4in body can reach the edge of the pump range.",
-   "Prototype A with a 3/4in inlet (14 mm throat, 19 mm outlet) on an 84 mm 3/4in long-radius bend is still below the bore top at 25 L/min, where the current part on the same bend is 11.7 cm higher: 8.6 cm less outlet velocity head (19.0 vs 17.2 mm outlet, flatter profile) and 3.1 cm less loss. Fill 26.7, overflow 28.9 L/min on 84 mm (checked); 25.7 / 28.0 on 63 mm, ~24.5 on 42 mm. The outlet size is the 3/4in lever.",
+   "Prototype A with a 3/4in inlet (14 mm throat, 19 mm outlet) on an 84 mm 3/4in long-radius bend is still below the bore top at 25 L/min, where the current part on the same bend is 11.7 cm higher: 8.6 cm less outlet velocity head (19.0 vs 17.2 mm outlet, flatter profile) and 3.1 cm less loss. Fill 26.7, overflow 28.9 L/min on 84 mm (checked); 25.7 / 28.0 on 63 mm, 24.5 / 26.9 on 42 mm. The outlet size is the 3/4in lever: in 2-D, widening the outlet to 23–26 mm lowers the head another 4.3–4.7 cm at 25 L/min (levelling off as the diffuser wall separates), and a 125 mm body adds 1.3 cm.",
    "3/4in study"
   ],
   [
@@ -493,7 +493,7 @@
   ],
   [
    "3/4in study",
-   "Current part on 3/4in long-radius bends fills / overflows at ~18 / ~20 (42 mm), 19.9 / 21.7 (63 mm) and 20.9 / 22.6 L/min (84 mm): only the lower Venturi helps. Prototype A with a 3/4in inlet does much better (wider 19 mm outlet, less loss): fill 26.7 / overflow 28.9 on 84 mm (checked), 25.7 / 28.0 on 63 mm, ~24.5 L/min on 42 mm (being confirmed). A 2-D screen of wider outlets (21–26 mm) is running."
+   "Current part on 3/4in long-radius bends fills at ~18 (42 mm), 19.9 (63 mm), 20.9 L/min (84 mm). Prototype A with a 3/4in inlet fills / overflows at 24.5 / 26.9 (42 mm), 25.7 / 28.0 (63 mm), 26.7 / 28.9 (84 mm). In 2-D a wider outlet (23–26 mm) lowers its head another 4.3–4.7 cm at 25 L/min; 3-D of the 23 and 26 mm outlets on the 84 mm bend is running."
   ],
   [
    "Print files",
@@ -755,8 +755,8 @@
     "can a 3/4in body avoid the overflow? Current part (not a column): R 63 3/3, R 84 3/3, R 42 check 1/1 (fill / overflow ~18 / ~20, 19.9 / 21.7, 20.9 / 22.6 L/min on R 42 / 63 / 84); A column = Prototype A with a 3/4in inlet (A_3-4in; 14 mm throat, 19 mm outlet, not design A) on R 84 / 63 / 42",
     [
      [
-      "8/9 cases · running",
-      "active"
+      "9/9 cases",
+      "done"
      ],
      [
       "–",
