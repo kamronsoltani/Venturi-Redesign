@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 12:36 PST",
+ "updated": "2026-12-01 13:12 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -14,8 +14,8 @@
   ],
   [
    "Next result",
-   "Prototype A 3/4in, 84 mm bend: overflow from 30 L/min (~12:45); 63 / 42 mm at 20 / 30 L/min next (~14:30)",
-   "Prototype A 3/4in at 25 L/min: head −0.42 (84 mm), +1.10 (63 mm), +2.94 cm (42 mm); fill ~26.6 / ~25.5–26 / ~24.5 L/min est."
+   "Prototype A 3/4in on the 63 mm bend: fill / overflow (~13:45); 42 mm (~15:00)",
+   "Prototype A 3/4in on an 84 mm 3/4in bend: fills at 26.7, overflows at 28.9 L/min, just past the Afridev's ~26 (current part 20.9)"
   ],
   [
    "Bench test",
@@ -63,7 +63,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
-    "1× NPT elbow (your bench): A 28.0 / 30.4, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.4, F 25.2 / 27.4, V1 27.9 / 30.2. 1.5×: A 30.2 / 32.4, E 28.1 / 30.2. Short McMaster elbow: all fill inside the pump range (fill / overflow, L/min); Prototype A 3/4in on an 84 mm 3/4in bend ~26.6 / ~28.7 est.",
+    "1× NPT elbow (your bench): A 28.0 / 30.4, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.4, F 25.2 / 27.4, V1 27.9 / 30.2. 1.5×: A 30.2 / 32.4, E 28.1 / 30.2. Short McMaster elbow: all fill inside the pump range (fill / overflow, L/min); Prototype A 3/4in on an 84 mm 3/4in bend 26.7 / 28.9",
     "open"
    ],
    [
@@ -111,7 +111,7 @@
   ],
   [
    "A 3/4in body can reach the edge of the pump range.",
-   "Prototype A with a 3/4in inlet (14 mm throat, 19 mm outlet) on an 84 mm 3/4in long-radius bend is still below the bore top at 25 L/min, where the current part on the same bend is 11.7 cm higher: 8.6 cm less outlet velocity head (19.0 vs 17.2 mm outlet, flatter profile) and 3.1 cm less loss. Estimated fill ~26.6, overflow ~28.7 L/min on 84 mm; fill ~25.5–26 on 63 mm, ~24.5 on 42 mm. The outlet size is the 3/4in lever.",
+   "Prototype A with a 3/4in inlet (14 mm throat, 19 mm outlet) on an 84 mm 3/4in long-radius bend is still below the bore top at 25 L/min, where the current part on the same bend is 11.7 cm higher: 8.6 cm less outlet velocity head (19.0 vs 17.2 mm outlet, flatter profile) and 3.1 cm less loss. Fill 26.7, overflow 28.9 L/min on 84 mm (checked); fill ~25.5–26 on 63 mm, ~24.5 on 42 mm. The outlet size is the 3/4in lever.",
    "3/4in study"
   ],
   [
@@ -488,7 +488,7 @@
   ],
   [
    "3/4in study",
-   "Current part on 3/4in long-radius bends fills / overflows at ~18 / ~20 (42 mm), 19.9 / 21.7 (63 mm) and 20.9 / 22.6 L/min (84 mm): only the lower Venturi helps. Prototype A with a 3/4in inlet does much better (wider 19 mm outlet, less loss): estimated fill ~26.6 / overflow ~28.7 on 84 mm, ~25.5–26 on 63 mm, ~24.5 L/min on 42 mm (being confirmed)."
+   "Current part on 3/4in long-radius bends fills / overflows at ~18 / ~20 (42 mm), 19.9 / 21.7 (63 mm) and 20.9 / 22.6 L/min (84 mm): only the lower Venturi helps. Prototype A with a 3/4in inlet does much better (wider 19 mm outlet, less loss): fill 26.7 / overflow 28.9 on 84 mm (checked), ~25.5–26 on 63 mm, ~24.5 L/min on 42 mm (being confirmed)."
   ],
   [
    "Print files",
@@ -750,7 +750,7 @@
     "can a 3/4in body avoid the overflow? Current part (not a column): R 63 3/3, R 84 3/3, R 42 check 1/1 (fill / overflow ~18 / ~20, 19.9 / 21.7, 20.9 / 22.6 L/min on R 42 / 63 / 84); A column = Prototype A with a 3/4in inlet (A_3-4in; 14 mm throat, 19 mm outlet, not design A) on R 84 / 63 / 42",
     [
      [
-      "5/9 cases · running",
+      "6/9 cases · running",
       "active"
      ],
      [

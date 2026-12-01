@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01-a34r84",
+  "date": "2026-12-01",
+  "time": "13:12",
+  "tag": "Simulation",
+  "title": "Prototype A 3/4in on an 84 mm bend: fills at 26.7 L/min",
+  "tldr": "Confirmed: Prototype A with a 3/4in inlet on an 84 mm 3/4in long-radius bend fills at 26.7 and overflows at 28.9 L/min, just past the Afridev's ~26. The current part on the same bend fills at 20.9. Independently checked.",
+  "body": [
+   [
+    "list",
+    [
+     "Head at 20 / 25 / 30 L/min: −7.3 / −0.4 / +7.8 cm.",
+     "Its head rises 0.62× as fast with flow as the current part's (wider 19 mm outlet, less loss).",
+     "Still running: the 63 mm and 42 mm bends (estimated fill ~25.8 and ~24.5)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-a34b",
   "date": "2026-12-01",
   "time": "12:36",
