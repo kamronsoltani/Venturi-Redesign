@@ -1,5 +1,22 @@
 [
  {
+  "id": "2026-12-02-fine",
+  "date": "2026-12-02",
+  "time": "05:13",
+  "tag": "Simulation",
+  "title": "Finer mesh: A's fill moves only ~0.2 L/min; worst case ~26.6",
+  "tldr": "On a 2.3× finer mesh, A on your bench elbow fills at 27.8 and overflows at 30.2 L/min (27.97 / 30.37 on the standard mesh). Combined with the rough-wall side test, the worst case is a fill near 26.6–26.7 L/min: still above the Afridev's ~26, so A holds, but smooth the bore and check the fill flow on the bench.",
+  "body": [
+   [
+    "list",
+    [
+     "Mesh uncertainty: about ±0.3 L/min; the port suction changes by under 1 %.",
+     "E rough-wall test on the pipe rig: at 6 L/min the suction is unchanged (−1.18 vs −1.19 kPa); 100 L/min is running."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-02-nozclosed",
   "date": "2026-12-02",
   "time": "04:35",

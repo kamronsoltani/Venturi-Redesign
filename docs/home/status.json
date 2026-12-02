@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 04:35 PST",
+ "updated": "2026-12-02 05:13 PST",
  "today": "2026-12-02",
  "strip": [
   [
@@ -9,13 +9,13 @@
   ],
   [
    "Lab PC",
-   "Running (2 cases, 1 slot idle)",
-   "A on the 1× elbow, finer mesh at 30 L/min; E on the pipe rig with rough walls (Ks 0.1 mm), 6 then 100 L/min"
+   "Running (1 case)",
+   "E on the pipe rig with rough walls at 100 L/min (last run of the review round)"
   ],
   [
    "Next result",
-   "E rough at 6 / 100 L/min; A finer mesh at 30 L/min (~05:20)",
-   "Nozzles at 25 L/min: 22 mm −1.72, 24 mm −1.53, open −0.78 cm (A keeps 22 mm). E rough at 20 L/min: ~3 % weaker suction"
+   "E rough-wall dose spread (~06:00); then waiting for your bench data",
+   "A's bench-elbow fill, worst case (finer mesh + rough print): ~26.6–26.7 L/min, still above the pump's ~26"
   ],
   [
    "Bench test",
@@ -101,7 +101,7 @@
   ],
   [
    "A rough printed bore costs A about half its handpump margin.",
-   "In a side test with 0.1 mm wall roughness on the Venturi, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min (overflow ~29.3–29.4 vs 30.4): still above the Afridev's ~26, but the margin drops from ~2 to ~1 L/min. Most of it is extra diffuser loss. The model is only a sensitivity estimate (roughness in the transitional range; the printed elbow's roughness was not captured), so a smooth bore finish, especially in the diffuser, is worth it. A finer mesh moves the fill only ~0.2 L/min, so the model's mesh error is small by comparison.",
+   "In a side test with 0.1 mm wall roughness on the Venturi, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min (overflow ~29.3–29.4 vs 30.4): still above the Afridev's ~26, but the margin drops from ~2 to ~1 L/min. Most of it is extra diffuser loss. The model is only a sensitivity estimate (roughness in the transitional range; the printed elbow's roughness was not captured), so a smooth bore finish, especially in the diffuser, is worth it. A finer mesh moves the fill only ~0.2 L/min, so the model's mesh error is small by comparison. Finer-mesh extrapolation puts the smooth fill at ~27.6; with rough walls the worst case is ~26.6–26.7 L/min, still above ~26 but with only ~0.6 L/min margin.",
    "Review · Handpump"
   ],
   [
@@ -502,7 +502,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Smooth the printed bore (diffuser especially): rough walls cut A's margin from ~2 to ~1 L/min in a side test."
+   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Smooth the printed bore (diffuser especially): with a rough print and mesh uncertainty, A's worst-case fill is ~26.6 L/min, just above the pump's ~26; check the fill flow on the bench."
   ],
   [
    "Piped flow",
