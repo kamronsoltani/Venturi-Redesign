@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 22:59 PST",
- "today": "2026-12-01",
+ "updated": "2026-12-02 00:35 PST",
+ "today": "2026-12-02",
  "strip": [
   [
    "Current phase",
@@ -10,16 +10,16 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "A on the 1× NPT elbow with a finer mesh and with rough (printed) walls; V1 at low flows; then A with 24 mm and open outlet nozzles"
+   "A on the 1× NPT elbow with a finer mesh and with rough (printed) walls; V1 at 15 / 10 / 6 L/min (15 done); then A with 24 mm and open outlet nozzles"
   ],
   [
    "Next result",
-   "Roughness effect on A's margin (~00:50); finer mesh (~04:00); wider nozzles (~03:00)",
+   "Roughness on A (~01:00); finer mesh at 25 L/min ~02:00, 30 L/min ~06:00; 24 mm nozzle ~02:45, open outlet ~04:15",
    "Handpump dose with A on your bench elbow: flat 1.0–1.2 mg/L from 40 to 100 strokes/min at the V1-bench needle setting (open it ~0.6× for 0.3–0.8 mg/L), no overflow"
   ],
   [
    "Bench test",
-   "E print on the pipe rig, from today (Dec 1)",
+   "E print on the pipe rig, since Dec 1",
    "With the flow-meter adapters; handpump later on the 1× NPT elbow (A)"
   ]
  ],
@@ -71,7 +71,7 @@
     "0.1–1.5 mg/L (ideal 0.3–0.8)",
     "–",
     "0.38–1.32 (bench)",
-    "A 0.85–1.19 mg/L at every bend radius (model, 30–100 spm)",
+    "A on the 1× NPT elbow: 0.85–1.17 mg/L at 30–100 strokes/min at the V1-bench needle setting, no overflow (model); A 0.85–1.19 at every bend radius",
     "open"
    ],
    [
@@ -219,6 +219,12 @@
    "done"
   ],
   [
+   "Review round: A margin (mesh, roughness), V1 low flows, nozzles",
+   "2026-12-01",
+   "2026-12-02",
+   "active"
+  ],
+  [
    "Bench tests (user), compare + iterate",
    "2026-12-01",
    "2026-12-05",
@@ -270,6 +276,11 @@
    "3/4in wide-outlet screen: 2-D favoured 23–26 mm outlets, but 3-D stalls behind the bend; the 125 mm body (19 mm outlet) adds ~0.5 L/min by elevation",
    "Dec 1 19:37",
    "done"
+  ],
+  [
+   "Review: A fine mesh + rough walls, V1 1× 6–15 L/min, A with 24 mm / open outlet nozzles",
+   "Dec 2 ~06:00",
+   "active"
   ]
  ],
  "actions_bench": [
