@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-02 05:13 PST",
+ "updated": "2026-12-02 05:40 PST",
  "today": "2026-12-02",
  "strip": [
   [
    "Current phase",
-   "Review round + bench tests",
-   "Checking A's handpump margin (finer mesh) and a rough E print on the pipe rig; nozzle study closed, A keeps 22 mm"
+   "Review done; waiting for bench data",
+   "Margin checks, roughness, nozzle and V1 doses all done; lab PC idle"
   ],
   [
    "Lab PC",
-   "Running (1 case)",
-   "E on the pipe rig with rough walls at 100 L/min (last run of the review round)"
+   "Idle",
+   "Review round finished 05:26; next runs wait for bench data or a new question"
   ],
   [
    "Next result",
-   "E rough-wall dose spread (~06:00); then waiting for your bench data",
-   "A's bench-elbow fill, worst case (finer mesh + rough print): ~26.6–26.7 L/min, still above the pump's ~26"
+   "Your bench data (E on the pipe rig; A on the 1× NPT elbow)",
+   "A's worst-case fill ~26.6 L/min (still above ~26); E's piped dose spread barely changes with a rough print (1.64× vs 1.60×)"
   ],
   [
    "Bench test",
@@ -39,7 +39,7 @@
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
     "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
     "1.75× (print 1.81×)",
-    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81×",
+    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81×; E with rough printed walls 1.64× (side test)",
     "open"
    ],
    [
@@ -232,7 +232,7 @@
    "Review round: A margin (mesh, roughness), V1 low flows, nozzles, E roughness",
    "2026-12-01",
    "2026-12-02",
-   "active"
+   "done"
   ],
   [
    "Bench tests (user), compare + iterate",
@@ -289,8 +289,8 @@
   ],
   [
    "Review: A fine mesh + rough walls, V1 1× low flows, nozzles (closed 03:56), E rough walls on the pipe rig",
-   "Dec 2 ~06:00",
-   "active"
+   "Dec 2 05:26",
+   "done"
   ]
  ],
  "actions_bench": [
@@ -892,6 +892,6 @@
     ]
    ]
   ],
-  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review: nozzle study closed (22 mm stays); A fine mesh and E rough walls (pipe rig) running. Updated at each post."
+  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review round done Dec 2 05:26 (mesh, roughness, nozzle, V1 doses); lab PC idle. Updated at each post."
  }
 }

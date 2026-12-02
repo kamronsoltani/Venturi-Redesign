@@ -1,5 +1,22 @@
 [
  {
+  "id": "2026-12-02-revdone",
+  "date": "2026-12-02",
+  "time": "05:40",
+  "tag": "Simulation",
+  "title": "Review round done: A holds on the handpump, E robust when piped",
+  "tldr": "Worst case for A on your bench elbow (finer mesh + rough print) is a fill near 26.6 L/min, still above the Afridev's ~26, so smooth the bore and check the fill flow. E's piped dose spread hardly changes with a rough print (1.64× vs 1.60×).",
+  "body": [
+   [
+    "list",
+    [
+     "E rough vs smooth suction: −1.18 vs −1.19 kPa at 6, −3.14 vs −3.24 at 20, −55.1 vs −56.1 kPa at 100 L/min.",
+     "Bench asks: log the flow where the head reaches the bore top (model ~27–28 L/min); weigh the bleach tank per flow step on the pipe rig."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-02-fine",
   "date": "2026-12-02",
   "time": "05:13",
