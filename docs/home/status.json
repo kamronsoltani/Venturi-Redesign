@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 05:40 PST",
+ "updated": "2026-12-02 07:13 PST",
  "today": "2026-12-02",
  "strip": [
   [
@@ -63,7 +63,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
-    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in, 125 mm body, 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. With rough printed walls (side test) A fills at ~27.1 / overflows ~29.3.",
+    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in, 125 mm body, 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. Checks on A: finer mesh 27.8 / 30.2; rough printed walls (side test) ~27.1 / ~29.3; worst case ~26.6, still above ~26.",
     "open"
    ],
    [
