@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-02 03:13 PST",
+ "updated": "2026-12-02 04:35 PST",
  "today": "2026-12-02",
  "strip": [
   [
    "Current phase",
    "Review round + bench tests",
-   "Studies done; now checking A's handpump margin (finer mesh, printed roughness) and trying wider outlet nozzles"
+   "Checking A's handpump margin (finer mesh) and a rough E print on the pipe rig; nozzle study closed, A keeps 22 mm"
   ],
   [
    "Lab PC",
-   "Running (3 cases)",
-   "A on the 1× NPT elbow, finer mesh at 30 L/min; A with a 24 mm nozzle (30 L/min) and with an open outlet (for the record)"
+   "Running (2 cases, 1 slot idle)",
+   "A on the 1× elbow, finer mesh at 30 L/min; E on the pipe rig with rough walls (Ks 0.1 mm), 6 then 100 L/min"
   ],
   [
    "Next result",
-   "Open outlet (~03:30); finer mesh at 30 L/min (~06:00)",
-   "V1 on your bench elbow: 0.46–1.01 mg/L at 25–100 strokes/min, no overflow (a sound backup). A 24 mm nozzle is worse than A's 22 mm"
+   "E rough at 6 / 100 L/min; A finer mesh at 30 L/min (~06:00)",
+   "Nozzles at 25 L/min: 22 mm −1.72, 24 mm −1.53, open −0.78 cm (A keeps 22 mm). E rough at 20 L/min: ~3 % weaker suction"
   ],
   [
    "Bench test",
@@ -106,7 +106,7 @@
   ],
   [
    "A's 22 mm outlet nozzle is about the best size.",
-   "A 24 mm nozzle lowers the uniform outlet velocity head but leaves a lopsided jet with recirculation at the outlet, so the head ends 0.19 cm higher at 25 L/min; C's 20 mm nozzle leaves more outlet energy. The handpump head is lowest near 22–23 mm.",
+   "A 24 mm nozzle lowers the uniform outlet velocity head but leaves a lopsided jet with recirculation at the outlet, so the head ends 0.19 cm higher at 25 L/min; C's 20 mm nozzle leaves more outlet energy. The handpump head is lowest near 22–23 mm. An open outlet (no nozzle) is worse still: −0.78 vs −1.72 cm.",
    "Review · Handpump"
   ],
   [
@@ -229,7 +229,7 @@
    "done"
   ],
   [
-   "Review round: A margin (mesh, roughness), V1 low flows, nozzles",
+   "Review round: A margin (mesh, roughness), V1 low flows, nozzles, E roughness",
    "2026-12-01",
    "2026-12-02",
    "active"
@@ -288,7 +288,7 @@
    "done"
   ],
   [
-   "Review: A fine mesh + rough walls, V1 1× 6–15 L/min, A with 24 mm / open outlet nozzles",
+   "Review: A fine mesh + rough walls, V1 1× low flows, nozzles (closed 03:56), E rough walls on the pipe rig",
    "Dec 2 ~06:00",
    "active"
   ]
@@ -623,7 +623,7 @@
    ],
    [
     "Handpump: NPT long-radius elbow 1×",
-    "the printed elbow, 76 mm bend; fill/overflow 20–35 L/min (+6/10/15 for the pulse model on E, A)",
+    "the printed elbow, 76 mm bend; fill/overflow 20–35 L/min (+6/10/15 for the pulse model on E, A, V1)",
     [
      [
       "done 6–35",
@@ -892,6 +892,6 @@
     ]
    ]
   ],
-  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review round running (A fine mesh, A rough walls, V1 low flows, A nozzle variants). Updated at each post."
+  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review: nozzle study closed (22 mm stays); A fine mesh and E rough walls (pipe rig) running. Updated at each post."
  }
 }

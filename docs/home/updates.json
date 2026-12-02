@@ -1,5 +1,22 @@
 [
  {
+  "id": "2026-12-02-nozclosed",
+  "date": "2026-12-02",
+  "time": "04:35",
+  "tag": "Simulation",
+  "title": "Nozzle study closed: A keeps 22 mm; rough-wall test on E",
+  "tldr": "At 25 L/min the open outlet sits at −0.78, the 24 mm nozzle at −1.53 and A's 22 mm nozzle at −1.72 cm, so A's nozzle stays. Rough walls (Ks 0.1 mm) weaken E's pipe-rig suction ~3 % at 20 L/min; 6 and 100 L/min next.",
+  "body": [
+   [
+    "list",
+    [
+     "Lower head = more handpump margin; both wider exits leave a less uniform jet that costs more than the bigger area saves.",
+     "E rough-wall side test answers whether a rough print changes E's piped dose spread (1.60× smooth)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-02-v1noz",
   "date": "2026-12-02",
   "time": "03:13",
