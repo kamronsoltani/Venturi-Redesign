@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-12-02-benchE",
+  "date": "2026-12-02",
+  "time": "13:04",
+  "tag": "Bench",
+  "title": "Bench: Venturi E doses 0.65–0.86 mg/L from 3 to 30 L/min",
+  "tldr": "First steady-flow bench test of the printed Venturi E on the pipe rig: the chlorine dose stays between 0.65 and 0.86 mg/L from 3 to 30 L/min (flows taken in random order). It starts dosing at 2 L/min and does not dose at 1 L/min.",
+  "body": [
+   [
+    "list",
+    [
+     "Dose (mg/L) at 1 / 2 / 3 / 6 / 10 / 15 / 20 / 25 / 30 L/min: 0 / 0.51 / 0.84 / 0.77 / 0.71 / 0.65 / 0.75 / 0.83 / 0.86.",
+     "The CFD port suction fits every point to ±0.02 mg/L once the chlorine feed needs ~0.6 kPa (about 6 cm of water) of suction to start: that explains the cut-off near 1–2 L/min.",
+     "The same fit predicts the dose rising above 30 L/min (~1.0 at 45, ~1.2 at 70, ~1.45 mg/L at 100): next bench run to check, plus a repeat and the tank height relative to the port.",
+     "Plot: home/bench_E_pipe_2026-12-02.png"
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-02-revdone",
   "date": "2026-12-02",
   "time": "05:40",

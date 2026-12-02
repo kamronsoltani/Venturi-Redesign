@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02 07:13 PST",
+ "updated": "2026-12-02 13:04 PST",
  "today": "2026-12-02",
  "strip": [
   [
    "Current phase",
-   "Review done; waiting for bench data",
-   "Margin checks, roughness, nozzle and V1 doses all done; lab PC idle"
+   "Bench testing",
+   "First pipe-rig bench result in: E doses 0.65–0.86 mg/L from 3 to 30 L/min"
   ],
   [
    "Lab PC",
@@ -14,8 +14,8 @@
   ],
   [
    "Next result",
-   "Your bench data (E on the pipe rig; A on the 1× NPT elbow)",
-   "A's worst-case fill ~26.6 L/min (still above ~26); E's piped dose spread barely changes with a rough print (1.64× vs 1.60×)"
+   "Repeat of the E pipe-rig test; higher flows (45–100 L/min) if the rig allows; handpump bench with A",
+   "Bench: E 0.65–0.86 mg/L over 3–30 L/min; starts dosing at 2 L/min (none at 1)"
   ],
   [
    "Bench test",
@@ -39,7 +39,7 @@
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
     "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
     "1.75× (print 1.81×)",
-    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81×; E with rough printed walls 1.64× (side test)",
+    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81×; E with rough printed walls 1.64× (side test); BENCH E: 1.32× over 3–30 L/min (0.65–0.86 mg/L)",
     "open"
    ],
    [
@@ -94,6 +94,11 @@
   "note": "Spread = highest ÷ lowest dose on piped flow, feed law measured on the bench (chlorine flow ∝ suction^0.73). 3-D CFD, measured points only. 'Fills' = flow at which the pump-head level reaches the inlet bore top; the dose jumps there and overflow follows within ~2 L/min."
  },
  "findings": [
+  [
+   "Bench: E doses steadily from 3 to 30 L/min.",
+   "On the pipe rig, printed Venturi E gave 0.84 / 0.77 / 0.71 / 0.65 / 0.75 / 0.83 / 0.86 mg/L at 3 / 6 / 10 / 15 / 20 / 25 / 30 L/min (flows taken out of order), 0.51 at 2 L/min and none at 1. The CFD suction with a feed threshold of ~0.6 kPa fits all points to ±0.02 mg/L and predicts the dose climbing above 30 L/min (~1.0 at 45, ~1.45 mg/L at 100), which the next bench run should check.",
+   "Bench · Pipe rig"
+  ],
   [
    "The NPT print raises the handpump head.",
    "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.1 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes.",
