@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01-w34stall",
+  "date": "2026-12-01",
+  "time": "16:17",
+  "tag": "Simulation",
+  "title": "3/4in: the wider outlet stalls in 3-D; keep the 19 mm outlet",
+  "tldr": "The 2-D promise did not hold. In 3-D on the 84 mm bend, the 26 mm outlet sits 2.9 cm HIGHER than Prototype A 3/4in at 25 L/min (2-D said 4.7 cm lower): its long diffuser stalls on one side behind the bend, and the jet uses less than half of the outlet. Independently checked. Next: Prototype A 3/4in with a 125 mm body (same 19 mm outlet).",
+  "body": [
+   [
+    "list",
+    [
+     "Why: the bend makes the flow ~5 % stronger on one side; the diffuser wall on the other side is fully reversed from 62 mm down, 43 % of the outlet carries 90 % of the flow, and its velocity head is ~4.5× that of a uniform jet.",
+     "A 2-D (axisymmetric) screen cannot show this one-sided stall, so its wide-outlet ranking is not valid behind a bend.",
+     "Prototype A 3/4in on the 84 mm bend still fills at 26.7 / overflows at 28.9 L/min. The 23 mm outlet (running) is expected to be milder."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-w34q25",
   "date": "2026-12-01",
   "time": "14:41",

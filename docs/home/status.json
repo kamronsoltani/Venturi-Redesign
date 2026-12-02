@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 14:41 PST",
+ "updated": "2026-12-01 16:17 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -10,12 +10,12 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "3/4in study: 26 mm and 23 mm outlets in 3-D on the 84 mm bend; 2-D wide-outlet screen at 20 / 30 L/min (~17:05)"
+   "3/4in study: Prototype A 3/4in with a 125 mm body and a 23 mm outlet in 3-D on the 84 mm bend; 2-D screen finishing (~17:05)"
   ],
   [
    "Next result",
-   "23 / 26 mm outlets on the 84 mm 3/4in bend, first point at 25 L/min (~15:30)",
-   "2-D: a 23–26 mm outlet lowers the 3/4in head 4.3–4.7 cm at 25 L/min vs Prototype A 3/4in (19 mm)"
+   "23 mm outlet on the 84 mm bend (~16:35); Prototype A 3/4in with a 125 mm body (~17:15)",
+   "3-D: the 26 mm outlet stalls on one side behind the bend (2.9 cm worse than the 19 mm), against 4.7 cm better in 2-D"
   ],
   [
    "Bench test",
@@ -111,7 +111,7 @@
   ],
   [
    "A 3/4in body can reach the edge of the pump range.",
-   "Prototype A with a 3/4in inlet (14 mm throat, 19 mm outlet) on an 84 mm 3/4in long-radius bend is still below the bore top at 25 L/min, where the current part on the same bend is 11.7 cm higher: 8.6 cm less outlet velocity head (19.0 vs 17.2 mm outlet, flatter profile) and 3.1 cm less loss. Fill 26.7, overflow 28.9 L/min on 84 mm (checked); 25.7 / 28.0 on 63 mm, 24.5 / 26.9 on 42 mm. The outlet size is the 3/4in lever: in 2-D, widening the outlet to 23–26 mm lowers the head another 4.3–4.7 cm at 25 L/min (levelling off as the diffuser wall separates), and a 125 mm body adds 1.3 cm.",
+   "Prototype A with a 3/4in inlet (14 mm throat, 19 mm outlet) on an 84 mm 3/4in long-radius bend is still below the bore top at 25 L/min, where the current part on the same bend is 11.7 cm higher: 8.6 cm less outlet velocity head (19.0 vs 17.2 mm outlet, flatter profile) and 3.1 cm less loss. Fill 26.7, overflow 28.9 L/min on 84 mm (checked); 25.7 / 28.0 on 63 mm, 24.5 / 26.9 on 42 mm. A wider outlet does NOT help in 3-D: in 2-D a 26 mm outlet looked 4.7 cm better, but behind the bend its long diffuser stalls on one side and the jet never fills the outlet (3-D: 2.9 cm worse). Keep the 19 mm outlet with its short diffuser.",
    "3/4in study"
   ],
   [
@@ -267,7 +267,7 @@
    "active"
   ],
   [
-   "3/4in wide-outlet screen: 2-D, outlets 21 / 23 / 25 / 26 mm (+125 mm body), best in 3-D on the 84 mm bend",
+   "3/4in wide-outlet screen: 2-D favoured 23–26 mm outlets, but 3-D (26 mm) stalls behind the bend; now the 125 mm body with the 19 mm outlet",
    "Dec 1 ~17:05",
    "active"
   ]
@@ -493,7 +493,7 @@
   ],
   [
    "3/4in study",
-   "Current part on 3/4in long-radius bends fills at ~18 (42 mm), 19.9 (63 mm), 20.9 L/min (84 mm). Prototype A with a 3/4in inlet fills / overflows at 24.5 / 26.9 (42 mm), 25.7 / 28.0 (63 mm), 26.7 / 28.9 (84 mm). In 2-D a wider outlet (23–26 mm) lowers its head another 4.3–4.7 cm at 25 L/min; 3-D of the 23 and 26 mm outlets on the 84 mm bend is running."
+   "Current part on 3/4in long-radius bends fills at ~18 (42 mm), 19.9 (63 mm), 20.9 L/min (84 mm). Prototype A with a 3/4in inlet fills / overflows at 24.5 / 26.9 (42 mm), 25.7 / 28.0 (63 mm), 26.7 / 28.9 (84 mm). Wider outlets looked better in 2-D but stall behind the bend in 3-D; now testing Prototype A 3/4in with a 125 mm body (same 19 mm outlet)."
   ],
   [
    "Print files",
