@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 01:14 PST",
+ "updated": "2026-12-02 01:56 PST",
  "today": "2026-12-02",
  "strip": [
   [
@@ -9,13 +9,13 @@
   ],
   [
    "Lab PC",
-   "Running (3 cases at a time)",
-   "A on the 1× NPT elbow with a finer mesh and with rough (printed) walls; V1 at 15 / 10 / 6 L/min (15 done); then A with 24 mm and open outlet nozzles"
+   "Running (4 cases until ~02:35, then 3)",
+   "A on the 1× NPT elbow, finer mesh at 30 L/min; V1 at 6 L/min (last low flow); A with a 24 mm nozzle and with an open outlet"
   ],
   [
    "Next result",
-   "Finer mesh on A at 25 L/min (~02:00), 30 L/min (~06:00); 24 mm nozzle (~03:30), open outlet (~05:00); V1 low-flow doses (~01:45)",
-   "Rough printed walls (side test): A fills at ~27.1 instead of 28.0 L/min, margin ~1 L/min; smooth the bore"
+   "V1 low-flow doses (~02:40); 24 mm nozzle at 25 L/min (~03:00); open outlet (~03:30); finer mesh at 30 L/min (~06:00)",
+   "Mesh check: a finer mesh moves A's fill only ~0.2 L/min (27.8 vs 28.0); rough walls ~0.9 L/min"
   ],
   [
    "Bench test",
@@ -101,7 +101,7 @@
   ],
   [
    "A rough printed bore costs A about half its handpump margin.",
-   "In a side test with 0.1 mm wall roughness on the Venturi, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min (overflow ~29.3 vs 30.4): still above the Afridev's ~26, but the margin drops from ~2 to ~1 L/min. Most of it is extra diffuser loss. The model is only a sensitivity estimate (roughness in the transitional range; the printed elbow's roughness was not captured), so a smooth bore finish, especially in the diffuser, is worth it.",
+   "In a side test with 0.1 mm wall roughness on the Venturi, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min (overflow ~29.3–29.4 vs 30.4): still above the Afridev's ~26, but the margin drops from ~2 to ~1 L/min. Most of it is extra diffuser loss. The model is only a sensitivity estimate (roughness in the transitional range; the printed elbow's roughness was not captured), so a smooth bore finish, especially in the diffuser, is worth it. A finer mesh moves the fill only ~0.2 L/min, so the model's mesh error is small by comparison.",
    "Review · Handpump"
   ],
   [
@@ -641,8 +641,8 @@
       "done"
      ],
      [
-      "done 20–35",
-      "done"
+      "running (6/7)",
+      "active"
      ]
     ]
    ],
@@ -671,8 +671,8 @@
       "rule"
      ],
      [
-      "– dropped",
-      "rule"
+      "queued",
+      "planned"
      ]
     ]
    ],
