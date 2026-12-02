@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 13:19 PST",
+ "updated": "2026-12-02 13:56 PST",
  "today": "2026-12-02",
  "strip": [
   [
@@ -96,13 +96,13 @@
  "findings": [
   [
    "Bench: E doses steadily from 3 to 30 L/min.",
-   "On the pipe rig, printed Venturi E gave 0.84 / 0.77 / 0.71 / 0.65 / 0.75 / 0.83 / 0.86 mg/L at 3 / 6 / 10 / 15 / 20 / 25 / 30 L/min (flows taken out of order), 0.51 at 2 L/min and none at 1. The CFD suction with a feed threshold of ~0.6 kPa fits all points to ±0.02 mg/L and predicts the dose climbing above 30 L/min (~1.0 at 45, ~1.45 mg/L at 100), which the next bench run should check.",
+   "On the pipe rig, printed Venturi E gave 0.84 / 0.77 / 0.71 / 0.65 / 0.75 / 0.83 / 0.86 mg/L at 3 / 6 / 10 / 15 / 20 / 25 / 30 L/min (flows taken out of order), 0.51 at 2 L/min and none at 1. The CFD suction with an inferred feed threshold (~0.2–0.6 kPa, depending on how the suction is extrapolated below 6 L/min) fits all points to rms 0.02 mg/L (max 0.04) and predicts the dose climbing above 30 L/min (~1.0 at 45, ~1.3–1.9 mg/L at 100), which the next bench run should check. Single readings each.",
    "Bench · Pipe rig"
   ],
   [
-   "Tank height is a dosing lever as strong as the bore.",
-   "The bench shows the chlorine feed needs ~0.6 kPa of suction (~6 cm of water) before it flows. With that threshold all six prints dose almost equally flat from 6 to 30 L/min (1.22–1.30×) and the high-flow end sets the spread (V1 1.98×, A 2.02×, E 2.12× over 6–100). The threshold follows the tank level relative to the Venturi port: ~0.6 kPa (now) suits 3–30 L/min best (E 1.26×); 0–0.3 kPa (tank level ~3–6 cm higher) suits 6–100 L/min (E ~1.7–1.9×). As a tank drains the threshold rises ~0.1 kPa per cm and the dose falls, so a constant-head feed (Mariotte bottle) or a wide, shallow tank is worth testing. Handpump doses barely change (A 0.5–1.2 mg/L).",
-   "Bench + model"
+   "Hypothesis to test: tank height may shift the dose curve.",
+   "Model only, not yet bench-tested. Fitting the E data suggests the chlorine feed needs some suction before it flows: ~0.2–0.6 kPa (~2–6 cm of water), inferred mostly from the two low-flow readings. With a threshold, all six prints come out about equally flat from 6 to 30 L/min (1.22–1.30×, too close to rank with single readings) and the high-flow end sets the spread (V1 1.98×, A 2.02×, E 2.12× over 6–100 at 0.6 kPa). If the threshold is the tank level relative to the Venturi port, ~0.6 kPa suits 3–30 L/min (E 1.26×) and 0–0.3 kPa (tank ~3–6 cm higher) suits 6–100 L/min (E ~1.7–1.9×), and a draining tank would lower the dose (~0.1 kPa per cm). It may instead be partly a CFD offset at low flow; one flow at full vs low tank on the bench tells them apart. Handpump doses barely change (A 0.5–1.2 mg/L).",
+   "Model · hypothesis"
   ],
   [
    "The NPT print raises the handpump head.",
@@ -512,7 +512,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Smooth the printed bore (diffuser especially): with a rough print and mesh uncertainty, A's worst-case fill is ~26.6 L/min, just above the pump's ~26; check the fill flow on the bench. Mount the chlorine tank at a fixed height relative to the Venturi (or use a constant-head feed): its level sets where dosing starts and how flat it stays."
+   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Smooth the printed bore (diffuser especially): with a rough print and mesh uncertainty, A's worst-case fill is ~26.6 L/min, just above the pump's ~26; check the fill flow on the bench. Mount the chlorine tank at a fixed height relative to the Venturi (or use a constant-head feed): the model suggests its level shifts where dosing starts (to confirm on the bench)."
   ],
   [
    "Piped flow",
@@ -565,6 +565,18 @@
    "Vane test on E (NPT print)",
    "home/vane_test.png",
    "Outlet vanes on E: pipe-rig dose curves (left) and handpump head level on the 1× NPT elbow (right), with vs without vanes."
+  ],
+  [
+   "stage2",
+   "Bench: Venturi E dose vs flow (pipe rig)",
+   "home/bench_E_data_0-30.png",
+   "Printed E on the pipe rig, 2 Dec: single readings at 1–30 L/min, flows taken out of order. 0.65–0.86 mg/L from 3 to 30 L/min; none at 1 L/min."
+  ],
+  [
+   "stage2",
+   "Bench E vs model, 0–100 L/min",
+   "home/bench_E_model_0-100.png",
+   "CFD suction with a fitted feed threshold (c 7.16, s0 0.60 kPa, n 0.75; rms 0.02, max 0.04 mg/L) against the bench points. Above 30 L/min it is model only; the range at 100 L/min is ~1.3–1.9 mg/L depending on the fit."
   ],
   [
    "stage2",

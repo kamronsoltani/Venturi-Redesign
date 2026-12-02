@@ -4,15 +4,16 @@
   "date": "2026-12-02",
   "time": "13:19",
   "tag": "Analysis",
-  "title": "Bench insight: tank height tunes the dose curve as much as the bore",
-  "tldr": "The E bench data shows the chlorine feed needs ~0.6 kPa of suction (~6 cm of water) to start. Built into the model, this makes all six prints about equally flat at 6–30 L/min and shows the tank level relative to the Venturi is a tuning knob: the current height suits 3–30 L/min, a few cm higher suits 6–100 L/min.",
+  "title": "Model hypothesis: tank height may shift the dose curve",
+  "tldr": "Fitting the E bench data suggests the chlorine feed needs some suction to start (inferred ~0.2–0.6 kPa, ~2–6 cm of water, mostly from the two low-flow readings). Built into the model, this makes all six prints about equally flat at 6–30 L/min and suggests the tank level relative to the Venturi could tune the curve. Not yet bench-tested.",
   "body": [
    [
     "list",
     [
-     "Re-ranked with the threshold, spread 6–30 / 6–100 L/min: A 1.22 / 2.02×, V1 1.25 / 1.98×, E 1.26 / 2.12×, C 1.28 / 2.15×, B 1.29 / 2.21×, F 1.30 / 2.25×.",
+     "Re-ranked with the threshold, spread 6–30 / 6–100 L/min: A 1.22 / 2.02×, V1 1.25 / 1.98×, E 1.26 / 2.12×, C 1.28 / 2.15×, B 1.29 / 2.21×, F 1.30 / 2.25× (at 0.6 kPa; the 6–30 differences are within single-reading noise).",
      "E vs threshold (6–100 / 6–30): 0 kPa 1.70 / 1.57×, 0.3 kPa 1.88 / 1.41×, 0.6 kPa 2.13 / 1.27×, 0.8 kPa 2.51 / 1.45×.",
-     "Field risk: a draining tank raises the threshold ~0.1 kPa per cm, lowering the dose; a constant-head (Mariotte) feed or a wide, shallow tank avoids it.",
+     "Fit robustness (audit): the threshold depends on how the CFD suction is extrapolated below 6 L/min (0.2–0.6 kPa); a 2-parameter fit with the CFD exponent 0.73 fits as well (rms 0.026) and gives 0.95 / 1.14 / 1.37 mg/L at 45 / 70 / 100 L/min. Range at 100 L/min ~1.3–1.9.",
+     "If confirmed, field risk: a draining tank raises the threshold ~0.1 kPa per cm, lowering the dose; a constant-head (Mariotte) feed or a wide, shallow tank avoids it.",
      "Handpump predictions barely move (A 0.52–1.19, V1 0.43–1.00 mg/L at 25–100 strokes/min).",
      "To confirm on the bench: repeat run, 45 / 70 / 100 L/min, tank level vs port, one flow at full vs low tank."
     ]
@@ -31,9 +32,9 @@
     "list",
     [
      "Dose (mg/L) at 1 / 2 / 3 / 6 / 10 / 15 / 20 / 25 / 30 L/min: 0 / 0.51 / 0.84 / 0.77 / 0.71 / 0.65 / 0.75 / 0.83 / 0.86.",
-     "The CFD port suction fits every point to ±0.02 mg/L once the chlorine feed needs ~0.6 kPa (about 6 cm of water) of suction to start: that explains the cut-off near 1–2 L/min.",
-     "The same fit predicts the dose rising above 30 L/min (~1.0 at 45, ~1.2 at 70, ~1.45 mg/L at 100): next bench run to check, plus a repeat and the tank height relative to the port.",
-     "Plot: home/bench_E_pipe_2026-12-02.png"
+     "The CFD port suction fits every point to rms 0.02 mg/L (max 0.04) once the chlorine feed needs an inferred ~0.2–0.6 kPa (about 2–6 cm of water) of suction to start: that would explain the cut-off near 1–2 L/min.",
+     "The same fit predicts the dose rising above 30 L/min (~1.0 at 45, ~1.2 at 70, ~1.3–1.9 mg/L at 100): next bench run to check, plus a repeat and the tank height relative to the port.",
+     "Plots: home/bench_E_pipe_2026-12-02.png, home/bench_E_data_0-30.png, home/bench_E_model_0-100.png"
     ]
    ]
   ]
