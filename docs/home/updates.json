@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-01-review",
+  "date": "2026-12-01",
+  "time": "22:59",
+  "tag": "Simulation",
+  "title": "Review round: A's handpump dose is flat; checking its margin",
+  "tldr": "Pulse model for A on the 1× NPT elbow: no overflow at any stroke rate and a flat dose of 1.0–1.2 mg/L from 40 to 100 strokes/min at the V1-bench needle setting. Now running: a finer mesh and rough printed walls (side test, Ks 0.1 mm) on A, V1 at low flows, then A with 24 mm and open outlet nozzles.",
+  "body": [
+   [
+    "list",
+    [
+     "Dose at 25 / 30 / 40 / 60 / 100 strokes/min: 0.54 / 0.85 / 1.03 / 1.10 / 1.17 mg/L; peak level 0.9 cm at 100 strokes/min (bore top 2.2). For the ideal 0.3–0.8 mg/L, open the needle ~0.6× of the V1 bench setting.",
+     "E on the same elbow fills at 100 strokes/min (peak +4.5 cm): A remains the handpump print.",
+     "Roughness is a physics side test (wall-function roughness on all walls); every earlier result used smooth walls."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-34done",
   "date": "2026-12-01",
   "time": "19:40",

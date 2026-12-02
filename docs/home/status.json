@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-01 20:35 PST",
+ "updated": "2026-12-01 22:59 PST",
  "today": "2026-12-01",
  "strip": [
   [
    "Current phase",
-   "3/4in study complete; bench tests",
-   "NPT matrix and 3/4in study done; lab PC idle pending next decision"
+   "Review round + bench tests",
+   "Studies done; now checking A's handpump margin (finer mesh, printed roughness) and trying wider outlet nozzles"
   ],
   [
    "Lab PC",
-   "Idle (all studies done)",
-   "3/4in study finished 19:37; next runs wait for bench data or a new decision"
+   "Running (3 cases at a time)",
+   "A on the 1× NPT elbow with a finer mesh and with rough (printed) walls; V1 at low flows; then A with 24 mm and open outlet nozzles"
   ],
   [
    "Next result",
-   "Your bench data (E on the pipe rig; handpump on the 1× NPT elbow)",
-   "Best 3/4in: Prototype A 3/4in with a 125 mm body on an 84 mm 3/4in bend fills at 27.1 L/min (1in A / V1 on the 1× NPT elbow: 28.0 / 27.9)"
+   "Roughness effect on A's margin (~00:50); finer mesh (~04:00); wider nozzles (~03:00)",
+   "Handpump dose with A on your bench elbow: flat 1.0–1.2 mg/L from 40 to 100 strokes/min at the V1-bench needle setting (open it ~0.6× for 0.3–0.8 mg/L), no overflow"
   ],
   [
    "Bench test",
@@ -481,7 +481,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1 as backup); a 3/4in set-up only where 1in is impossible (Prototype A 3/4in, 125 mm body, 84 mm bend). Piped: E (flattest dose). All CFD done; waiting for bench data."
+   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Now checking A's margin against mesh and printed-surface roughness."
   ],
   [
    "Piped flow",
@@ -871,6 +871,6 @@
     ]
    ]
   ],
-  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). All runs complete; lab PC idle since Dec 1 19:37. Updated at each post."
+  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review round running (A fine mesh, A rough walls, V1 low flows, A nozzle variants). Updated at each post."
  }
 }
