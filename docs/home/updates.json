@@ -1,5 +1,22 @@
 [
  {
+  "id": "2026-12-01-o23",
+  "date": "2026-12-01",
+  "time": "16:55",
+  "tag": "Simulation",
+  "title": "3/4in: a 23 mm outlet is also worse in 3-D; testing a 125 mm body",
+  "tldr": "The 23 mm outlet on the 84 mm 3/4in bend sits 0.85 cm higher than Prototype A 3/4in (19 mm) at 25 L/min: a milder version of the same one-sided diffuser stall. Wider outlets are closed for 3/4in. Now running: Prototype A 3/4in with a 125 mm body (same 19 mm outlet, longer straight tail) on the 84 and 63 mm bends.",
+  "body": [
+   [
+    "list",
+    [
+     "Head at 25 L/min on the 84 mm bend: 19 mm outlet −0.42 cm, 23 mm +0.43 cm, 26 mm +2.45 cm (upper bound, still settling).",
+     "The 125 mm body hangs the outlet 8.5 mm lower and gives the jet room to reattach; first result ~17:50."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-w34stall",
   "date": "2026-12-01",
   "time": "16:17",
@@ -12,7 +29,7 @@
     [
      "Why: the bend makes the flow ~5 % stronger on one side; the diffuser wall on the other side is fully reversed from 62 mm down, 43 % of the outlet carries 90 % of the flow, and its velocity head is ~4.5× that of a uniform jet.",
      "A 2-D (axisymmetric) screen cannot show this one-sided stall, so its wide-outlet ranking is not valid behind a bend.",
-     "Prototype A 3/4in on the 84 mm bend still fills at 26.7 / overflows at 28.9 L/min. The 23 mm outlet (running) is expected to be milder."
+     "Prototype A 3/4in on the 84 mm bend still fills at 26.7 / overflows at 28.9 L/min. The 23 mm outlet came out 0.85 cm worse too (milder stall); both wide-outlet runs were stopped."
     ]
    ]
   ]
@@ -23,7 +40,7 @@
   "time": "14:41",
   "tag": "Simulation",
   "title": "3/4in: 2-D favoured 23–26 mm outlets (not confirmed in 3-D)",
-  "tldr": "CORRECTED 16:17: in 3-D the 26 mm outlet stalls behind the bend and is 2.9 cm worse; the ~28–30 L/min hope is void. First 2-D ranking of wider outlets on Prototype A 3/4in at 25 L/min: 21 mm −3.0 cm, 23 mm −4.3, 25 mm −4.7, 26 mm −4.7, and 26 mm with a 125 mm body −6.0 cm, against its 19 mm outlet. The gain levels off as the diffuser wall separates. If it holds in 3-D, a 3/4in Venturi on an 84 mm bend could fill at ~28–30 L/min. 3-D of the 23 and 26 mm outlets is running.",
+  "tldr": "CORRECTED 16:17: in 3-D the 26 mm outlet stalls behind the bend and is 2.9 cm worse; the ~28–30 L/min hope is void. First 2-D ranking of wider outlets on Prototype A 3/4in at 25 L/min: 21 mm −3.0 cm, 23 mm −4.3, 25 mm −4.7, 26 mm −4.7, and 26 mm with a 125 mm body −6.0 cm, against its 19 mm outlet. The gain levels off as the diffuser wall separates. If it holds in 3-D, a 3/4in Venturi on an 84 mm bend could fill at ~28–30 L/min.",
   "body": [
    [
     "list",
