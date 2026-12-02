@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 16:17 PST",
+ "updated": "2026-12-01 16:35 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -10,11 +10,11 @@
   [
    "Lab PC",
    "Running (3 cases at a time)",
-   "3/4in study: Prototype A 3/4in with a 125 mm body and a 23 mm outlet in 3-D on the 84 mm bend; 2-D screen finishing (~17:05)"
+   "3/4in study: Prototype A 3/4in with a 125 mm body and a 23 mm outlet in 3-D on the 84 mm bend; 2-D screen (reference only, not valid behind a bend) finishing ~17:05"
   ],
   [
    "Next result",
-   "23 mm outlet on the 84 mm bend (~16:35); Prototype A 3/4in with a 125 mm body (~17:15)",
+   "23 mm outlet on the 84 mm bend (~16:50); Prototype A 3/4in with a 125 mm body (~17:15)",
    "3-D: the 26 mm outlet stalls on one side behind the bend (2.9 cm worse than the 19 mm), against 4.7 cm better in 2-D"
   ],
   [
@@ -23,7 +23,7 @@
    "With the flow-meter adapters; handpump later on the 1× NPT elbow (A)"
   ]
  ],
- "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), now the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders). Bench tests start with the E print on the pipe rig (from Dec 1) and feed the next iteration.",
+ "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), then the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders), now a 3/4in overflow study. Bench tests start with the E print on the pipe rig (from Dec 1) and feed the next iteration.",
  "requirements": {
   "cols": [
    "Requirement",
@@ -63,7 +63,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
-    "1× NPT elbow (your bench): A 28.0 / 30.4, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.4, F 25.2 / 27.4, V1 27.9 / 30.2. 1.5×: A 30.2 / 32.4, E 28.1 / 30.2. Short McMaster elbow: all fill inside the pump range (fill / overflow, L/min); Prototype A 3/4in on an 84 mm 3/4in bend 26.7 / 28.9",
+    "1× NPT elbow (your bench): A 28.0 / 30.4, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.4, F 25.2 / 27.4, V1 27.9 / 30.2. 1.5×: A 30.2 / 32.4, E 28.1 / 30.2. Short McMaster elbow: all fill inside the pump range. Prototype A 3/4in on an 84 mm 3/4in bend 26.7 / 28.9 (fill / overflow, L/min)",
     "open"
    ],
    [
@@ -262,9 +262,9 @@
    "done"
   ],
   [
-   "3/4in study: current part on 3/4in bends R 42 / 63 / 84 mm, then Prototype A 3/4in on R 84 / 63",
-   "Dec 1–2",
-   "active"
+   "3/4in study: current part on R 42 / 63 / 84, then Prototype A 3/4in on R 84 / 63 / 42",
+   "Dec 1 14:34",
+   "done"
   ],
   [
    "3/4in wide-outlet screen: 2-D favoured 23–26 mm outlets, but 3-D (26 mm) stalls behind the bend; now the 125 mm body with the 19 mm outlet",
@@ -752,7 +752,7 @@
    ],
    [
     "3/4in study: 3/4in long-radius elbows R 42 / 63 / 84 mm",
-    "can a 3/4in body avoid the overflow? Current part (not a column): R 63 3/3, R 84 3/3, R 42 check 1/1 (fill / overflow ~18 / ~20, 19.9 / 21.7, 20.9 / 22.6 L/min on R 42 / 63 / 84); A column = Prototype A with a 3/4in inlet (A_3-4in; 14 mm throat, 19 mm outlet, not design A) on R 84 / 63 / 42",
+    "can a 3/4in body avoid the overflow? Current part (not a column): R 63 3/3, R 84 3/3, R 42 check 1/1 (fill / overflow ~18 / ~20, 19.9 / 21.7, 20.9 / 22.6 L/min on R 42 / 63 / 84); A column = Prototype A with a 3/4in inlet (A_3-4in; 14 mm throat, 19 mm outlet, not design A) on R 84 / 63 / 42; 3-D variants on R 84: 26 mm outlet (2.9 cm worse at 25 L/min, stopped), 23 mm outlet and 125 mm body running",
     [
      [
       "9/9 cases",

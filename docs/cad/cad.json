@@ -276,7 +276,7 @@
   },
   {
    "group": "Prototypes A and B",
-   "name": "TuriTap_HP_A_safe_3-4in_inlet",
+   "name": "Prototype A, 3/4in inlet (TuriTap_HP_A_safe_3-4in_inlet; 3/4in-study lead)",
    "file": "TuriTap_HP_A_safe_3-4in_inlet.step",
    "path": "geometry/TuriTap_HP_A_safe_3-4in_inlet.step",
    "step": "cad/step/geometry/TuriTap_HP_A_safe_3-4in_inlet.step",
