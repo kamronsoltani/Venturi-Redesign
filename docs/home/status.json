@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 19:55 PST",
+ "updated": "2026-12-01 20:35 PST",
  "today": "2026-12-01",
  "strip": [
   [
@@ -63,7 +63,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
-    "1× NPT elbow (your bench): A 28.0 / 30.4, B 26.7 / 29.1, C 26.5 / 28.7, E 26.1 / 28.4, F 25.2 / 27.4, V1 27.9 / 30.2. 1.5×: A 30.2 / 32.4, E 28.1 / 30.2. Short McMaster elbow: all fill inside the pump range. Prototype A 3/4in, 125 mm body, on an 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min)",
+    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in, 125 mm body, 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range.",
     "open"
    ],
    [
@@ -215,14 +215,14 @@
   [
    "3/4in overflow study",
    "2026-12-01",
-   "2026-12-02",
+   "2026-12-01",
    "done"
   ],
   [
    "Bench tests (user), compare + iterate",
    "2026-12-01",
    "2026-12-05",
-   "planned"
+   "active"
   ]
  ],
  "actions_lab": [
@@ -480,16 +480,16 @@
  },
  "summary": [
   [
+   "Recommendation",
+   "Handpump: print A on the 1× NPT elbow (V1 as backup); a 3/4in set-up only where 1in is impossible (Prototype A 3/4in, 125 mm body, 84 mm bend). Piped: E (flattest dose). All CFD done; waiting for bench data."
+  ],
+  [
    "Piped flow",
    "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min."
   ],
   [
    "Handpump",
-   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), V1 on the 1× +1.9, B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4)."
-  ],
-  [
-   "Bend radius",
-   "A bigger bend lowers the Venturi and adds margin: the 1.5× (114 mm) NPT elbow is what gives E its handpump margin."
+   "Fill margin over the Afridev's ~26 L/min (NPT prints): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), V1 on the 1× +1.9, B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4). A bigger bend lowers the Venturi and adds margin: the 1.5× (114 mm) NPT elbow is what gives E its handpump margin."
   ],
   [
    "3/4in study",
@@ -501,7 +501,7 @@
   ],
   [
    "Decisions (Nov 30)",
-   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50); lab PC on all 24 threads (3 cases at once; ~5% slower than 2, no gain). E printed first for the pipe-rig dosing test (best spread 1.605×); 3/4in E-Sig + adapter set-up dropped 11:45."
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50). E printed first for the pipe-rig dosing test (best spread 1.605×); 3/4in E-Sig + adapter set-up dropped 11:45."
   ]
  ],
  "figures": [
@@ -871,6 +871,6 @@
     ]
    ]
   ],
-  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Updated at each post."
+  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). All runs complete; lab PC idle since Dec 1 19:37. Updated at each post."
  }
 }

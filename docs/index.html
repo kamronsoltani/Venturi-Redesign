@@ -168,7 +168,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 <section class="view" id="v-results">
   <div class="chips" id="rchips"></div>
 
-  <div class="cat" id="c-matrix"><h2>Test matrix</h2><span>every design on every train: what is done, running and queued</span></div>
+  <div class="cat" id="c-matrix"><h2>Test matrix</h2><span>every design on every train (all runs complete)</span></div>
   <div class="panel"><h2>Design × train coverage <small>3-D CFD</small></h2><div class="pb"><div class="tw"><table id="matrixT"></table></div><p class="note" id="matrixNote"></p></div></div>
 
   <div class="cat" id="c-stage3"><h2>Stage 3 · Handpump</h2><span>long-radius reducer, E-Sig trains, pulse model, bend radius</span></div>
@@ -300,7 +300,7 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
   // updates: category chips + one header per day
   const tags=[...new Set(U.map(u=>u.tag))],cnt=t=>U.filter(u=>u.tag===t).length;
   // the two newest days are shown; older days fold under their header (click to open)
-  const days=[...new Set(U.map(u=>u.date))],openDays=new Set(days.slice(0,2)),dayN=d=>U.filter(u=>u.date===d).length;
+  const days=[...new Set(U.map(u=>u.date))],openDays=new Set(days.slice(0,1)),dayN=d=>U.filter(u=>u.date===d).length;
   let lastDay="";
   $("feed").innerHTML=U.map((u,i)=>{const dh=u.date!==lastDay?`<div class="day${openDays.has(u.date)?"":" fold"}" data-day="${esc(u.date)}" role="button" tabindex="0">${fmtD(u.date)} <span class="c">· ${dayN(u.date)} update${dayN(u.date)>1?"s":""}</span></div>`:"";lastDay=u.date;
     return dh+`<article class="upd-item" id="u-${esc(u.id)}" data-tag="${esc(u.tag)}" data-day="${esc(u.date)}"${openDays.has(u.date)?"":' hidden'}><div class="meta"><b>${fmtD(u.date)}</b>${esc(u.time)} PST<br><span class="tag ${esc(u.tag)}">${esc(u.tag)}</span></div>

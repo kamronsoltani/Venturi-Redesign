@@ -23,7 +23,7 @@
   "time": "16:55",
   "tag": "Simulation",
   "title": "3/4in: a 23 mm outlet is also worse in 3-D; testing a 125 mm body",
-  "tldr": "The 23 mm outlet on the 84 mm 3/4in bend sits 0.85 cm higher than Prototype A 3/4in (19 mm) at 25 L/min: a milder version of the same one-sided diffuser stall. Wider outlets are closed for 3/4in. Now running: Prototype A 3/4in with a 125 mm body (same 19 mm outlet, longer straight tail) on the 84 and 63 mm bends.",
+  "tldr": "Superseded: the 125 mm body gives 27.1 / 29.3 L/min (84 mm bend). The 23 mm outlet on the 84 mm 3/4in bend sits 0.85 cm higher than Prototype A 3/4in (19 mm) at 25 L/min: a milder version of the same one-sided diffuser stall. Wider outlets are closed for 3/4in. Now running: Prototype A 3/4in with a 125 mm body (same 19 mm outlet, longer straight tail) on the 84 and 63 mm bends.",
   "body": [
    [
     "list",
@@ -40,7 +40,7 @@
   "time": "16:17",
   "tag": "Simulation",
   "title": "3/4in: the wider outlet stalls in 3-D; keep the 19 mm outlet",
-  "tldr": "The 2-D promise did not hold. In 3-D on the 84 mm bend, the 26 mm outlet sits 2.9 cm HIGHER than Prototype A 3/4in at 25 L/min (2-D said 4.7 cm lower): its long diffuser stalls on one side behind the bend, and the jet uses less than half of the outlet. Independently checked. Next: Prototype A 3/4in with a 125 mm body (same 19 mm outlet).",
+  "tldr": "Superseded: the 125 mm body gives 27.1 / 29.3 L/min (84 mm bend). The 2-D promise did not hold. In 3-D on the 84 mm bend, the 26 mm outlet sits 2.9 cm HIGHER than Prototype A 3/4in at 25 L/min (2-D said 4.7 cm lower): its long diffuser stalls on one side behind the bend, and the jet uses less than half of the outlet. Independently checked. Next: Prototype A 3/4in with a 125 mm body (same 19 mm outlet).",
   "body": [
    [
     "list",
@@ -112,7 +112,7 @@
   "time": "12:36",
   "tag": "Simulation",
   "title": "Prototype A 3/4in: fill ~26.6 L/min on 84 mm, ~24.5 on 42 mm",
-  "tldr": "Prototype A with a 3/4in inlet (not the new design A: it has a 14 mm throat and a 19 mm outlet) on 3/4in long-radius bends. At 25 L/min its head is −0.42 cm on 84 mm, +1.10 on 63 mm and +2.94 on 42 mm. Estimated fill ~26.6 / ~25.5–26 / ~24.5 L/min. Only the 84 mm bend reaches the top of the Afridev's range.",
+  "tldr": "Superseded: confirmed 26.7 / 28.9 L/min on 84 mm. Prototype A with a 3/4in inlet (not the new design A: it has a 14 mm throat and a 19 mm outlet) on 3/4in long-radius bends. At 25 L/min its head is −0.42 cm on 84 mm, +1.10 on 63 mm and +2.94 on 42 mm. Estimated fill ~26.6 / ~25.5–26 / ~24.5 L/min. Only the 84 mm bend reaches the top of the Afridev's range.",
   "body": [
    [
     "list",
@@ -130,7 +130,7 @@
   "time": "10:56",
   "tag": "Simulation",
   "title": "Prototype A (3/4in inlet) stays below the bore top at 25 L/min",
-  "tldr": "On an 84 mm 3/4in long-radius bend Prototype A with a 3/4in inlet is still below the bore top at 25 L/min, while the current part on the same bend is 11.7 cm higher. Estimated fill ~26.5 and overflow ~28.5 L/min, at the edge of the Afridev's range. The current part on 3/4in bends fills at 19.9 (63 mm) and 20.9 L/min (84 mm). Independently checked.",
+  "tldr": "Superseded: confirmed 26.7 / 28.9 L/min on 84 mm. On an 84 mm 3/4in long-radius bend Prototype A with a 3/4in inlet is still below the bore top at 25 L/min, while the current part on the same bend is 11.7 cm higher. Estimated fill ~26.5 and overflow ~28.5 L/min, at the edge of the Afridev's range. The current part on 3/4in bends fills at 19.9 (63 mm) and 20.9 L/min (84 mm). Independently checked.",
   "body": [
    [
     "list",
@@ -202,8 +202,8 @@
   "date": "2026-12-01",
   "time": "04:54",
   "tag": "Simulation",
-  "title": "V1 on the 1× NPT elbow fills at 27.8 L/min, level with A",
-  "tldr": "On your bench elbow (1× NPT long-radius) V1's print fills at 27.8 L/min and should overflow at ~30.2, almost the same as A (28.0 / 30.4). So two prints have handpump margin on that elbow: A and V1. C's limit on the pipe rig is ~127 L/min.",
+  "title": "V1 on the 1× NPT elbow fills at 27.9 L/min, level with A",
+  "tldr": "On your bench elbow (1× NPT long-radius) V1's print fills at 27.9 L/min and should overflow at ~30.2, almost the same as A (28.0 / 30.4). So two prints have handpump margin on that elbow: A and V1. C's limit on the pipe rig is ~126 L/min.",
   "body": [
    [
     "list",
@@ -238,7 +238,7 @@
   "time": "03:13",
   "tag": "Simulation",
   "title": "Max flow: A's print reaches ~120 L/min before cavitation",
-  "tldr": "A's print on the pipe rig reaches −94.8 kPa at 120 L/min (predicted −94.5), so its limit is ~120 L/min. Its dose spread from 6 to 120 L/min stays 1.71×, because the low-flow end still sets it. Limits so far: E ~110, A ~120 L/min; F, C, B and V1 are running.",
+  "tldr": "A's print on the pipe rig reaches −94.8 kPa at 120 L/min (predicted −94.5), so its limit is ~120 L/min. Its dose spread from 6 to 120 L/min stays 1.71×, because the low-flow end still sets it. Limits so far: E ~112, A ~120 L/min; F, C, B and V1 are running.",
   "body": [
    [
     "list",
@@ -274,8 +274,8 @@
   "date": "2026-12-01",
   "time": "00:36",
   "tag": "Simulation",
-  "title": "F fills at 25.2 L/min on the 1× NPT elbow; E tops out at ~110",
-  "tldr": "F's print on the 1× NPT elbow fills at 25.2 and overflows at 27.4 L/min, inside the Afridev's range. On that elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1 > F 25.2, so only A has margin. The max-flow study started: E reaches −91 kPa at 110 L/min, so ~110 L/min is its limit.",
+  "title": "F fills at 25.2 L/min on the 1× NPT elbow; E tops out at ~112",
+  "tldr": "F's print on the 1× NPT elbow fills at 25.2 and overflows at 27.4 L/min, inside the Afridev's range. On that elbow: A 28.0 > B 26.7 > C 26.5 > E 26.1 > F 25.2, so only A has margin. The max-flow study started: E reaches −91 kPa at 110 L/min, so ~112 L/min is its limit.",
   "body": [
    [
     "list",
