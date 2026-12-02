@@ -4,14 +4,14 @@
   "date": "2026-12-01",
   "time": "19:40",
   "tag": "Simulation",
-  "title": "3/4in study done: best option fills at 27.2 L/min",
-  "tldr": "Best 3/4in set-up: Prototype A with a 3/4in inlet and a 125 mm body on an 84 mm 3/4in long-radius bend, filling at 27.2 and overflowing at 29.3 L/min, just past the Afridev's ~26. On a 63 mm bend: 26.2 / 28.5. The current part cannot be rescued by the bend (~21 L/min), wider outlets stall in 3-D, and the 125 mm body helps only by hanging lower. The 1in route (A or V1 on the 1× NPT elbow, ~28) keeps more margin.",
+  "title": "3/4in study done: best option fills at 27.1 L/min",
+  "tldr": "Best 3/4in set-up: Prototype A with a 3/4in inlet and a 125 mm body on an 84 mm 3/4in long-radius bend fills at 27.1 and overflows at 29.3 L/min, just past the Afridev's ~26. The 1in route (A or V1 on the 1× NPT elbow, ~28) keeps more margin.",
   "body": [
    [
     "list",
     [
      "Prototype A 3/4in, 125 mm body, head at 20 / 25 / 30 L/min: −8.1 / −1.2 / +7.0 cm (84 mm bend), −6.5 / +0.3 / +8.5 cm (63 mm).",
-     "Full table: current part 18 / 19.9 / 20.9; Prototype A 3/4in 24.5 / 25.7 / 26.7; 125 mm body 26.2 / 27.2 L/min fill on 42 / 63 / 84 mm bends.",
+     "Fill on the 42 / 63 / 84 mm 3/4in bends: current part ~18 / 19.9 / 20.9; Prototype A 3/4in 24.5 / 25.7 / 26.7; with a 125 mm body – / 26.2 / 27.1 L/min. Wider outlets stall in 3-D; the bend and the longer body help only by hanging the Venturi lower.",
      "The lab PC is idle now; next steps wait for bench data or a decision."
     ]
    ]
@@ -29,7 +29,7 @@
     "list",
     [
      "Head at 25 L/min on the 84 mm bend: 19 mm outlet −0.42 cm, 23 mm +0.43 cm, 26 mm +2.45 cm (upper bound, still settling).",
-     "The 125 mm body hangs the outlet 8.5 mm lower and gives the jet room to reattach; first result ~17:50."
+     "The 125 mm body hangs the outlet 8.5 mm lower (result at 19:40: it helps by elevation only, ~0.5 L/min; the flow does not reattach any better)."
     ]
    ]
   ]
