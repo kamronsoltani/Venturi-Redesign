@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 13:04 PST",
+ "updated": "2026-12-02 13:19 PST",
  "today": "2026-12-02",
  "strip": [
   [
@@ -14,7 +14,7 @@
   ],
   [
    "Next result",
-   "Repeat of the E pipe-rig test; higher flows (45–100 L/min) if the rig allows; handpump bench with A",
+   "Repeat E pipe-rig run, add 45 / 70 / 100 L/min, record tank level vs port (and one flow at full vs low tank); handpump bench with A",
    "Bench: E 0.65–0.86 mg/L over 3–30 L/min; starts dosing at 2 L/min (none at 1)"
   ],
   [
@@ -98,6 +98,11 @@
    "Bench: E doses steadily from 3 to 30 L/min.",
    "On the pipe rig, printed Venturi E gave 0.84 / 0.77 / 0.71 / 0.65 / 0.75 / 0.83 / 0.86 mg/L at 3 / 6 / 10 / 15 / 20 / 25 / 30 L/min (flows taken out of order), 0.51 at 2 L/min and none at 1. The CFD suction with a feed threshold of ~0.6 kPa fits all points to ±0.02 mg/L and predicts the dose climbing above 30 L/min (~1.0 at 45, ~1.45 mg/L at 100), which the next bench run should check.",
    "Bench · Pipe rig"
+  ],
+  [
+   "Tank height is a dosing lever as strong as the bore.",
+   "The bench shows the chlorine feed needs ~0.6 kPa of suction (~6 cm of water) before it flows. With that threshold all six prints dose almost equally flat from 6 to 30 L/min (1.22–1.30×) and the high-flow end sets the spread (V1 1.98×, A 2.02×, E 2.12× over 6–100). The threshold follows the tank level relative to the Venturi port: ~0.6 kPa (now) suits 3–30 L/min best (E 1.26×); 0–0.3 kPa (tank level ~3–6 cm higher) suits 6–100 L/min (E ~1.7–1.9×). As a tank drains the threshold rises ~0.1 kPa per cm and the dose falls, so a constant-head feed (Mariotte bottle) or a wide, shallow tank is worth testing. Handpump doses barely change (A 0.5–1.2 mg/L).",
+   "Bench + model"
   ],
   [
    "The NPT print raises the handpump head.",
@@ -507,7 +512,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Smooth the printed bore (diffuser especially): with a rough print and mesh uncertainty, A's worst-case fill is ~26.6 L/min, just above the pump's ~26; check the fill flow on the bench."
+   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Smooth the printed bore (diffuser especially): with a rough print and mesh uncertainty, A's worst-case fill is ~26.6 L/min, just above the pump's ~26; check the fill flow on the bench. Mount the chlorine tank at a fixed height relative to the Venturi (or use a constant-head feed): its level sets where dosing starts and how flat it stays."
   ],
   [
    "Piped flow",

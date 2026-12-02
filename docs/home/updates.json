@@ -1,5 +1,25 @@
 [
  {
+  "id": "2026-12-02-threshold",
+  "date": "2026-12-02",
+  "time": "13:19",
+  "tag": "Analysis",
+  "title": "Bench insight: tank height tunes the dose curve as much as the bore",
+  "tldr": "The E bench data shows the chlorine feed needs ~0.6 kPa of suction (~6 cm of water) to start. Built into the model, this makes all six prints about equally flat at 6–30 L/min and shows the tank level relative to the Venturi is a tuning knob: the current height suits 3–30 L/min, a few cm higher suits 6–100 L/min.",
+  "body": [
+   [
+    "list",
+    [
+     "Re-ranked with the threshold, spread 6–30 / 6–100 L/min: A 1.22 / 2.02×, V1 1.25 / 1.98×, E 1.26 / 2.12×, C 1.28 / 2.15×, B 1.29 / 2.21×, F 1.30 / 2.25×.",
+     "E vs threshold (6–100 / 6–30): 0 kPa 1.70 / 1.57×, 0.3 kPa 1.88 / 1.41×, 0.6 kPa 2.13 / 1.27×, 0.8 kPa 2.51 / 1.45×.",
+     "Field risk: a draining tank raises the threshold ~0.1 kPa per cm, lowering the dose; a constant-head (Mariotte) feed or a wide, shallow tank avoids it.",
+     "Handpump predictions barely move (A 0.52–1.19, V1 0.43–1.00 mg/L at 25–100 strokes/min).",
+     "To confirm on the bench: repeat run, 45 / 70 / 100 L/min, tank level vs port, one flow at full vs low tank."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-02-benchE",
   "date": "2026-12-02",
   "time": "13:04",
