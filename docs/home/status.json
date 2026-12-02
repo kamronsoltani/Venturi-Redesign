@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 00:35 PST",
+ "updated": "2026-12-02 01:14 PST",
  "today": "2026-12-02",
  "strip": [
   [
@@ -14,8 +14,8 @@
   ],
   [
    "Next result",
-   "Roughness on A (~01:00); finer mesh at 25 L/min ~02:00, 30 L/min ~06:00; 24 mm nozzle ~02:45, open outlet ~04:15",
-   "Handpump dose with A on your bench elbow: flat 1.0–1.2 mg/L from 40 to 100 strokes/min at the V1-bench needle setting (open it ~0.6× for 0.3–0.8 mg/L), no overflow"
+   "Finer mesh on A at 25 L/min (~02:00), 30 L/min (~06:00); 24 mm nozzle (~03:30), open outlet (~05:00); V1 low-flow doses (~01:45)",
+   "Rough printed walls (side test): A fills at ~27.1 instead of 28.0 L/min, margin ~1 L/min; smooth the bore"
   ],
   [
    "Bench test",
@@ -63,7 +63,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
-    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in, 125 mm body, 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range.",
+    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in, 125 mm body, 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. With rough printed walls (side test) A fills at ~27.1 / overflows ~29.3.",
     "open"
    ],
    [
@@ -98,6 +98,11 @@
    "The NPT print raises the handpump head.",
    "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.1 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes.",
    "Stage 3 · Handpump"
+  ],
+  [
+   "A rough printed bore costs A about half its handpump margin.",
+   "In a side test with 0.1 mm wall roughness on the Venturi, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min (overflow ~29.3 vs 30.4): still above the Afridev's ~26, but the margin drops from ~2 to ~1 L/min. Most of it is extra diffuser loss. The model is only a sensitivity estimate (roughness in the transitional range; the printed elbow's roughness was not captured), so a smooth bore finish, especially in the diffuser, is worth it.",
+   "Review · Handpump"
   ],
   [
    "The short 1in NPT elbow is not a handpump train.",
@@ -492,7 +497,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Now checking A's margin against mesh and printed-surface roughness."
+   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Smooth the printed bore (diffuser especially): rough walls cut A's margin from ~2 to ~1 L/min in a side test."
   ],
   [
    "Piped flow",

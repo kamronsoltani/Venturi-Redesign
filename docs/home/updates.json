@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-02-rough",
+  "date": "2026-12-02",
+  "time": "01:14",
+  "tag": "Simulation",
+  "title": "Rough printed walls cut A's handpump margin to ~1 L/min",
+  "tldr": "Side test: with 0.1 mm roughness on the Venturi walls, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min, still above the Afridev's ~26 but with about half the margin. Smoothing the printed bore, especially the diffuser, is worth doing.",
+  "body": [
+   [
+    "list",
+    [
+     "Head at 25 / 30 L/min: −0.65 / +6.79 cm rough vs −1.72 / +5.22 cm smooth; the gap grows with flow (friction).",
+     "About 57 % of the rise is extra diffuser loss and 35 % outlet velocity head; the elbow did not change in the model.",
+     "Sensitivity only: the roughness sits in the transitional range for the wall model, and the printed elbow's roughness was not captured, so the real effect could be somewhat larger."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-01-review",
   "date": "2026-12-01",
   "time": "22:59",
