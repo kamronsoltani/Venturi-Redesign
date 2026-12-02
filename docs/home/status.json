@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 01:56 PST",
+ "updated": "2026-12-02 03:13 PST",
  "today": "2026-12-02",
  "strip": [
   [
@@ -9,13 +9,13 @@
   ],
   [
    "Lab PC",
-   "Running (4 cases until ~02:35, then 3)",
-   "A on the 1× NPT elbow, finer mesh at 30 L/min; V1 at 6 L/min (last low flow); A with a 24 mm nozzle and with an open outlet"
+   "Running (3 cases)",
+   "A on the 1× NPT elbow, finer mesh at 30 L/min; A with a 24 mm nozzle (30 L/min) and with an open outlet (for the record)"
   ],
   [
    "Next result",
-   "V1 low-flow doses (~02:40); 24 mm nozzle at 25 L/min (~03:00); open outlet (~03:30); finer mesh at 30 L/min (~06:00)",
-   "Mesh check: a finer mesh moves A's fill only ~0.2 L/min (27.8 vs 28.0); rough walls ~0.9 L/min"
+   "Open outlet (~03:30); finer mesh at 30 L/min (~06:00)",
+   "V1 on your bench elbow: 0.46–1.01 mg/L at 25–100 strokes/min, no overflow (a sound backup). A 24 mm nozzle is worse than A's 22 mm"
   ],
   [
    "Bench test",
@@ -71,7 +71,7 @@
     "0.1–1.5 mg/L (ideal 0.3–0.8)",
     "–",
     "0.38–1.32 (bench)",
-    "A on the 1× NPT elbow: 0.85–1.17 mg/L at 30–100 strokes/min at the V1-bench needle setting, no overflow (model); A 0.85–1.19 at every bend radius",
+    "A on the 1× NPT elbow: 0.85–1.17 mg/L at 30–100 strokes/min; V1 0.74–1.01 (V1-bench needle setting), no overflow (model); A 0.85–1.19 at every bend radius",
     "open"
    ],
    [
@@ -102,6 +102,11 @@
   [
    "A rough printed bore costs A about half its handpump margin.",
    "In a side test with 0.1 mm wall roughness on the Venturi, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min (overflow ~29.3–29.4 vs 30.4): still above the Afridev's ~26, but the margin drops from ~2 to ~1 L/min. Most of it is extra diffuser loss. The model is only a sensitivity estimate (roughness in the transitional range; the printed elbow's roughness was not captured), so a smooth bore finish, especially in the diffuser, is worth it. A finer mesh moves the fill only ~0.2 L/min, so the model's mesh error is small by comparison.",
+   "Review · Handpump"
+  ],
+  [
+   "A's 22 mm outlet nozzle is about the best size.",
+   "A 24 mm nozzle lowers the uniform outlet velocity head but leaves a lopsided jet with recirculation at the outlet, so the head ends 0.19 cm higher at 25 L/min; C's 20 mm nozzle leaves more outlet energy. The handpump head is lowest near 22–23 mm.",
    "Review · Handpump"
   ],
   [
@@ -641,8 +646,8 @@
       "done"
      ],
      [
-      "running (6/7)",
-      "active"
+      "done 6–35",
+      "done"
      ]
     ]
    ],

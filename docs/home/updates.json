@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-02-v1noz",
+  "date": "2026-12-02",
+  "time": "03:13",
+  "tag": "Simulation",
+  "title": "V1 is a sound handpump backup; A's 22 mm nozzle stays",
+  "tldr": "V1 on your bench elbow doses 0.46–1.01 mg/L from 25 to 100 strokes/min with no overflow, about 14 % less than A at the same needle and just as flat. A wider 24 mm outlet nozzle on A raises the head slightly (lopsided jet), so A's 22 mm nozzle is kept.",
+  "body": [
+   [
+    "list",
+    [
+     "V1 head at 6 / 10 / 15 L/min: −18.4 / −16.7 / −13.0 cm; its suction is 9–19 % weaker than A's (less at low flow).",
+     "A finer mesh moves A's fill only ~0.2 L/min (27.8 vs 28.0 L/min).",
+     "24 mm nozzle: −1.53 vs −1.72 cm at 25 L/min; outlet jet non-uniformity (alpha 2.5 vs 1.7) outweighs the larger exit."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-02-rough",
   "date": "2026-12-02",
   "time": "01:14",
