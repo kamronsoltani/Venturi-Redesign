@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 13:56 PST",
+ "updated": "2026-12-02 16:36 PST",
  "today": "2026-12-02",
  "strip": [
   [
@@ -55,8 +55,8 @@
     "Clear suction, outlet full",
     "Yes (bench)",
     "1.05 kPa, outlet marginal",
-    "E/F/A 1.1–1.2 kPa (3-D)",
-    "open"
+    "E/F/A 1.1–1.2 kPa (3-D); BENCH E 0.77 mg/L at 6, doses from 2 L/min",
+    "pass"
    ],
    [
     "Handpump: no overflow (Afridev, to ~26 L/min)",
@@ -91,7 +91,7 @@
     "rule"
    ]
   ],
-  "note": "Spread = highest ÷ lowest dose on piped flow, feed law measured on the bench (chlorine flow ∝ suction^0.73). 3-D CFD, measured points only. 'Fills' = flow at which the pump-head level reaches the inlet bore top; the dose jumps there and overflow follows within ~2 L/min."
+  "note": "Spread = highest ÷ lowest dose on piped flow, feed law measured on the bench (chlorine flow ∝ suction^0.73). 3-D CFD, measured points only. 'Fills' = flow at which the pump-head level reaches the inlet bore top; the dose jumps there and overflow follows within ~2 L/min. CFD spreads use the no-offset feed law; the E bench fits an inferred ~0.2–0.6 kPa feed threshold."
  },
  "findings": [
   [
@@ -146,7 +146,7 @@
   ],
   [
    "E and F are the flattest on piped flow.",
-   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread.",
+   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread (no-offset feed law; with the bench threshold the 100 L/min end sets it).",
    "Stage 2 · Pipe rig"
   ],
   [
@@ -161,7 +161,7 @@
   ],
   [
    "Feed law and mesh are checked.",
-   "Bench pipe-flow curves fit chlorine flow ∝ suction^0.73 (within 5%). Refining the bend region moves fill/overflow ≤ 0.2 L/min; every result is independently checked by a second agent.",
+   "Bench pipe-flow curves fit chlorine flow ∝ suction^0.73 (within 5%). Refining the bend region moves fill/overflow ≤ 0.2 L/min; every result is independently checked by a second agent. The E bench (2 Dec) also needs an inferred ~0.2–0.6 kPa feed threshold.",
    "Method & bench"
   ]
  ],
@@ -305,8 +305,8 @@
  ],
  "actions_bench": [
   [
-   "Pipe rig: E NPT print with the flow-meter adapters, dose 6–100 L/min vs CFD",
-   "From Dec 1",
+   "Pipe rig E: run 1 done 2 Dec (3–30 L/min, 0.65–0.86 mg/L); next: repeat, 45 / 70 / 100 L/min, tank level vs port, full vs low tank",
+   "From Dec 2",
    "active"
   ],
   [
@@ -516,7 +516,7 @@
   ],
   [
    "Piped flow",
-   "Modelled: E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min."
+   "Bench 2 Dec: E 0.65–0.86 mg/L over 3–30 L/min (1.32×), none at 1; 45–100 untested (model ~1.3–1.9 mg/L at 100). CFD, no-offset feed law (the bench was flatter at 3–30): E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min."
   ],
   [
    "Handpump",
@@ -567,13 +567,13 @@
    "Outlet vanes on E: pipe-rig dose curves (left) and handpump head level on the 1× NPT elbow (right), with vs without vanes."
   ],
   [
-   "stage2",
+   "bench",
    "Bench: Venturi E dose vs flow (pipe rig)",
    "home/bench_E_data_0-30.png",
    "Printed E on the pipe rig, 2 Dec: single readings at 1–30 L/min, flows taken out of order. 0.65–0.86 mg/L from 3 to 30 L/min; none at 1 L/min."
   ],
   [
-   "stage2",
+   "bench",
    "Bench E vs model, 0–100 L/min",
    "home/bench_E_model_0-100.png",
    "CFD suction with a fitted feed threshold (c 7.16, s0 0.60 kPa, n 0.75; rms 0.02, max 0.04 mg/L) against the bench points. Above 30 L/min it is model only; the range at 100 L/min is ~1.3–1.9 mg/L depending on the fit."

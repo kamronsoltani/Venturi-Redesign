@@ -154,7 +154,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
   <div class="latest" id="latest"></div>
   <div class="grid2">
     <div class="panel"><h2>Piped flow: dose consistency <a class="r" href="#results/stage2">Pipe-rig results →</a></h2><div class="pb"><div id="o1"></div>
-      <p class="note">Relative dose (each design ÷ its own minimum), 3-D CFD on the pipe rig; flatter is better. Light lines: the NPT print versions (screwed in, 26 mm mouth).</p></div></div>
+      <p class="note">Relative dose (each design ÷ its own minimum), 3-D CFD on the pipe rig; flatter is better. Light lines: the NPT print versions (screwed in, 26 mm mouth). CFD with the no-offset feed law; bench E was flatter (1.32× over 3–30 L/min).</p></div></div>
     <div class="panel"><h2>Handpump: water level vs overflow <a class="r" href="#results/stage3">Handpump results →</a></h2><div class="pb"><div id="o2"></div>
       <p class="note">Level at the pump spout on the 1" long-radius elbow (press-fit; light lines: A, B, C, E and F prints on the 1× NPT elbow, A and E also on the 1.5×). Above the bore top the dose jumps; above +5.8 cm the Afridev overflows.</p></div></div>
   </div>
@@ -168,7 +168,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 <section class="view" id="v-results">
   <div class="chips" id="rchips"></div>
 
-  <div class="cat" id="c-matrix"><h2>Test matrix</h2><span>every design on every train (all runs complete)</span></div>
+  <div class="cat" id="c-matrix"><h2>Test matrix</h2><span>every design on every train (all CFD runs complete)</span></div>
   <div class="panel"><h2>Design × train coverage <small>3-D CFD</small></h2><div class="pb"><div class="tw"><table id="matrixT"></table></div><p class="note" id="matrixNote"></p></div></div>
 
   <div class="cat" id="c-stage3"><h2>Stage 3 · Handpump</h2><span>long-radius reducer, E-Sig trains, pulse model, bend radius</span></div>
@@ -190,10 +190,11 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
   <div class="panel" id="r1panel" style="display:none"><h2>Round 1 shapes (2-D) <small>ranked by piped dose spread</small></h2><div class="pb"><div class="tw"><table id="r1t"></table></div></div></div>
 
   <div class="cat" id="c-bench"><h2>Bench data &amp; model check</h2><span>does the CFD + feed law reproduce the bench?</span></div>
+  <div class="figs" data-cat="bench"></div>
   <div class="grid2" style="margin-bottom:16px">
     <div class="panel"><h2>Model check: current part on steady pipe flow</h2><div class="pb"><div id="r0"></div>
       <p class="note" id="r0note"></p></div></div>
-    <div class="panel"><h2>Bench: V1 dose vs flow</h2><div class="pb"><div id="r4"></div>
+    <div class="panel"><h2>Bench: V1 handpump + piped (Nov 23)</h2><div class="pb"><div id="r4"></div>
       <p class="note">Dark band: ideal 0.3–0.8 mg/L. Light band: acceptable 0.1–1.5 mg/L.</p></div></div>
   </div>
   <div class="panel"><h2>Bench data <small id="benchNote"></small></h2><div class="pb"><div class="tw"><table id="benchT"></table></div></div></div>
