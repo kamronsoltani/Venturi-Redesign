@@ -1,5 +1,45 @@
 [
  {
+  "id": "2026-12-03-bench",
+  "date": "2026-12-03",
+  "time": "15:59",
+  "tag": "Bench",
+  "title": "Bench Dec 3: E repeated up to 49 L/min, A started; both 0.7–1.0 mg/L up to 40 L/min",
+  "tldr": "Second pipe-rig day, two DPD samples per flow. E doses 0.72–0.93 mg/L from 9.6 to 30 L/min (1.29×) and rises to 1.12–1.15 mg/L at 45–49 L/min, more than the model's 0.95–1.0. A (still being tested) reads 0.84–1.0 mg/L from 5 to 40 L/min, flatter than E so far.",
+  "body": [
+   [
+    "list",
+    [
+     "E, mg/L at 3 / 4 / 5 / 9.6 / 15 / 19.5 / 25.5 / 30 / 34.9 / 41 / 45 / 48.6 L/min: 0 / 0.83 / 1.24 / 0.74 / 0.78 / 0.72 / 0.88 / 0.93 / 0.93 / 0.99 / 1.15 / 1.12 (15 L/min twice: 0.785, 0.775).",
+     "A, mg/L at 5.3 / 9.5 / 15 / 19.9 / 30 / 34.5 / 39.7 L/min: 0.92 / 0.95 / 0.86 / 0.84 / 0.84 / 0.92 / 1.01. Its first point of the session (15.4 L/min) read 0.63 and is left out of the spread.",
+     "E's 5 L/min reading (1.24) is well above Dec 2's ~0.8 at 3–6 L/min: worth a repeat. E stopped dosing at 3 L/min today (Dec 2: from 2 L/min).",
+     "The two samples agreed within 0.05 mg/L at most flows (largest 0.15 at 4 L/min).",
+     "Next: finish A, refit the feed law with both E days, repeat E at 5 L/min, add 70 / 100 L/min.",
+     "Logged in the bench-log page (Pipe flow tab). Plot: home/bench_AE_2026-12-03.png"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-03-esig34b",
+  "date": "2026-12-03",
+  "time": "15:53",
+  "tag": "Simulation",
+  "title": "3/4in E-Sig + bushing: E and A overflow the handpump about 2 L/min earlier than with a 1in spout",
+  "tldr": "Your request: a 3/4in E-Sig, a standard 1×3/4 bushing, the McMaster 1in elbow and the E or A NPT print, 3-D at 20–35 L/min. E starts filling at 21.7 and overflows at 23.6 L/min; A at 22.7 / 24.9. With the 1in E-Sig they are 23.3 / 25.7 and 24.9 / 27.4. Both overflow inside the pump's range, so a 3/4in spout makes overflow worse; A keeps about 1 L/min more margin than E.",
+  "body": [
+   [
+    "list",
+    [
+     "Head needed at the pump (cm) at 20 / 25 / 30 / 35 L/min: E −1.0 / 8.6 / 18.7 / 30.5, A −2.1 / 6.0 / 14.8 / 25.5.",
+     "The bushing's sudden widening adds no visible loss compared with the slim printed adapter tested Dec 2 (E at 20 L/min −1.0 vs −0.2 cm, inside this run's ±0.3 cm swing): the extra head comes from the 3/4in E-Sig itself.",
+     "Checks: all 8 cases complete, mass balance within 0.07%, first case checked independently (0.86 M cells, mesh OK). Fill and overflow come from a curve through 20 / 25 / 30 L/min.",
+     "The recommendation is unchanged: A on the 1× NPT elbow for the handpump; a 3/4in set-up only where 1in is impossible."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-02-threshold",
   "date": "2026-12-02",
   "time": "13:19",
