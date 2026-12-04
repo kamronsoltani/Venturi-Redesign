@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03 16:37 PST",
+ "updated": "2026-12-03 17:11 PST",
  "today": "2026-12-03",
  "strip": [
   [
    "Current phase",
    "Bench testing",
-   "Bench Dec 3: E 0.72–0.93 mg/L over 9.6–30 L/min, 1.12–1.15 at 45–49; A under test (0.84–1.0 over 5–40)"
+   "Bench Dec 3 done: A 0.84–1.07 mg/L over 4–48.5 L/min (1.27×), E 0.72–1.15 (1.60×); A flatter on the bench"
   ],
   [
    "Lab PC",
@@ -14,8 +14,8 @@
   ],
   [
    "Next result",
-   "Finish A on the pipe rig; refit the feed law with both E days; repeat E at 5 L/min; add 70 / 100 L/min",
-   "The model under-predicted E at 45–49 L/min (0.95–1.0 vs 1.12–1.15 measured)"
+   "Bench 60–100 L/min (predicted E ~1.4–1.55, A ~1.2–1.3 mg/L at 100); low-flow cut-off 2–5 L/min; refit the feed law",
+   "The CFD ranked E flatter than A; the bench says A"
   ],
   [
    "Bench test",
@@ -316,7 +316,7 @@
  ],
  "actions_bench": [
   [
-   "Pipe rig: E run 2 done Dec 3 (3–49 L/min, two samples per flow); A started Dec 3; next: finish A, repeat E at 5, 70 / 100 L/min, tank level vs port",
+   "Pipe rig: E and A done Dec 3 (4–49 L/min, two samples per flow); next: 60–100 L/min, low-flow cut-off 2–5 L/min, repeat E at 5",
    "From Dec 2",
    "active"
   ],
@@ -527,7 +527,7 @@
   ],
   [
    "Piped flow",
-   "Bench: E 0.65–0.86 mg/L over 3–30 L/min (Dec 2) and 0.72–0.93 over 9.6–30, rising to 1.12–1.15 at 45–49 L/min (Dec 3, above the model's 0.95–1.0); A 0.84–1.0 over 5–40 (Dec 3, in progress); 70–100 untested. CFD, no-offset feed law (the bench was flatter at 3–30): E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min."
+   "Bench: E 0.65–0.86 mg/L over 3–30 L/min (Dec 2) and 0.72–0.93 over 9.6–30, rising to 1.12–1.15 at 45–49 L/min (Dec 3, above the model's 0.95–1.0); A 0.84–1.07 over 4–48.5 L/min (Dec 3, 1.27×: flatter than E on the bench, though the CFD ranked E flatter); 60–100 untested (bench-curve prediction at 100: E ~1.4–1.55, A ~1.2–1.3 mg/L). CFD, no-offset feed law (the bench was flatter at 3–30): E and F flattest, 1.57× over 6–100 L/min (A 1.68×, V1 1.75×, current part 1.90×). Threaded NPT prints (all six done): E 1.605× < F 1.64× < A 1.71× ≈ C 1.71× < B 1.80× < V1 1.81×. Max flow before cavitation: E ~112, F ~115, A ~120, C ~126, V1 ~138, B ~139 L/min."
   ],
   [
    "Handpump",
@@ -576,6 +576,18 @@
    "Vane test on E (NPT print)",
    "home/vane_test.png",
    "Outlet vanes on E: pipe-rig dose curves (left) and handpump head level on the 1× NPT elbow (right), with vs without vanes."
+  ],
+  [
+   "bench",
+   "Bench Dec 3: E and A scaled to the same dose at 15 L/min",
+   "home/bench_AE_scaled_2026-12-03.png",
+   "Each Venturi multiplied so its fitted curve gives 0.80 mg/L at 15 L/min (E ×1.07, A ×0.94). They track each other to ~20 L/min; above that E climbs faster (1.20 vs 0.97 at 48 L/min). Scaling does not change the spread: fitted 6–48.6 L/min E 1.55×, A 1.21×."
+  ],
+  [
+   "bench",
+   "Bench Dec 3: E and A predicted to 100 L/min",
+   "home/bench_AE_pred100_2026-12-03.png",
+   "Free chlorine vs pipe flow, mean of two DPD samples per flow (bars = the two samples). Curve = quadratic in log flow through all points (E's 5 L/min reading left out), dashed above 48.6 L/min where it is extrapolated; shading = 95% band. A power law fitted from 15 L/min up gives lower values at 100 (E 1.38, A 1.17), so read 100 L/min as E ~1.4–1.55, A ~1.2–1.3 mg/L."
   ],
   [
    "bench",

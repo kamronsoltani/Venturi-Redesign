@@ -1,5 +1,26 @@
 [
  {
+  "id": "2026-12-03-benchA",
+  "date": "2026-12-03",
+  "time": "17:11",
+  "tag": "Bench",
+  "title": "Bench Dec 3: A finished on the pipe rig and is flatter than E (1.27× vs 1.60× up to 49 L/min)",
+  "tldr": "A doses 0.84–1.07 mg/L from 4 to 48.5 L/min; E 0.72–1.15. Matched at 15 L/min, the two track each other to ~20 L/min, then E climbs faster. The CFD had ranked E flatter, so the piped recommendation (E) is under review, not yet changed. Predicted at 100 L/min from the bench curves: E ~1.4–1.55, A ~1.2–1.3 mg/L (untested).",
+  "body": [
+   [
+    "list",
+    [
+     "A, mg/L at 4 / 5.3 / 9.5 / 15 / 19.9 / 25.5 / 30 / 34.5 / 39.7 / 44.8 / 48.5 L/min: 1.06 / 0.92 / 0.95 / 0.86 / 0.84 / 0.96 / 0.84 / 0.92 / 1.01 / 1.02 / 1.07.",
+     "E (same day): 0.83 at 4, 0.72–0.93 over 9.6–30, 0.99 at 41, 1.12–1.15 at 45–49 L/min. Its 5 L/min reading (1.24) is treated as an outlier pending a repeat.",
+     "Smooth fits over 6–48.6 L/min: E 0.72–1.11 mg/L (1.55×), A 0.86–1.04 (1.21×), both within ±0.05 mg/L of the points.",
+     "The flow meter is newly calibrated and reads within about 3% of the meter used before; a 3% flow error moves the dose by about 3%.",
+     "Next: bench 60–100 L/min, pin the low-flow cut-off (2–5 L/min), refit the feed law, and find why the CFD ranked E flatter.",
+     "Plots: home/bench_AE_scaled_2026-12-03.png, home/bench_AE_pred100_2026-12-03.png"
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-03-bench",
   "date": "2026-12-03",
   "time": "15:59",
