@@ -32,14 +32,14 @@
   "time": "17:25",
   "tag": "Decision",
   "title": "Model recalibrated on the bench; A is now the recommendation for piped flow too",
-  "tldr": "Today's bench showed the dose law we used to rank the bores was wrong in shape. Recalibrated (chlorine flow ∝ (suction − 0.82 kPa)^0.67), the CFD fits both Venturis to ±0.07 mg/L and agrees with the bench: A is the flattest print (1.74× over 6–100 L/min), V1 1.78×, E 1.82×. A becomes the recommendation for both the handpump and piped flow.",
+  "tldr": "Today's bench showed the dose law we used to rank the bores was wrong in shape. Recalibrated (chlorine flow ∝ (suction − 0.82 kPa)^0.67), the CFD fits both Venturis to ±0.07 mg/L and agrees with the bench: A is the flattest print (1.74× over 6–100 L/min), V1 1.78×, E 1.81×. A becomes the recommendation for both the handpump and piped flow.",
   "body": [
    [
     "list",
     [
      "Old law (suction^0.73, no threshold) vs Dec 3 bench: off by 0.28 mg/L rms (+0.6–0.7 at 4 L/min, −0.3 at 45–49). New law: 0.07 mg/L, with one needle constant per Venturi.",
-     "About 1 kPa of the CFD port suction is the 10 cm water column between the port and the outlet (it dominates below ~10 L/min). That explains the dose rising again at 4–5 L/min and the abrupt cut-off at ~3 L/min when the outlet stops running full.",
-     "New ranking over 6–100 L/min (old in brackets): A 1.74 (1.71), V1 1.78 (1.81), E 1.82 (1.60), C 1.94 (1.71), F 2.06 (1.64), B 2.50 (1.80).",
+     "About 1 kPa of the CFD port suction is the 10 cm water column between the port and the outlet (it dominates below ~10 L/min). That explains the dose rising again at 4–5 L/min and, most likely, the abrupt cut-off at ~3 L/min when the outlet stops running full (hypothesis, to confirm on the bench).",
+     "New ranking over 6–100 L/min (old in brackets): A 1.74 (1.71), V1 1.78 (1.81), E 1.81 (1.60), C 1.94 (1.71), F 2.06 (1.64), B 2.50 (1.80).",
      "A is still a little flatter on the bench than the shared law predicts; a per-Venturi exponent (A 0.61, E 0.71) closes it. Needle opening or CFD suction growth: 60–100 L/min bench data will decide.",
      "Predicted at 100 L/min: E ~1.35–1.5, A ~1.2–1.4 mg/L (untested above 49).",
      "Site charts now use the new law for the 1in pipe-rig prints; the current part keeps its own (November) bench law.",
