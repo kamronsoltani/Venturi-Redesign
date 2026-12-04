@@ -4,7 +4,7 @@
    "name": "E",
    "asm": "asm1lr_R2_U_t13_n22_zfix",
    "train": "pipe rig + 1\" long-radius",
-   "note": "13 mm throat, 22 mm outlet nozzle, port 9 mm up: flattest piped",
+   "note": "13 mm throat, 22 mm outlet nozzle, port 9 mm up",
    "throat": 13.0,
    "profile": [
     [
@@ -168,7 +168,7 @@
    "name": "A",
    "asm": "asm1lr_R2_U_t13.5_n22_zfix",
    "train": "pipe rig + 1\" long-radius",
-   "note": "13.5 mm throat, 22 mm outlet nozzle, port 9 mm up: safest handpump",
+   "note": "13.5 mm throat, 22 mm outlet nozzle, port 9 mm up: recommended (piped + handpump)",
    "throat": 13.5,
    "profile": [
     [

@@ -1,5 +1,25 @@
 [
  {
+  "id": "2026-12-03-plan",
+  "date": "2026-12-03",
+  "time": "20:38",
+  "tag": "Decision",
+  "title": "Next bench: A on the handpump elbow at steady flow; V1 dropped",
+  "tldr": "Focus is now dosing consistency and overflow, not high flow. V1 is dropped (it dosed unevenly on the handpump bench), and none of the untested prints (C, F, B) beats A on either. This week: A on its handpump elbow at steady flow, measuring the head level and the dose together.",
+  "body": [
+   [
+    "list",
+    [
+     "Why A: most handpump margin (fills ~28.0 L/min vs the Afridev's ~26) and the flattest modelled steady dose over 6–30 L/min (1.22×; V1 1.25×, E 1.26×, C 1.35×, F 1.40×, B 1.68×).",
+     "Test 1: A on the printed 1× NPT long-radius elbow in the handpump orientation; a clear U-hose head gauge just upstream (0 = pipe centreline; spout full at +2.2 cm, overflow at +5.8); head + two DPD samples at 6–32 L/min; CFD head −7.7 / −1.7 / +5.2 cm at 20 / 25 / 30 L/min; then 2–5 L/min noting when the outlet stops running full.",
+     "Test 2: E on the same set-up, head only at 20 / 25 / 27 / 29 L/min (CFD fill ~26.1, about 2 L/min before A): a check of the overflow model.",
+     "Optional: A at 6 and 15 L/min with a full and a low chlorine tank (does the tank level set the feed threshold?).",
+     "Needle fixed all session (turns noted); tank level noted. 60–100 L/min deferred."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-03-elow",
   "date": "2026-12-03",
   "time": "18:32",
@@ -43,7 +63,7 @@
      "A is still a little flatter on the bench than the shared law predicts; a per-Venturi exponent (A 0.61, E 0.71) closes it. Needle opening or CFD suction growth: 60–100 L/min bench data will decide.",
      "Predicted at 100 L/min: E ~1.35–1.5, A ~1.2–1.4 mg/L (untested above 49).",
      "Site charts now use the new law for the 1in pipe-rig prints; the current part keeps its own (November) bench law.",
-     "Next bench: 60–100 L/min for both, same needle setting for E and A, full vs low tank, 2–5 L/min watching the outlet.",
+     "Next bench: 60–100 L/min for both, same needle setting for E and A, full vs low tank, 2–5 L/min watching the outlet. (superseded Dec 3 evening: next is the steady-flow check of A on the handpump elbow; 60–100 deferred)",
      "Plots: home/model_vs_bench_2026-12-03.png, home/rerank_newlaw_2026-12-03.png, home/model_pred100_2026-12-03.png"
     ]
    ]
@@ -64,7 +84,7 @@
      "E (same day): 0.83 at 4, 0.72–0.93 over 9.6–30, 0.99 at 41, 1.12–1.15 at 45–49 L/min. Its 5 L/min reading (1.24) is treated as an outlier pending a repeat.",
      "Smooth fits over 6–48.6 L/min: E 0.72–1.11 mg/L (1.55×), A 0.86–1.04 (1.21×), both within ±0.05 mg/L of the points.",
      "The flow meter is newly calibrated and reads within about 3% of the meter used before; a 3% flow error moves the dose by about 3%.",
-     "Next: bench 60–100 L/min, pin the low-flow cut-off (2–5 L/min), refit the feed law, and find why the CFD ranked E flatter.",
+     "Next: bench 60–100 L/min, pin the low-flow cut-off (2–5 L/min), refit the feed law, and find why the CFD ranked E flatter. (superseded Dec 3 evening: next is the steady-flow check of A on the handpump elbow; 60–100 deferred)",
      "Plots: home/bench_AE_scaled_2026-12-03.png, home/bench_AE_pred100_2026-12-03.png"
     ]
    ]
