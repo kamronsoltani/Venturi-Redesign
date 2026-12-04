@@ -5,7 +5,7 @@
   "time": "20:38",
   "tag": "Decision",
   "title": "Next bench: A on the handpump elbow at steady flow; V1 dropped",
-  "tldr": "Focus is now dosing consistency and overflow, not high flow. V1 is dropped (it dosed unevenly on the handpump bench), and none of the untested prints (C, F, B) beats A on either. This week: A on its handpump elbow at steady flow, measuring the head level and the dose together.",
+  "tldr": "Focus is now dosing consistency and overflow, not high flow. V1 is dropped (it dosed unevenly on the handpump bench), and none of the untested prints (C, F, B) beats A on either. Next (planned Dec 4–6, once the rig takes the tee + hose): A on its handpump elbow at steady flow, measuring the head level and the dose together.",
   "body": [
    [
     "list",
@@ -105,7 +105,7 @@
      "A, mg/L at 5.3 / 9.5 / 15 / 19.9 / 30 / 34.5 / 39.7 L/min: 0.92 / 0.95 / 0.86 / 0.84 / 0.84 / 0.92 / 1.01. Its first point of the session (15.4 L/min) read 0.63 and is left out of the spread.",
      "E's 5 L/min reading (1.24) is well above Dec 2's ~0.8 at 3–6 L/min: worth a repeat. E stopped dosing at 3 L/min today (Dec 2: from 2 L/min).",
      "The two samples agreed within 0.05 mg/L at most flows (largest 0.15 at 4 L/min).",
-     "Next: finish A, refit the feed law with both E days, repeat E at 5 L/min, add 70 / 100 L/min.",
+     "Next: finish A, refit the feed law with both E days, repeat E at 5 L/min, add 70 / 100 L/min. (superseded: 60–100 deferred)",
      "Logged in the bench-log page (Pipe flow tab). Plot: home/bench_AE_2026-12-03.png"
     ]
    ]
