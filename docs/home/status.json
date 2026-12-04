@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 00:37 PST",
+ "updated": "2026-12-04 01:55 PST",
  "today": "2026-12-04",
  "strip": [
   [
@@ -551,7 +551,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1, the earlier backup, dosed unevenly on the handpump bench); set the needle ~0.6× the V1-bench setting for 0.3–0.8 mg/L, smooth the printed bore, and check the fill flow on the bench (modelled ~28.0 L/min, worst case ~26.6, pump ~26). Piped: A as well (Dec 3 bench 1.27× vs E 1.60× up to 49 L/min; bench-calibrated model A 1.74× vs E 1.81× over 6–100); 60–100 L/min bench deferred."
+   "Handpump: print A on the 1× NPT elbow (V1, the earlier backup, dosed unevenly on the handpump bench); set the needle ~0.6× the V1-bench setting for 0.3–0.8 mg/L, smooth the printed bore, and check the fill flow on the bench (modelled ~28.0 L/min, worst case ~26.6, pump ~26). Piped: A as well (Dec 3 bench 1.27× vs E 1.60× up to 49 L/min; bench-calibrated model A 1.74× vs E 1.81× over 6–100); 60–100 L/min bench deferred. Use a 3/4in set-up only where 1in is impossible. Mount the chlorine tank at a fixed height relative to the Venturi (its level likely sets where dosing starts; to confirm on the bench)."
   ],
   [
    "Piped flow",

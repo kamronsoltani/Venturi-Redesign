@@ -265,9 +265,9 @@ function chart(el,o){
   }
   draw();
 }
-function TODAY(S){try{return new Date().toLocaleDateString("en-CA",{timeZone:"America/Los_Angeles"})}catch(e){return S.today}}
+function TODAY(S){try{const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));return `${p.year}-${p.month}-${p.day}`}catch(e){return S.today}}
 function gantt(G,today){
-  const d=s=>new Date(s+"T00:00:00Z").getTime()/864e5,t0=d("2026-11-12"),t1=d("2026-12-13"),W=900,rh=26,lw=225,H=G.length*rh+34;
+  const d=s=>new Date(s+"T00:00:00Z").getTime()/864e5,t0=d("2026-11-12"),t1=Math.max(d("2026-12-13"),Math.max(...G.map(g=>d(g[2])))+1,d(today)+3),W=900,rh=26,lw=225,H=G.length*rh+34;
   const x=v=>lw+(v-t0)/(t1-t0)*(W-lw-8);let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Project schedule">`;
   for(let v=t0;v<=t1;v++){const dt=new Date(v*864e5),wd=dt.getUTCDay();if(wd===0||wd===6)s+=`<rect x="${x(v)}" y="20" width="${x(v+1)-x(v)}" height="${H-20}" fill="#f3f5f8"/>`;
     if(wd===1||v===t0)s+=`<line x1="${x(v)}" x2="${x(v)}" y1="20" y2="${H}" stroke="#d8dee4"/><text x="${x(v)+3}" y="14">${dt.toLocaleString("en-US",{month:"short",timeZone:"UTC"})} ${dt.getUTCDate()}</text>`;}
