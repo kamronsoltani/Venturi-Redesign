@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 15:59 PST",
+ "updated": "2026-12-03 16:37 PST",
  "today": "2026-12-03",
  "strip": [
   [
@@ -23,7 +23,7 @@
    "Two DPD samples per flow, logged in the bench-log page; handpump with A later"
   ]
  ],
- "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), then the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders), then a 3/4in overflow study (done Dec 1). Bench tests start with the E print on the pipe rig (from Dec 1) and feed the next iteration.",
+ "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), then the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders), then a 3/4in overflow study (done Dec 1). Bench: E and A prints on the pipe rig (Dec 2–3), then the handpump; results feed the next iteration.",
  "requirements": {
   "cols": [
    "Requirement",
@@ -39,7 +39,7 @@
     "≤ 2.67× (aim ~1.6×, the best a fixed shape can do)",
     "1.90× (3-D, to 100 L/min); 1.51× over 6–60",
     "1.75× (print 1.81×)",
-    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81×; E with rough printed walls 1.64× (side test); BENCH E: 1.32× over 3–30 L/min (0.65–0.86 mg/L)",
+    "E and F 1.57×; NPT prints: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81×; E with rough printed walls 1.64× (side test); BENCH E 1.32× over 3–30 (Dec 2), 1.29× over 9.6–30 and 1.60× over 9.6–49 L/min (Dec 3); A 1.20× over 5–40 (Dec 3, in progress)",
     "open"
    ],
    [
@@ -55,7 +55,7 @@
     "Clear suction, outlet full",
     "Yes (bench)",
     "1.05 kPa, outlet marginal",
-    "E/F/A 1.1–1.2 kPa (3-D); BENCH E 0.77 mg/L at 6, doses from 2 L/min",
+    "E/F/A 1.1–1.2 kPa (3-D); BENCH E 0.77 mg/L at 6, doses from 2 L/min; Dec 3: E none at 3, 0.83 at 4; A 0.92 at 5.3",
     "pass"
    ],
    [
@@ -63,7 +63,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
-    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in, 125 mm body, 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. Checks on A: finer mesh 27.8 / 30.2; rough printed walls (side test) ~27.1 / ~29.3; worst case ~26.6, still above ~26.",
+    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in, 125 mm body, 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. Checks on A: finer mesh 27.8 / 30.2; rough printed walls (side test) ~27.1 / ~29.3; worst case ~26.6, still above ~26. 3/4in E-Sig + bushing: E 21.7 / 23.6, A 22.7 / 24.9 (overflows).",
     "open"
    ],
    [
@@ -91,12 +91,12 @@
     "rule"
    ]
   ],
-  "note": "Spread = highest ÷ lowest dose on piped flow, feed law measured on the bench (chlorine flow ∝ suction^0.73). 3-D CFD, measured points only. 'Fills' = flow at which the pump-head level reaches the inlet bore top; the dose jumps there and overflow follows within ~2 L/min. CFD spreads use the no-offset feed law; the E bench fits an inferred ~0.2–0.6 kPa feed threshold."
+  "note": "Spread = highest ÷ lowest dose on piped flow, feed law measured on the bench (chlorine flow ∝ suction^0.73). 3-D CFD, measured points only. 'Fills' = flow at which the pump-head level reaches the inlet bore top; the dose jumps there and overflow follows within ~2 L/min. CFD spreads use the no-offset feed law; the E bench fits an inferred ~0.2–0.6 kPa feed threshold. That fit under-predicts E at 45–49 L/min by ~15% (Dec 3 bench); refit pending."
  },
  "findings": [
   [
-   "Bench: E doses steadily from 3 to 30 L/min.",
-   "On the pipe rig, printed Venturi E gave 0.84 / 0.77 / 0.71 / 0.65 / 0.75 / 0.83 / 0.86 mg/L at 3 / 6 / 10 / 15 / 20 / 25 / 30 L/min (flows taken out of order), 0.51 at 2 L/min and none at 1. The CFD suction with an inferred feed threshold (~0.2–0.6 kPa, depending on how the suction is extrapolated below 6 L/min) fits all points to rms 0.02 mg/L (max 0.04) and predicts the dose climbing above 30 L/min (~1.0 at 45, ~1.3–1.9 mg/L at 100), which the next bench run should check. Single readings each.",
+   "Bench: E doses 0.7–0.9 mg/L to 30 L/min, then climbs faster than modelled.",
+   "On the pipe rig, printed Venturi E gave 0.84 / 0.77 / 0.71 / 0.65 / 0.75 / 0.83 / 0.86 mg/L at 3 / 6 / 10 / 15 / 20 / 25 / 30 L/min (flows taken out of order), 0.51 at 2 L/min and none at 1. The CFD suction with an inferred feed threshold (~0.2–0.6 kPa, depending on how the suction is extrapolated below 6 L/min) fits all points to rms 0.02 mg/L (max 0.04) and predicts the dose climbing above 30 L/min. Dec 3 (two samples per flow): 0.72–0.93 mg/L from 9.6 to 30 L/min, then 1.12–1.15 at 45–49 against the model's 0.95–1.0; refit pending.",
    "Bench · Pipe rig"
   ],
   [
@@ -145,8 +145,8 @@
    "Stage 3 · Handpump"
   ],
   [
-   "E and F are the flattest on piped flow.",
-   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread (no-offset feed law; with the bench threshold the 100 L/min end sets it).",
+   "E and F are the flattest on piped flow (CFD).",
+   "Pipe rig 6–100 L/min: E 1.565×, F 1.565×, C 1.67×, A 1.68×, V1 1.75× (current part 1.90×). The NPT print versions dose 2–5% less evenly: E 1.605×, F 1.64×, A 1.71×, C 1.71×, B 1.80×, V1 1.81× (E ≈ F). Between 10 and 60 L/min every new design stays within ~1.2–1.3×; the 6 L/min end sets the full spread (no-offset feed law; with the bench threshold the 100 L/min end sets it). Bench Dec 3: A 1.20× over 5–40 L/min so far, E 1.29× over 9.6–30.",
    "Stage 2 · Pipe rig"
   ],
   [
@@ -161,7 +161,7 @@
   ],
   [
    "Feed law and mesh are checked.",
-   "Bench pipe-flow curves fit chlorine flow ∝ suction^0.73 (within 5%). Refining the bend region moves fill/overflow ≤ 0.2 L/min; every result is independently checked by a second agent. The E bench (2 Dec) also needs an inferred ~0.2–0.6 kPa feed threshold.",
+   "Bench pipe-flow curves fit chlorine flow ∝ suction^0.73 (within 5%). Refining the bend region moves fill/overflow ≤ 0.2 L/min; every result is independently checked by a second agent. The E bench (2 Dec) also needs an inferred ~0.2–0.6 kPa feed threshold. On Dec 3 it under-predicted E at 45–49 L/min by ~15%; refit pending.",
    "Method & bench"
   ]
  ],
@@ -242,6 +242,12 @@
    "Review round: A margin (mesh, roughness), V1 low flows, nozzles, E roughness",
    "2026-12-01",
    "2026-12-02",
+   "done"
+  ],
+  [
+   "3/4in E-Sig + bushing (E, A)",
+   "2026-12-02",
+   "2026-12-03",
    "done"
   ],
   [
@@ -517,7 +523,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E. Smooth the printed bore (diffuser especially): with a rough print and mesh uncertainty, A's worst-case fill is ~26.6 L/min, just above the pump's ~26; check the fill flow on the bench. Mount the chlorine tank at a fixed height relative to the Venturi (or use a constant-head feed): the model suggests its level shifts where dosing starts (to confirm on the bench)."
+   "Handpump: print A on the 1× NPT elbow (V1 as backup); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: E (CFD); confirm against A's bench run. Smooth the printed bore (diffuser especially): with a rough print and mesh uncertainty, A's worst-case fill is ~26.6 L/min, just above the pump's ~26; check the fill flow on the bench. Mount the chlorine tank at a fixed height relative to the Venturi (or use a constant-head feed): the model suggests its level shifts where dosing starts (to confirm on the bench)."
   ],
   [
    "Piped flow",
@@ -536,8 +542,8 @@
    "NPT Venturis + NPT long-radius elbows (0.75×–2×): one Venturi print fits the pipe rig and the handpump; injector port on the left; flow-meter adapters (G3/4) posted and fit-checked Nov 30 12:21."
   ],
   [
-   "Decisions (Nov 30)",
-   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50). E printed first for the pipe-rig dosing test (best spread 1.605×); 3/4in E-Sig + adapter set-up dropped 11:45."
+   "Decisions",
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50). E printed first for the pipe-rig dosing test (best spread 1.605×); A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked Dec 3 (overflows)."
   ]
  ],
  "figures": [
@@ -693,11 +699,11 @@
       "done"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
@@ -705,11 +711,11 @@
       "done"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ]
     ]
@@ -723,11 +729,11 @@
       "done"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
@@ -735,7 +741,7 @@
       "done"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
@@ -746,18 +752,18 @@
    ],
    [
     "Handpump: 3/4in E-Sig + 1×3/4 bushing + McMaster elbow + NPT print",
-    "your request 12-02; complete 12-03 15:53: fill / overflow E 21.7 / 23.6, A 22.7 / 24.9 L/min (about 2 L/min earlier than with the 1in E-Sig): both overflow inside the pump range",
+    "your request 12-02; complete 12-03 15:53: fill / overflow E 21.7 / 23.6, A 22.7 / 24.9 L/min (about 2 L/min earlier than with the 1in E-Sig): both overflow inside the pump range. A slim printed 3/4→1in adapter instead of the bushing (E, 20 / 30 L/min, Dec 2) behaves the same",
     [
      [
       "done 20–35",
       "done"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
@@ -765,41 +771,11 @@
       "done"
      ],
      [
-      "– dropped",
+      "–",
       "rule"
      ],
      [
-      "– dropped",
-      "rule"
-     ]
-    ]
-   ],
-   [
-    "Handpump: 3/4in E-Sig + slim printed 3/4→1in adapter + McMaster elbow",
-    "12-02 check of a printed adapter, E only at 20 / 30 L/min (fills ~21 L/min, like the bushing)",
-    [
-     [
-      "– dropped",
-      "rule"
-     ],
-     [
-      "– dropped",
-      "rule"
-     ],
-     [
-      "– dropped",
-      "rule"
-     ],
-     [
-      "done 20–30",
-      "done"
-     ],
-     [
-      "– dropped",
-      "rule"
-     ],
-     [
-      "– dropped",
+      "–",
       "rule"
      ]
     ]
