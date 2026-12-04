@@ -1,5 +1,32 @@
 [
  {
+  "id": "2026-12-03-elow",
+  "date": "2026-12-03",
+  "time": "18:32",
+  "tag": "Simulation",
+  "title": "E at 2–4 L/min: suction is still there where the bench stopped dosing",
+  "tldr": "New CFD of E at 2, 3 and 4 L/min shows the port suction stays above the feed threshold, so the bench cut-off at ~3 L/min is not a lack of Venturi suction. Most likely the outlet stops running full and the water column below the port lets go.",
+  "body": [
+   [
+    "p",
+    "Three new 3-D runs of Venturi E (threaded print, pipe rig) at 4, 3 and 2 L/min, same mesh and solver as the rest of the pipe-rig sweep. All finished cleanly (mass error ≤ 0.06%) and were checked independently."
+   ],
+   [
+    "list",
+    [
+     "Port suction: 1.079 kPa at 4, 1.041 at 3, 1.016 at 2 L/min, within 0.004 kPa of the water column (≈1.0 kPa) + a·Q² fit.",
+     "That is still 0.20–0.26 kPa above the 0.82 kPa feed threshold fitted on the bench, so the model keeps dosing below 3 L/min.",
+     "The bench read 0 at 3 L/min: the cut-off must come from something the single-phase CFD leaves out, most likely the outlet no longer running full.",
+     "Caveat: at 2–4 L/min the pipe flow is laminar to transitional (Re ≈ 1,800–3,600 in the pipe, 3,700–7,300 in the throat), which the turbulence model cannot capture. The water column is over 92% of the suction there and is reliable to a few Pa (port 102.2 mm above the outlet = 1.000 kPa); the flow-dependent part is indicative."
+    ]
+   ],
+   [
+    "p",
+    "Bench check: run 2–5 L/min in 0.5 L/min steps and note when the outlet stops running full. Plot: home/E_lowflow_2026-12-03.png"
+   ]
+  ]
+ },
+ {
   "id": "2026-12-03-newlaw",
   "date": "2026-12-03",
   "time": "17:25",

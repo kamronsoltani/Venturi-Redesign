@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 17:25 PST",
+ "updated": "2026-12-03 18:32 PST",
  "today": "2026-12-03",
  "strip": [
   [
@@ -101,7 +101,7 @@
   ],
   [
    "~1 kPa of the port suction is the water column below the port.",
-   "The CFD pressure includes gravity and is relative to the open outlet, so the 10 cm of water between the port and the outlet adds 1.00 kPa of suction at any flow; at 6 L/min that is ~85% of the total. Low-flow dosing is therefore mostly a siphon: the dose rises again at 4–5 L/min, and when the outlet stops running full (~3 L/min) the column breaks and dosing stops at once. The outlet set-up (free jet vs hose or tailpipe) sets the low end.",
+   "The CFD pressure includes gravity and is relative to the open outlet, so the 10 cm of water between the port and the outlet adds 1.00 kPa of suction at any flow; at 6 L/min that is ~85% of the total. Low-flow dosing is therefore mostly a siphon: the dose rises again at 4–5 L/min, and when the outlet stops running full (~3 L/min) the column breaks and dosing stops at once. The outlet set-up (free jet vs hose or tailpipe) sets the low end. CFD at 2, 3 and 4 L/min (E, Dec 3) confirms it: suction 1.016 / 1.041 / 1.079 kPa, within 0.004 kPa of the water column + a·Q² fit, and still 0.20–0.26 kPa above the feed threshold. So the cut-off at ~3 L/min is not the Venturi running out of suction; most likely the outlet stops running full, which the single-phase CFD cannot show (bench check: 2–5 L/min, note when the outlet stops running full).",
    "Model · Pipe rig"
   ],
   [
@@ -591,6 +591,12 @@
    "Vane test on E (NPT print)",
    "home/vane_test.png",
    "Outlet vanes on E: pipe-rig dose curves (left) and handpump head level on the 1× NPT elbow (right), with vs without vanes."
+  ],
+  [
+   "bench",
+   "E at low flow: port suction and dose, CFD vs bench",
+   "home/E_lowflow_2026-12-03.png",
+   "Left: CFD port suction of E on the pipe rig; diamonds = new 2/3/4 L/min runs, dashed = water column + a·Q² fit from 6 and 15 L/min, purple = feed threshold fitted on the bench. Right: that suction through the bench-calibrated feed law (outlet running full) vs the Dec 3 bench. The model keeps dosing below 3 L/min; the bench stopped at 3."
   ],
   [
    "bench",
