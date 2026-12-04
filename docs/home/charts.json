@@ -455,7 +455,7 @@
   {
    "name": "C",
    "asm": "asm1lr_R1_t13.5_n20_zfix",
-   "train": "pipe rig + 1\" long-radius (handpump train not run yet)",
+   "train": "pipe rig + 1\" long-radius (handpump train not run)",
    "note": "13.5 mm throat, 20 mm outlet nozzle",
    "throat": 13.5,
    "profile": [

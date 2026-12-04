@@ -232,7 +232,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const CLR={"Current part":"#24292f","E":"#7a3fb0","A":"#cf222e","E (NPT print)":"#c297ff","A (NPT print)":"#ff8f8f","F (NPT print)":"#7ee2a8","C (NPT print)":"#e3b341","E (NPT, 1.5× elbow)":"#8a5cd6","A (NPT, 1.5× elbow)":"#e05a5a","V1 (NPT print)":"#5b9bd5","B (NPT print)":"#b07a5e","F":"#1a7f37","C":"#b8860b","V1":"#0b5cad","V1 (older lr run)":"#6ea8de","V2":"#d55e00","V3":"#2da44e","V4":"#bf8700","V12":"#a371f7","V11t":"#e7298a","V10":"#8c564b"};
 const OLD=["V1 (older lr run)","V2","V3","V4","V12","V11t","V10"];
-const RCATS=[["matrix","Test matrix"],["stage3","Stage 3 · Handpump"],["stage2","Stage 2 · Pipe rig"],["stage1","Stage 1 · 2-D shapes"],["bench","Bench & model check"],["designs","Designs & bore profiles"]];
+const RCATS=[["matrix","Test matrix"],["bench","Bench & model check"],["stage3","Stage 3 · Handpump"],["stage2","Stage 2 · Pipe rig"],["stage1","Stage 1 · 2-D shapes"],["designs","Designs & bore profiles"]];
 const LBL={done:"Done",active:"In progress",planned:"Planned",open:"Open",pass:"Pass",fail:"Not met",rule:"Rule"};
 const st=s=>`<span class="st ${s}">${LBL[s]||esc(s)}</span>`;
 const fmtD=d=>new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric",timeZone:"UTC"});
@@ -265,8 +265,9 @@ function chart(el,o){
   }
   draw();
 }
+function TODAY(S){try{return new Date().toLocaleDateString("en-CA",{timeZone:"America/Los_Angeles"})}catch(e){return S.today}}
 function gantt(G,today){
-  const d=s=>new Date(s+"T00:00:00Z").getTime()/864e5,t0=d("2026-11-12"),t1=d("2026-12-06"),W=900,rh=26,lw=225,H=G.length*rh+34;
+  const d=s=>new Date(s+"T00:00:00Z").getTime()/864e5,t0=d("2026-11-12"),t1=d("2026-12-13"),W=900,rh=26,lw=225,H=G.length*rh+34;
   const x=v=>lw+(v-t0)/(t1-t0)*(W-lw-8);let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Project schedule">`;
   for(let v=t0;v<=t1;v++){const dt=new Date(v*864e5),wd=dt.getUTCDay();if(wd===0||wd===6)s+=`<rect x="${x(v)}" y="20" width="${x(v+1)-x(v)}" height="${H-20}" fill="#f3f5f8"/>`;
     if(wd===1||v===t0)s+=`<line x1="${x(v)}" x2="${x(v)}" y1="20" y2="${H}" stroke="#d8dee4"/><text x="${x(v)+3}" y="14">${dt.toLocaleString("en-US",{month:"short",timeZone:"UTC"})} ${dt.getUTCDate()}</text>`;}
@@ -294,7 +295,7 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
   $("upd").textContent=S.updated;
   $("strip").innerHTML=S.strip.map(([k,v,sub])=>`<div class="c${/running/i.test(v)?" live":""}"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="s">${esc(sub)}</div></div>`).join("");
   U.sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time));
-  const nToday=U.filter(u=>u.date===S.today).length;if(nToday)$("nUpd").textContent=nToday;else $("nUpd").remove();
+  const nToday=U.filter(u=>u.date===TODAY(S)).length;if(nToday)$("nUpd").textContent=nToday;else $("nUpd").remove();
   const L=U[0];
   $("latest").innerHTML=`<div class="bar">Latest update <span>${fmtD(L.date)}, ${esc(L.time)} · ${esc(L.tag)}</span></div><div class="in"><h3>${esc(L.title)}</h3><p>${esc(L.tldr)}</p>
     <div class="more"><a class="btn" href="#updates/${esc(L.id)}">Read the full update</a>${U.slice(1,3).map(u=>`<span>Earlier: <a href="#updates/${esc(u.id)}">${esc(u.title)}</a> (${fmtD(u.date)})</span>`).join("")}</div></div>`;
@@ -355,7 +356,7 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
     D.map(d=>[`<i class="swatch" style="background:${CLR[d.name]||"#444"}"></i><b>${esc(d.name)}</b>`,f(d.throat),esc(d.train),f(d.spread_6_30),f(d.spread_6_60),f(d.spread_6_100),f(d.suction_6),f(d.level_20),f(d.overflow_Q),esc(d.note)]),[1,3,4,5,6,7,8],k=>D[k].name==="Current part"?"cur":"");
   if(C.r1&&C.r1.length){$("r1panel").style.display="";const c=["geom","n_flows","flat_6_100","flat_6_120","s6_kPa","exit_v6_over_bubble","hp_level_20","hp_overflow_Q"];
     $("r1t").innerHTML=table(["Shape","Flows done","Spread 6–100","Spread 6–120","Suction at 6, kPa","Outlet speed ÷ bubble rise at 6","Est. handpump level at 20, cm","Est. overflow, L/min"],C.r1.map(r=>c.map(k=>esc(r[k]))),[1,2,3,4,5,6,7]);}
-  $("gantt").innerHTML=gantt(S.gantt,S.today);
+  $("gantt").innerHTML=gantt(S.gantt,TODAY(S));
   $("actLab").innerHTML=table(["Item","Due","Status"],S.actions_lab.map(([a,b,c])=>[esc(a),esc(b),st(c)]));
   $("actBench").innerHTML=table(["Item","Due","Status"],S.actions_bench.map(([a,b,c])=>[esc(a),esc(b),st(c)]));
   $("links").innerHTML=S.links.map(([t,u])=>`<a href="${esc(u)}">${esc(t)}</a>`).join(" · ");

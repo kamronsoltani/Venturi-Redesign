@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 20:38 PST",
- "today": "2026-12-03",
+ "updated": "2026-12-04 00:37 PST",
+ "today": "2026-12-04",
  "strip": [
   [
    "Current phase",
@@ -20,7 +20,7 @@
   [
    "Bench test",
    "E and A prints on the pipe rig, Dec 2–3",
-   "Two DPD samples per flow, logged in the bench-log page; next: A on the handpump elbow at steady flow, then the Afridev (~a week)"
+   "Two DPD samples per flow, logged in the bench-log page; next: A on the handpump elbow at steady flow, then the Afridev (~Dec 10)"
   ]
  ],
  "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), then the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders), then a 3/4in overflow study (done Dec 1). Bench: E and A prints on the pipe rig (Dec 2–3), then the handpump; results feed the next iteration.",
@@ -55,7 +55,7 @@
     "Clear suction, outlet full",
     "Yes (bench)",
     "1.05 kPa, outlet marginal",
-    "BENCH Dec 3: E 0.83 mg/L at 4 L/min, A 1.06 at 4 and 0.92 at 5.3; both stop at ~3 L/min (Dec 2, different needle: E still 0.51 at 2). CFD: ~1.0 kPa of the low-flow suction is the port-to-outlet water column; at 2–4 L/min E's suction stays 0.20–0.26 kPa above the feed threshold, so the cut-off is most likely the outlet no longer running full (bench check pending)",
+    "BENCH Dec 3: E 0.83 mg/L at 4 L/min, A 1.06 at 4 and 0.92 at 5.3; both stop at ~3 L/min. CFD at 2–4 L/min keeps suction above the feed threshold, so the cut-off is likely the outlet (see findings)",
     "pass"
    ],
    [
@@ -63,7 +63,7 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
-    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in, 125 mm body, 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. Checks on A: finer mesh 27.8 / 30.2; rough printed walls (side test) ~27.1 / ~29.3; worst case ~26.6, still above ~26. 3/4in E-Sig + bushing: E 21.7 / 23.6, A 22.7 / 24.9 (overflows).",
+    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in on an 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. A's worst case (rough print, mesh) ~26.6, still above ~26",
     "open"
    ],
    [
@@ -96,12 +96,12 @@
  "findings": [
   [
    "Bench + model agree: A is the flattest piped print.",
-   "Dec 3 pipe rig: A 0.84–1.07 mg/L over 4–48.5 L/min (1.27×) vs E 0.72–1.15 (1.60×). Recalibrated on this bench, the CFD-based model fits both to ±0.07 mg/L and ranks the prints over 6–100 L/min A 1.74×, V1 1.78×, E 1.81×, C 1.94×, F 2.06×, B 2.50×. A stays a little flatter on the bench than the shared law says (it fits fully with its own exponent, 0.61 vs E 0.71): its needle may have been more open, or the CFD slightly over-predicts A's suction growth; a back-to-back repeat on one needle setting will tell.",
+   "Dec 3 pipe rig: A 0.84–1.07 mg/L over 4–48.5 L/min (1.27×) vs E 0.72–1.15 (1.60×). Recalibrated on this bench, the CFD-based model fits both to ±0.07 mg/L and ranks the prints over 6–100 L/min A 1.74×, V1 1.78×, E 1.81×, C 1.94×, F 2.06×, B 2.50×. A stays a little flatter on the bench than the shared law says (it fits fully with its own exponent, 0.61 vs E 0.71): its needle may have been more open, or the CFD slightly over-predicts A's suction growth; a back-to-back repeat of E and A on one needle setting will tell.",
    "Bench + model · Pipe rig"
   ],
   [
    "~1 kPa of the port suction is the water column below the port.",
-   "The CFD pressure includes gravity and is relative to the open outlet, so the 10 cm of water between the port and the outlet (102 mm) adds 1.00 kPa of suction at any flow; at 6 L/min that is ~85% of the total, and the dose rises again at 4–5 L/min. CFD of E at 2 / 3 / 4 L/min gives 1.016 / 1.041 / 1.079 kPa, still 0.20–0.26 kPa above the feed threshold, so the cut-off at ~3 L/min is not a lack of Venturi suction: most likely the outlet stops running full and the column lets go (hypothesis; the single-phase CFD cannot show it, bench check pending). The outlet set-up (free jet vs hose or tailpipe) therefore sets the low end.",
+   "The CFD pressure includes gravity, so the 102 mm of water between the port and the open outlet adds 1.00 kPa of suction at any flow (~85% of it at 6 L/min); that is why the dose rises again at 4–5 L/min. CFD of E at 2–4 L/min keeps the suction 0.20–0.26 kPa above the feed threshold, so the ~3 L/min cut-off is most likely the outlet no longer running full (hypothesis, bench check pending); the outlet set-up therefore sets the low end.",
    "Model · Pipe rig"
   ],
   [
@@ -116,7 +116,7 @@
   ],
   [
    "A rough printed bore costs A about half its handpump margin.",
-   "In a side test with 0.1 mm wall roughness on the Venturi, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min (overflow ~29.3–29.4 vs 30.4): still above the Afridev's ~26, but the margin drops from ~2 to ~1 L/min. Most of it is extra diffuser loss. The model is only a sensitivity estimate (roughness in the transitional range; the printed elbow's roughness was not captured), so a smooth bore finish, especially in the diffuser, is worth it. A finer mesh moves the fill only ~0.2 L/min, so the model's mesh error is small by comparison. Finer-mesh extrapolation puts the smooth fill at ~27.6; with rough walls the worst case is ~26.6–26.7 L/min, still above ~26 but with only ~0.6 L/min margin.",
+   "In a side test with 0.1 mm wall roughness on the Venturi, A on the 1× NPT elbow fills at ~27.1 instead of 28.0 L/min (overflow ~29.3–29.4 vs 30.4): still above the Afridev's ~26, but the margin drops from ~2 to ~1 L/min. Most of it is extra diffuser loss. The model is only a sensitivity estimate (roughness in the transitional range; the printed elbow's roughness was not captured), so a smooth bore finish, especially in the diffuser, is worth it. Worst case with rough walls and mesh error: ~26.6–26.7 L/min, still above ~26.",
    "Review · Handpump"
   ],
   [
@@ -166,7 +166,7 @@
   ],
   [
    "Feed law and mesh are checked.",
-   "Mesh: refining the bend region moves fill/overflow ≤ 0.2 L/min; every result is independently checked by a second agent. Feed law: recalibrated on the Dec 3 pipe-rig bench (E + A, 22 averaged points): dose = c·(suction − 0.82 kPa)^0.67 / flow, ±0.07 mg/L, one needle constant per Venturi. The earlier suction^0.73 law (fitted to the current part's bench in November) misses this bench by 0.28 mg/L and is retired for the 1in prints.",
+   "Mesh: refining the bend region moves fill/overflow ≤ 0.2 L/min; every result is independently checked by a second agent. Feed law: recalibrated on the Dec 3 bench (see the first finding); the November suction^0.73 law is kept only for the current part.",
    "Method & bench"
   ]
  ],
@@ -266,6 +266,18 @@
    "2026-12-01",
    "2026-12-12",
    "active"
+  ],
+  [
+   "Steady-flow bench: A head + dose, then E head (handpump elbow)",
+   "2026-12-04",
+   "2026-12-06",
+   "planned"
+  ],
+  [
+   "Afridev handpump bench (A)",
+   "2026-12-10",
+   "2026-12-12",
+   "planned"
   ]
  ],
  "actions_lab": [
@@ -338,7 +350,7 @@
   ],
   [
    "Handpump bench (Afridev): A on the 1× NPT long-radius elbow, fill / overflow + dose at 30–100 strokes/min (no vanes)",
-   "~a week out",
+   "~Dec 10",
    "planned"
   ],
   [
@@ -539,7 +551,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1, the earlier backup, dosed unevenly on the handpump bench); its modelled dose is flat (1.0–1.2 mg/L at 40–100 strokes/min at the V1-bench needle setting; set the needle ~0.6× for 0.3–0.8 mg/L). A 3/4in set-up only where 1in is impossible. Piped: A as well (Dec 3 bench 1.27× vs E 1.60× up to 49 L/min; the bench-calibrated model agrees, A 1.74× vs E 1.81× over 6–100). 60–100 L/min bench deferred. Smooth the printed bore (diffuser especially): with a rough print and mesh uncertainty, A's worst-case fill is ~26.6 L/min, just above the pump's ~26; check the fill flow on the bench. Mount the chlorine tank at a fixed height relative to the Venturi (or use a constant-head feed): the model suggests its level shifts where dosing starts (to confirm on the bench)."
+   "Handpump: print A on the 1× NPT elbow (V1, the earlier backup, dosed unevenly on the handpump bench); set the needle ~0.6× the V1-bench setting for 0.3–0.8 mg/L, smooth the printed bore, and check the fill flow on the bench (modelled ~28.0 L/min, worst case ~26.6, pump ~26). Piped: A as well (Dec 3 bench 1.27× vs E 1.60× up to 49 L/min; bench-calibrated model A 1.74× vs E 1.81× over 6–100); 60–100 L/min bench deferred."
   ],
   [
    "Piped flow",
@@ -595,6 +607,12 @@
   ],
   [
    "bench",
+   "Bench Dec 3: E and A data (fit extended to 100 L/min)",
+   "home/bench_AE_pred100_2026-12-03.png",
+   "Free chlorine vs pipe flow, mean of two DPD samples per flow (bars = the two samples). Curve = quadratic in log flow through all points (E's 5 L/min reading left out), dashed above 48.6 L/min where it is extrapolated; shading = 95% band. A power law fitted from 15 L/min up gives lower values at 100 (E 1.38, A 1.17), so read 100 L/min as E ~1.4–1.55, A ~1.2–1.3 mg/L."
+  ],
+  [
+   "bench",
    "E at low flow: port suction and dose, CFD vs bench",
    "home/E_lowflow_2026-12-03.png",
    "Left: CFD port suction of E on the pipe rig; diamonds = new 2/3/4 L/min runs, dashed = water column + a·Q² fit from 6 and 15 L/min, purple = feed threshold fitted on the bench. Right: that suction through the bench-calibrated feed law (outlet running full) vs the Dec 3 bench. The model keeps dosing below 3 L/min; the bench stopped at 3."
@@ -624,14 +642,8 @@
    "Each Venturi multiplied so its fitted curve gives 0.80 mg/L at 15 L/min (E ×1.07, A ×0.94). They track each other to ~20 L/min; above that E climbs faster (1.20 vs 0.97 at 48 L/min). Scaling does not change the spread: fitted 6–48.6 L/min E 1.55×, A 1.21×."
   ],
   [
-   "bench",
-   "Bench Dec 3: E and A predicted to 100 L/min",
-   "home/bench_AE_pred100_2026-12-03.png",
-   "Free chlorine vs pipe flow, mean of two DPD samples per flow (bars = the two samples). Curve = quadratic in log flow through all points (E's 5 L/min reading left out), dashed above 48.6 L/min where it is extrapolated; shading = 95% band. A power law fitted from 15 L/min up gives lower values at 100 (E 1.38, A 1.17), so read 100 L/min as E ~1.4–1.55, A ~1.2–1.3 mg/L."
-  ],
-  [
    "stage2",
-   "Pipe rig: dose consistency 6–100 L/min",
+   "History: pipe rig, dose consistency 6–100 L/min (old feed law, Nov 28)",
    "home/pipe_rig.png",
    "3-D CFD on the pipe rig (straight 1in pipe → McMaster 1in NPT elbow → Venturi), port-side sector, chlorine ∝ suction^0.73 (the law in use on Nov 28, since superseded). Modelled (seated) parts; the NPT print curves with the bench-calibrated law are on the Overview chart."
   ],
