@@ -1,5 +1,24 @@
 [
  {
+  "id": "2026-12-10-vanedA",
+  "date": "2026-12-10",
+  "time": "09:45",
+  "tag": "CAD",
+  "title": "Test print: Venturi A with outlet cross vanes (low-flow bench check)",
+  "tldr": "V1 kept dosing at 3–7 L/min on the handpump while A and E fed almost nothing, and V1 had outlet cross vanes. To test whether the vanes are the reason, A is reprinted with the same cross vanes, everything else identical, and benched against the plain A at 20 / 27.5 / 35 strokes/min. STEP in the CAD tab under Test prints.",
+  "body": [
+   [
+    "list",
+    [
+     "Geometry: the benched A (13.5 mm throat, 22 mm outlet nozzle, 1in NPT male 15 mm) plus two crossed vanes, 1.2 mm thick, in the last 12 mm of the outlet, sunk 1.5 mm into the wall. Adds 0.66 cm³; nothing else changes (checked against the no-vane A: same outside, nothing removed).",
+     "Fixed before printing: the first export reused the Nov 28 vanes, a fixed 23 mm long. A's bore widens from 22 to ~25 mm in that zone, so they stopped up to ~1 mm short of the wall (the slicer showed it). The vanes now follow the bore at every height; checked solid out to the wall and all four quadrants open.",
+     "Bench: same elbow, tank height, needle and stock as Dec 9; calibrate ~1 mg/L at ~15 L/min; 20 / 27.5 / 35 strokes/min twice each, plus one overflow check at 80–95 strokes/min (on E the CFD put vanes at +1.5–3 cm of head).",
+     "This is a diagnostic print: the recommended prints stay vane-free unless the bench shows a real low-flow gain."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-09-handpump",
   "date": "2026-12-10",
   "time": "08:55",

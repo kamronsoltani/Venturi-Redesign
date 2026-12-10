@@ -1,0 +1,49 @@
+{
+ "info": {
+  "name": "TuriTap_HP_A_t13.5_n22_portUp_NPT1",
+  "label": "A",
+  "geometry": "R2_U_t13.5_n22",
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 29861.4,
+  "port_z": 22.33,
+  "throat_mm": 13.5,
+  "outlet_mm": 22.0,
+  "length_mm": 125.0,
+  "mouth_mm": 26.0,
+  "mouth_held_to_z_mm": 4.5,
+  "npt_thread_len_mm": 15.0,
+  "npt_major_small_mm": 32.48,
+  "npt_minor_small_mm": 29.17,
+  "min_wall_under_thread_root_mm": 1.58,
+  "chamfer_ends_mm_below_inlet": 20.3,
+  "injector_open": true,
+  "injector_fitting_clash_mm3": 0.0,
+  "thread_added_mm3": 1870.3,
+  "lettering_removed_mm3": 18.4,
+  "npt_thread_fill": 0.559,
+  "blades": "2 crossed, 1.2 mm, 12 mm tall, wall to wall (sunk 1.5 mm into the wall)"
+ },
+ "check": {
+  "valid": true,
+  "solids": 1,
+  "vol_cm3": 30.525,
+  "novane_vol_cm3": 29.861,
+  "vane_vol_cm3": 0.663,
+  "removed_from_novane_cm3": 0.0,
+  "same_outside_bbox": true,
+  "blade_gaps_to_wall": [],
+  "n_blade_gaps": 0,
+  "quadrants_open": true,
+  "vane_pokes_outside": [],
+  "bore_r_in_vane_zone_mm": [
+   11.0,
+   11.0,
+   11.8,
+   12.61,
+   12.6
+  ],
+  "water_path_probe_upstream": "pass",
+  "probe_raw_hits": 0
+ }
+}

@@ -1,5 +1,6 @@
 {
  "groups": [
+  "Test print (Dec 10): Venturi A with outlet cross vanes, bench check only",
   "Venturis, 1in NPT male (A / B / C / E / F / V1), no outlet vanes: fit the pipe rig AND the NPT long-radius elbows",
   "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)",
   "Long-radius elbows, 1in NPT female, 0.75× / 1× / 1.5× / 2× bend (2026-11-29)",
@@ -13,6 +14,15 @@
   "Current part"
  ],
  "items": [
+  {
+   "group": "Test print (Dec 10): Venturi A with outlet cross vanes, bench check only",
+   "name": "A + cross vanes (bench test): same as the benched A (13.5 mm throat, 22 mm nozzle, 1in NPT male), plus two crossed 1.2 mm vanes in the last 12 mm of the outlet, running wall to wall (fixed Dec 10: the first export stopped short where the bore widens to ~25 mm)",
+   "file": "TuriTap_HP_A_t13.5_n22_portUp_NPT1_VANED.step",
+   "path": "docs/cad/rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1_VANED.step",
+   "step": "cad/rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1_VANED.step",
+   "stl": "rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1_VANED_installed.stl",
+   "kb": 1171
+  },
   {
    "group": "Flow-meter adapters (G3/4 meter, 3/4in NPT supply, 1in NPT elbow)",
    "name": "Coupling: 3/4in NPT female <-> G3/4 female, flat sealing face for the meter's washer (hex 36 mm, 35.0 mm long, 22 mm bore; shown in print orientation)",
@@ -420,6 +430,14 @@
   }
  ],
  "categories": [
+  [
+   "Test prints (bench only)",
+   "Diagnostic prints for the handpump low-flow question. Not part of the recommended set: the design stays vane-free unless the bench says otherwise. A + cross vanes is compared with the plain A at 20 / 27.5 / 35 strokes/min on the 1× NPT elbow. Section preview: cad/rig/preview_vaned_A_fixed_vs_old.png.",
+   [
+    "Test print (Dec 10): Venturi A with outlet cross vanes, bench check only"
+   ],
+   true
+  ],
   [
    "Venturis · 1in NPT (print set)",
    "One Venturi print per design, no outlet vanes (re-exported Nov 30): fits the pipe rig's McMaster 1in NPT elbow and the NPT long-radius elbows. Screw in to the stop on the long-radius elbow: injector port ends on the left.",
