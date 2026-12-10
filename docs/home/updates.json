@@ -15,9 +15,9 @@
      "V1 (Nov 23, long-radius elbow) for comparison: 0.36–0.48 at 3.4–6.9 L/min, 0.92 at 14, 1.39 at 20, 1.37 at 26.",
      "Relative to each Venturi's own 15 L/min value: at 10 L/min A 0.45, E 0.41, V1 0.59; at 20 L/min 1.19 / 1.31 / 1.39; at 25 L/min 1.34 / 1.36 / 1.37.",
      "Chlorine fed per minute (dose × flow) is a straight line above a start flow: A 2.03 × (Q − 7.6), E 1.97 × (Q − 8.3), V1 2.52 × (Q − 8.9) mg/min. The bore barely changes it; the start flow sets the swing.",
-     "Same A on the steady pipe rig (Dec 3): 0.84–1.07 mg/L over 4–48.5 L/min. The handpump drains the Venturi between strokes, so the low-flow loss is a pulse effect.",
+     "Same A on the steady pipe rig (Dec 3): 0.84–1.07 mg/L over 4–48.5 L/min; same E: 0.72–1.15 over 4–48.6. Both hold the dose to 4 L/min at steady flow, so the low-flow loss on the handpump is a pulse effect (the Venturi drains between strokes).",
      "V1's low-flow dosing (~2 mg/min at 3.4–6.9 L/min) is unexplained: same tank height both days; V1 had outlet cross vanes and a different elbow. Next: A with cross vanes vs A at 20 / 27.5 / 35 strokes/min, then low-flow diagnostics on A.",
-     "Plots: home/hp_each_2026-12-09.png, home/hp_overlay_2026-12-09.png, home/hp_feedrate_2026-12-09.png, home/hp_A_pipe_vs_pump_2026-12-09.png, home/hp_pump_2026-12-09.png"
+     "Plots: home/hp_each_2026-12-09.png, home/hp_overlay_2026-12-09.png, home/hp_feedrate_2026-12-09.png, home/hp_A_pipe_vs_pump_2026-12-09.png, home/hp_E_pipe_vs_pump_2026-12-09.png, home/hp_pump_2026-12-09.png"
     ]
    ]
   ]

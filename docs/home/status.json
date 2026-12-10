@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 08:55 PST",
+ "updated": "2026-12-10 09:20 PST",
  "today": "2026-12-10",
  "strip": [
   [
@@ -648,6 +648,12 @@
    "Same Venturi A: steady pipe flow vs the handpump",
    "home/hp_A_pipe_vs_pump_2026-12-09.png",
    "Grey: A on the steady pipe rig, Dec 3 (0.84–1.07 mg/L over 4–48.5 L/min). Red: A on the Afridev, Dec 9. Both scaled to their 15 L/min value. Steady flow holds the dose down to 4 L/min; pulsed flow loses it below ~10, so the low-flow problem is the pulses, not the bore."
+  ],
+  [
+   "bench",
+   "Same Venturi E: steady pipe flow vs the handpump",
+   "home/hp_E_pipe_vs_pump_2026-12-09.png",
+   "Grey: E on the steady pipe rig, Dec 3 (0.72–1.15 mg/L over 4–48.6 L/min; the 5 L/min reading of 1.24 is treated as an outlier, ×). Purple: E on the Afridev, Dec 9 (read as total chlorine). Both scaled to their 15 L/min value. Like A, E holds its dose down to 4 L/min at steady flow but loses it below ~10 L/min on the pump; above ~20 L/min the pump curve sits higher than the pipe curve (1.36× at 24 L/min vs ~1.1×)."
   ],
   [
    "bench",
