@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10 09:45 PST",
+ "updated": "2026-12-10 20:05 PST",
  "today": "2026-12-10",
  "strip": [
   [
    "Current phase",
    "Bench testing (handpump)",
-   "Afridev bench Dec 9 done: A and E on the printed 1× NPT elbow, no overflow up to 29.5 L/min; dose falls to ~0 below ~8 L/min"
+   "Afridev bench Dec 10: E on the E-Sig + bushing + 1in 90° elbow doses from ~5.5 L/min (was ~7.9 on the long-radius elbow), no overflow up to 25.7 L/min"
   ],
   [
    "Lab PC",
@@ -14,13 +14,13 @@
   ],
   [
    "Next result",
-   "Bench: A with outlet cross vanes vs A at 20 / 27.5 / 35 strokes/min",
-   "Does the vane help low-flow dosing (V1 kept ~0.35 mg/L at 3–7 L/min, A and E ~0)? Then low-flow diagnostics: dosing-tube watch, chlorine level, hanging outlet hose"
+   "Bench: A with outlet cross vanes on the same E-Sig + bushing + 90° rig",
+   "Same strokes/min as E (20–95, two readings each). Then plain A on this rig, to separate the vane from the extra head"
   ],
   [
    "Bench test",
-   "Afridev handpump: A and E, Dec 9",
-   "Calibrated ~1 mg/L at ~15 L/min, then 20–95 strokes/min; logged in the bench-log page. Pipe rig E and A done Dec 2–3"
+   "Afridev handpump: E on E-Sig + bushing + 90°, Dec 10",
+   "14 runs, 20–95 strokes/min, total chlorine; logged in the bench-log page. A and E on the long-radius elbow Dec 9"
   ]
  ],
  "goal": "A chlorine-dosing Venturi, changed in bore shape only, that never overflows the Afridev handpump and doses very consistently, and that also doses consistently on steady piped flow from 6 to 100 L/min. Method: Stage 1 the Venturi alone (2-D), Stage 2 the steady pipe rig (3-D), Stage 3 the handpump hardware (3-D + pulse model), then the NPT test matrix (pipe-rig dosing for all six designs, handpump trains for the leaders), then a 3/4in overflow study (done Dec 1). Bench: E and A prints on the pipe rig (Dec 2–3), then the handpump; results feed the next iteration.",
@@ -94,6 +94,11 @@
   "note": "Spread = highest ÷ lowest dose on piped flow. 3-D CFD, measured points only; feed law recalibrated on the Dec 3 bench: chlorine flow ∝ (suction − 0.82 kPa)^0.67 (fits E and A to ±0.07 mg/L; the current part keeps its own November bench law). 'Fills' = flow at which the pump-head level reaches the inlet bore top; the dose jumps there and overflow follows within ~2 L/min."
  },
  "findings": [
+  [
+   "Handpump: more head at the outlet makes E dose from ~5.5 L/min.",
+   "Afridev bench Dec 10: Venturi E on the 3/4in E-Sig + bushing + regular 1in 90° NPT elbow. The chlorine feed line has the same slope as on the long-radius elbow (1.82 vs 1.79 mg per litre above the start flow) but starts at 5.5 instead of 7.9 L/min. Relative to 15 L/min: 0.71× at 10 L/min (was 0.45×) and 1.24× at 25 (was 1.44×). No overflow up to 25.7 L/min and no loss of pump output. Below ~7 L/min it still drops away.",
+   "Bench · Handpump"
+  ],
   [
    "Handpump: dosing starts at ~8 L/min for every Venturi.",
    "Afridev bench (A, E Dec 9; V1 Nov 23): chlorine fed per minute rises in a straight line above a start flow of 7.6 (A), 8.3 (E), 8.9 L/min (V1), so the dose follows k·(1 − Q0/Q) and the bore barely changes it. On steady pipe flow the same A doses down to 4 L/min, so the cut-off comes from the pulses (the Venturi drains between strokes). No overflow up to 29.5 L/min.",
@@ -279,10 +284,16 @@
    "done"
   ],
   [
-   "Handpump low-flow checks: vaned A, then diagnostics",
+   "Afridev bench: E on E-Sig + bushing + 1in 90° elbow",
+   "2026-12-10",
+   "2026-12-10",
+   "done"
+  ],
+  [
+   "Handpump low-flow checks: vaned A and plain A on the bushing + 90° rig",
    "2026-12-10",
    "2026-12-12",
-   "planned"
+   "active"
   ]
  ],
  "actions_lab": [
@@ -359,9 +370,14 @@
    "done"
   ],
   [
-   "A with outlet cross vanes vs A, 20 / 27.5 / 35 strokes/min, two readings each, plus one overflow check at 80–95",
-   "Next",
-   "planned"
+   "Handpump bench (Afridev): E on the 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow, 20–95 strokes/min, 14 runs; dosing starts ~5.5 L/min (was ~7.9), no overflow to 25.7 L/min",
+   "Dec 10",
+   "done"
+  ],
+  [
+   "A with outlet cross vanes on the same bushing + 90° rig, 20–95 strokes/min, two readings each; then plain A on this rig to separate the vane from the head",
+   "Dec 10, in progress",
+   "active"
   ],
   [
    "Low-flow diagnostics on A (no prints): watch the dosing tube per stroke; chlorine level ~2 cm below the port; 30 cm hose hanging off the outlet; E repeat with free chlorine",
@@ -579,7 +595,7 @@
   ],
   [
    "Handpump",
-   "Afridev bench Dec 9 (printed 1× NPT elbow, calibrated ~1 mg/L at ~15 L/min): A 0 / 0.16 / 0.49 / 1.00 / 1.19 / 1.33 / 1.56 mg/L at 5.2 / 8.3 / 10.1 / 14.4 / 18.3 / 23.9 / 29.5 L/min, no overflow; E (total chlorine) 0.09 / 0.34 / 0.78 / 1.11 / 1.18 at 5.6 / 9.9 / 13.8 / 18.7 / 24.2. Relative to 15 L/min A is the flattest from 14 to 25 L/min (1.37× vs ~1.5× for E and V1), but all three lose the dose below ~10 L/min: chlorine feed rate is a straight line that starts at ~7.6 (A), 8.3 (E) and 8.9 L/min (V1). The same A held 0.84–1.07 mg/L down to 4 L/min on the steady pipe rig, so the low-flow loss comes from the pump pulses. CFD fill margins (earlier): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), V1 on the 1× +1.9, B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4). A bigger bend lowers the Venturi and adds margin: the 1.5× (114 mm) NPT elbow is what gives E its handpump margin. The 3/4in E-Sig + 1×3/4 bushing train fills about 2 L/min earlier still (E 21.7 / 23.6, A 22.7 / 24.9 L/min)."
+   "Afridev bench Dec 9 (printed 1× NPT elbow, calibrated ~1 mg/L at ~15 L/min): A 0 / 0.16 / 0.49 / 1.00 / 1.19 / 1.33 / 1.56 mg/L at 5.2 / 8.3 / 10.1 / 14.4 / 18.3 / 23.9 / 29.5 L/min, no overflow; E (total chlorine) 0.09 / 0.34 / 0.78 / 1.11 / 1.18 at 5.6 / 9.9 / 13.8 / 18.7 / 24.2. Relative to 15 L/min A is the flattest from 14 to 25 L/min (1.37× vs ~1.5× for E and V1), but all three lose the dose below ~10 L/min: chlorine feed rate is a straight line that starts at ~7.6 (A), 8.3 (E) and 8.9 L/min (V1). The same A held 0.84–1.07 mg/L down to 4 L/min on the steady pipe rig, so the low-flow loss comes from the pump pulses. CFD fill margins (earlier): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), V1 on the 1× +1.9, B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4). A bigger bend lowers the Venturi and adds margin: the 1.5× (114 mm) NPT elbow is what gives E its handpump margin. The 3/4in E-Sig + 1×3/4 bushing train fills about 2 L/min earlier still (E 21.7 / 23.6, A 22.7 / 24.9 L/min). Dec 10: E on the original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow (more head than the long-radius elbow) starts dosing at ~5.5 L/min instead of ~7.9; at 10 L/min it gives 0.71× its 15 L/min dose (was 0.45×), and the 10–25 L/min swing drops from 3.2× to 1.75×. No overflow up to 25.7 L/min, same water per stroke."
   ],
   [
    "3/4in study",
@@ -591,7 +607,7 @@
   ],
   [
    "Decisions",
-   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50 Nov 30). A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked Dec 3 (overflows). Dec 3: feed law recalibrated on the bench and A recommended for piped flow too; V1 dropped (uneven dosing on the handpump bench); focus on dosing consistency + overflow, 60–100 L/min deferred. Dec 9: A and E benched on the Afridev (no overflow); the open problem is low-flow dosing."
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50 Nov 30). A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked Dec 3 (overflows). Dec 3: feed law recalibrated on the bench and A recommended for piped flow too; V1 dropped (uneven dosing on the handpump bench); focus on dosing consistency + overflow, 60–100 L/min deferred. Dec 9: A and E benched on the Afridev (no overflow); the open problem is low-flow dosing. Dec 10: more outlet head (E-Sig + bushing + 1in 90° elbow) moved E's dosing start from ~7.9 to ~5.5 L/min with no overflow; vaned A next on the same rig."
   ]
  ],
  "figures": [
@@ -624,6 +640,30 @@
    "Vane test on E (NPT print)",
    "home/vane_test.png",
    "Outlet vanes on E: pipe-rig dose curves (left) and handpump head level on the 1× NPT elbow (right), with vs without vanes. Dose curves use the old feed law (suction^0.73, Nov 29)."
+  ],
+  [
+   "bench",
+   "Venturi E: E-Sig + bushing + 1in 90° elbow vs the long-radius elbow (Afridev)",
+   "home/hpE_rig_overlay_2026-12-10.png",
+   "Purple, filled: Dec 10 on the original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow. Amber, open: Dec 9 on the printed 1in NPT long-radius elbow (1×). Total chlorine both days. Left: as measured. Right: each divided by its own fitted dose at 15 L/min, band = 0.8–1.25×. The extra head moves dosing down to lower flows: 0.71× at 10 L/min (was 0.45×), and the top end flattens (1.24× at 25, was 1.44×). Compare the right panel; the chlorine stock may differ between days."
+  ],
+  [
+   "bench",
+   "Venturi E: each elbow set-up on its own",
+   "home/hpE_rig_each_2026-12-10.png",
+   "Labels = strokes/min. Line = k·(1 − Q0/Q) fit to points above 7 L/min: long-radius 1.79·(1 − 7.9/Q), rms 0.05 mg/L (7 runs); bushing + 90° 1.82·(1 − 5.5/Q), rms 0.08 mg/L (14 runs). Dotted line = flow where dosing starts."
+  ],
+  [
+   "bench",
+   "Venturi E: chlorine feed rate and pump output on both elbow set-ups",
+   "home/hpE_rig_feed_pump_2026-12-10.png",
+   "Left: chlorine fed per minute (flow × dose) is a straight line with nearly the same slope on both set-ups (1.79 vs 1.82); the extra head shifts its start from 7.9 to 5.5 L/min. Middle and right: flow and water per stroke at each stroke rate match, so the 90° elbow and bushing cost no pump output."
+  ],
+  [
+   "bench",
+   "Venturi E: headline numbers, long-radius vs bushing + 90°",
+   "home/hpE_rig_numbers_2026-12-10.png",
+   "From the fits: dosing start 7.9 → 5.5 L/min; dose at 10 L/min ÷ dose at 15 0.45× → 0.71×; highest ÷ lowest dose over 10–25 L/min 3.2× → 1.75×. Dec 9 has no points between 5.6 and 9.9 L/min, so its start flow is the less certain."
   ],
   [
    "bench",
