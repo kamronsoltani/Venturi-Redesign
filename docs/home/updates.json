@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-14-indiaII-vanedE",
+  "date": "2026-12-14",
+  "time": "15:40",
+  "tag": "Bench",
+  "title": "India Mark II vs Afridev with vaned E: the India Mark II doses ~1 L/min lower; the vane made no difference on the Afridev",
+  "tldr": "Venturi E with a 12 mm outlet cross vane on the original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow. On the India Mark II (Dec 14) dosing starts at ~4.7 L/min and reaches 0.8× its 15 L/min dose at 10.5 L/min; on the Afridev (Dec 11) ~5.8 and 11.4. Above ~12 L/min the two pumps agree within scatter; the India Mark II is flatter at the top (1.23–1.32 mg/L from 13.5 L/min up) and never overflowed. Plain E on the Afridev (Dec 10) matches the vaned E, so the vane did not change the dose curve there.",
+  "body": [
+   [
+    "list",
+    [
+     "India Mark II, E + cross vane, total chlorine, mg/L at 10 / 15 / 20 / 35 / 50 / 65 / 80 / 95 strokes/min: 0.01 / 0.23, 0.24 / 0.58, 0.62 / 1.11, 1.15 / 1.26, 1.23 / 1.31, 1.32 / 1.28 / 1.29, 1.28 at 3.2 / 5.9–6.3 / 7.6–7.7 / 12.6–13.4 / 17.9–18.4 / 20.5–21.5 / 22.7 / 22.3–26.2 L/min; plus a hand-timed sprint, 1.26 at 30.2 L/min.",
+     "Afridev, E + cross vane (Dec 11): 0.22, 0.01 / 0.60, 0.62 / 1.12, 1.07 / 1.32, 1.36 at 20 / 35 / 50 / 95 strokes/min (5.4–5.6 / 8.8–9.2 / 13.7–15.0 / 23.5–25.7 L/min); near overflow at ~24 L/min after 22 s flat out.",
+     "Fits, dose = k·(1 − Q0/Q) on timed runs 7–27 L/min: India Mark II k 1.67, Q0 4.7 (bootstrap 3.7–4.9), rms 0.05; Afridev vaned k 1.78, Q0 5.8 (5.6–6.0), rms 0.03; Afridev plain (Dec 10) k 1.81, Q0 5.6 (5.2–5.9).",
+     "Relative to each day's 15 L/min dose at 8 / 10 / 25 L/min: India Mark II 0.59 / 0.77 / 1.19×; Afridev vaned 0.45 / 0.68 / 1.25×; Afridev plain 0.48 / 0.71 / 1.24×. Repeat runs agree within ~0.03 mg/L on all three days.",
+     "The vane: on the Afridev, plain E (Dec 10) and vaned E (Dec 11) give the same curve within scatter, though the outlet looked steadier with less air between strokes. There is no plain E run on the India Mark II yet, so it is open whether the vane helps there.",
+     "Why the India Mark II doses lower (hypotheses, untested): it moves ~0.36–0.41 L per stroke at 15–50 strokes/min vs ~0.26–0.32 L on the Afridev. Pumping slowly means a brisk stroke then a pause, so a bigger stroke gives a stronger pulse at the same average flow and more of each stroke is above the Venturi's cut-in. More head in the India Mark II pump head (also why it never overflowed) may add to it. Test: ~8 L/min as full strokes at ~20 strokes/min vs half strokes at ~35–40.",
+     "Against the steady pipe rig (Dec 3, relative to each 15 L/min dose): the handpump falls away below ~7 L/min where the pipe rig still doses, and from ~10 L/min up it tracks the pipe rig within about ±25 % (e.g. India Mark II 0.79× of the pipe rig at 9.6 L/min, 1.21× at 19.5, 1.06× at 25.5).",
+     "Caveats: different people pumped (Thu and Mon Yaw, Fri Jeremy); Friday covered 4 stroke rates. The two vaned E sessions are dated Dec 10 in the bench log; the run times put them on Dec 11 and Dec 14. Total chlorine on all three handpump days, free chlorine on the pipe rig.",
+     "Plots: home/hpE_vane_pumps_dose_2026-12-14.png, home/hpE_vane_pumps_feed_2026-12-14.png, home/hpE_vane_pumps_strokes_2026-12-14.png, and one dose plot plus one pipe-rig comparison per set-up (home/hpE_*_dose.png, home/hpE_*_vs_pipe.png)."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-14-vanedE",
   "date": "2026-12-14",
   "time": "13:45",
