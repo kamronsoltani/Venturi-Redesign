@@ -1,5 +1,26 @@
 [
  {
+  "id": "2026-12-14-vanedE",
+  "date": "2026-12-14",
+  "time": "13:45",
+  "tag": "CAD",
+  "title": "Test prints: Venturi E with an outlet cross vane, 12 / 24 / 40 mm tall",
+  "tldr": "On the bench, E with the 12 mm cross vane showed less air at the outlet between strokes and a smoother, straighter jet (early impression, not yet logged as data). To see whether a longer vane does more, E is reprinted with the same blades at 24 and 40 mm tall. STEP files in the CAD tab under Test prints.",
+  "body": [
+   [
+    "list",
+    [
+     "Geometry: the benched E (13 mm throat, 22 mm outlet nozzle, 1in NPT male, port up) plus two crossed vanes, 1.2 mm thick, running wall to wall and sunk 1.5 mm into the wall. Only the height changes: 12, 24 or 40 mm up from the outlet face. Adds 0.66 / 1.33 / 2.14 cm³; same outside as plain E, nothing removed.",
+     "Where they sit: E's bore widens to ~25 mm about 10 mm above the outlet, then narrows to the 22 mm outlet. The 12 mm vane fills that contraction; 24 mm reaches into the end of the diffuser (~23 mm bore); 40 mm, about 2 outlet diameters, reaches to ~21 mm bore and ends ~60 mm below the injector port.",
+     "Checked on every print: one valid solid, blades solid out to the wall at every height, all four quadrants open, nothing pokes through the outside, water path clear above the vanes.",
+     "Why a vane might help (a hypothesis, not yet tested): swirl from the elbow and the strokes leaves a low-pressure core at the open outlet that air can climb up between strokes; the outlet contraction spins it faster. A vane removes the swirl, and a longer vane removes it before the contraction. Cost: a little more friction, so slightly lower dose at high flow and overflow a bit earlier.",
+     "Bench: compare 12 / 24 / 40 mm on the same pump and fittings (3/4in E-Sig + 3/4→1in bushing + 1in 90° elbow), relative to each run's 15 L/min dose: low-flow dose, air at the outlet between strokes, overflow onset.",
+     "These are diagnostic prints: the recommended prints stay vane-free unless the bench shows a real low-flow gain."
+    ]
+   ]
+  ]
+ },
+ {
   "id": "2026-12-10-E-bushing90",
   "date": "2026-12-10",
   "time": "20:05",
