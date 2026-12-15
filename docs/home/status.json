@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 07:24 PST",
+ "updated": "2026-12-15 08:45 PST",
  "today": "2026-12-14",
  "strip": [
   [
@@ -100,7 +100,7 @@
    "Bench · Handpump"
   ],
   [
-   "E variants: a narrower throat or tighter outlet overflows sooner and barely helps suction at low flow.",
+   "E variants: a narrower throat overflows sooner and barely helps suction at low flow; a tighter outlet is worse on both.",
    "Steady CFD on the field set-up. The 12.5 mm throat overflows at 21.5 L/min against 22.3 for the field candidate, and adds only 3–6 % port suction at 6–10 L/min. The 20 mm outlet overflows at 21.0 (provisional) and pulls less at every flow. Vanes of 12, 24 and 40 mm give about the same suction; the 12 mm vane costs 1.1 L/min of overflow flow against plain E. Handpump flow is pulsed, so low-flow dosing has to be settled by a stroke model and the bench.",
    "CFD · Handpump"
   ],
@@ -394,6 +394,16 @@
    "Longer runs (4000 iterations) of the 20 / 25 / 30 L/min cases to settle the overflow flows",
    "due Dec 15 ~10:30",
    "active"
+  ],
+  [
+   "Longer runs: 6 / 10 L/min of plain E, vaned E and the 12.5 mm throat, and Prototype A at 20 / 25 / 30",
+   "due Dec 15 ~14:00",
+   "active"
+  ],
+  [
+   "Stroke-by-stroke drain model of the Venturi, checked against the Dec 9–14 bench runs",
+   "next",
+   "planned"
   ]
  ],
  "actions_bench": [
@@ -656,7 +666,7 @@
   ],
   [
    "Decisions",
-   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); prints without vanes (until Dec 14; re-exported 10:50 Nov 30). A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked in CFD Dec 3 (overflows at ~24 L/min). Dec 3: feed law recalibrated on the bench and A recommended for piped flow too; V1 dropped (uneven dosing on the handpump bench); focus on dosing consistency + overflow, 60–100 L/min deferred. Dec 9: A and E benched on the Afridev (no overflow); the open problem is low-flow dosing. Dec 10: more outlet head (E-Sig + bushing + 1in 90° elbow) moved E's dosing start from ~7.9 to ~5.5 L/min with no overflow in ~10 s runs. Dec 14: the 12 mm cross vane did not move E's dose curve on the Afridev; the India Mark II doses ~1 L/min lower than the Afridev with the same Venturi. Field candidate chosen: vaned E on that set-up; tank height stays fixed and no check valve. Dec 15: steady CFD of E variants found no better bore (narrower throat and tighter outlet overflow sooner); next a stroke-by-stroke drain model, and the 24 / 40 mm vanes on the bench."
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); prints without vanes (until Dec 14; re-exported 10:50 Nov 30). A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked in CFD Dec 3 (E overflows at ~23.4 L/min). Dec 3: feed law recalibrated on the bench and A recommended for piped flow too; V1 dropped (uneven dosing on the handpump bench); focus on dosing consistency + overflow, 60–100 L/min deferred. Dec 9: A and E benched on the Afridev (no overflow); the open problem is low-flow dosing. Dec 10: more outlet head (E-Sig + bushing + 1in 90° elbow) moved E's dosing start from ~7.9 to ~5.5 L/min with no overflow in ~10 s runs. Dec 14: the 12 mm cross vane did not move E's dose curve on the Afridev; the India Mark II doses ~1 L/min lower than the Afridev with the same Venturi. Field candidate chosen: vaned E on that set-up; tank height stays fixed and no check valve. Dec 15: steady CFD of E variants found no better bore (narrower throat and tighter outlet overflow sooner); next a stroke-by-stroke drain model, and the 24 / 40 mm vanes on the bench."
   ]
  ],
  "figures": [
@@ -670,7 +680,7 @@
    "stage3",
    "Venturi E variants: overflow and suction (Dec 15)",
    "home/eopt_steady_2026-12-15.png",
-   "Steady-flow 3-D CFD on the 3/4in E-Sig + bushing + 1in 90° elbow. Overflow flow: plain E 23.4, E + 12 mm vane (field candidate) 22.3, 24 mm vane 22.5 (provisional), 40 mm vane 22.7 (provisional), 12.5 mm throat + vane 21.5, 20 mm outlet + vane 21.0 (provisional) L/min. Left panel leaves out the 24 and 40 mm vanes (they overlap the 12 mm). The 12.5 mm throat pulls 13–17 % harder at 20–30 L/min but only 6 % at 10 and 3 % at 6. Steady flow cannot show how the Venturi drains between pump strokes, so this does not rank low-flow dosing."
+   "Steady-flow 3-D CFD on the 3/4in E-Sig + bushing + 1in 90° elbow. Overflow flow: plain E 23.4, E + 12 mm vane (field candidate) 22.3, 24 mm vane 22.3 (provisional), 40 mm vane 22.7 (provisional), 12.5 mm throat + vane 21.5, 20 mm outlet + vane 21.0 (provisional) L/min. Left panel leaves out the 24 and 40 mm vanes (they overlap the 12 mm); the right panel leaves out the 24 mm. The 12.5 mm throat pulls 13–17 % harder at 20–30 L/min but only 6 % at 10 and 3 % at 6. Steady flow cannot show how the Venturi drains between pump strokes, so this does not rank low-flow dosing."
   ],
   [
    "stage3",
