@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 10:29 PST",
+ "updated": "2026-12-15 12:50 PST",
  "today": "2026-12-14",
  "strip": [
   [
@@ -1280,7 +1280,7 @@
     ]
    ]
   ],
-  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review round done Dec 2 05:26 (mesh, roughness, nozzle, V1 doses); 3/4in E-Sig + bushing train done Dec 3 15:53; E on the pipe rig also at 2 / 3 / 4 L/min (Dec 3 18:27); E variants on the 3/4in E-Sig + bushing train done Dec 15 03:24, longer runs to settle the overflow flows after it. Updated at each post."
+  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review round done Dec 2 05:26 (mesh, roughness, nozzle, V1 doses); 3/4in E-Sig + bushing train done Dec 3 15:53; E on the pipe rig also at 2 / 3 / 4 L/min (Dec 3 18:27); E variants on the 3/4in E-Sig + bushing train done Dec 15 03:24, overflow flows settled by 10:28; longer 6 / 10 L/min and Prototype A runs after it. Updated at each post."
  },
  "fig_groups": [
   [
