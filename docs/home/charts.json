@@ -168,7 +168,7 @@
    "name": "A",
    "asm": "asm1lr_R2_U_t13.5_n22_zfix",
    "train": "pipe rig + 1\" long-radius",
-   "note": "13.5 mm throat, 22 mm outlet nozzle, port 9 mm up: recommended (piped + handpump)",
+   "note": "13.5 mm throat, 22 mm outlet nozzle, port 9 mm up: recommended for piped flow",
    "throat": 13.5,
    "profile": [
     [
@@ -1475,7 +1475,7 @@
    "dose_law": "(S-0.815)^0.671 (bench 12-03)"
   },
   {
-   "name": "A (NPT, 1.5\u00d7 elbow)",
+   "name": "A (NPT, 1.5× elbow)",
    "asm": "asm1lrn114_R2_U_t13.5_n22_NPT1_zfix",
    "train": "pipe rig threaded + NPT long-radius 1.5x",
    "note": "the printable A on the 114 mm (1.5x) NPT elbow",
@@ -1595,7 +1595,7 @@
    "dose_law": "(S-0.815)^0.671 (bench 12-03)"
   },
   {
-   "name": "E (NPT, 1.5\u00d7 elbow)",
+   "name": "E (NPT, 1.5× elbow)",
    "asm": "asm1lrn114_R2_U_t13_n22_NPT1_zfix",
    "train": "pipe rig threaded + NPT long-radius 1.5x",
    "note": "the printable E on the 114 mm (1.5x) NPT elbow",

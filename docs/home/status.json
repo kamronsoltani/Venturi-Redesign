@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-14 16:28 PST",
+ "updated": "2026-12-14 20:48 PST",
  "today": "2026-12-14",
  "strip": [
   [
    "Current phase",
    "Bench testing (handpump)",
-   "India Mark II bench Dec 14: vaned E doses from ~4.7 L/min (Afridev ~5.8), no overflow up to 26 L/min"
+   "Field candidate (Dec 14): Venturi E + 12 mm cross vane on the 3/4in E-Sig + bushing + 1in 90° elbow"
   ],
   [
    "Lab PC",
-   "Idle (CFD paused)",
-   "Last run Dec 3 18:27. Steady CFD does not model the pump pulses, so it waits until the bench points to a cause"
+   "Running: vaned E variants",
+   "Since Dec 14 16:48: 12 / 24 / 40 mm vanes, 12.5 mm throat and 20 mm outlet on the 3/4in E-Sig + bushing + 90° set-up"
   ],
   [
    "Next result",
-   "Bench: taller cross vanes (24 / 40 mm) and plain E on the India Mark II",
-   "Prints are in the CAD tab under Test prints. Plain E on the India Mark II separates the pump from the vane"
+   "CFD: which E variants keep the overflow margin",
+   "Due Dec 15. Then on the bench: 24 / 40 mm vanes, and plain E on the India Mark II"
   ],
   [
    "Bench test",
@@ -63,15 +63,15 @@
     "Head stays below the bore top over the pump range",
     "Overflows at 18.5 L/min",
     "Fills 27.9 / overflows 30.2 (1× NPT elbow)",
-    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (your bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in on an 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. A's worst case (rough print, mesh) ~26.6, still above ~26",
+    "Best 1in: A 28.0 / 30.4 on the 1× NPT elbow (bench; V1 27.9 / 30.2), A 30.2 / 32.4 on the 1.5×. Best 3/4in: Prototype A 3/4in on an 84 mm 3/4in bend 27.1 / 29.3 (fill / overflow, L/min). Short McMaster elbow: all fill inside the pump range. A's worst case (rough print, mesh) ~26.6, still above ~26. Field candidate, vaned E on the 3/4in E-Sig + bushing + 90° elbow: one Afridev run overflowed after 22 s of flat-out pumping at ~24 L/min (the timed runs are only ~10 s); none on the India Mark II to 26 L/min",
     "open"
    ],
    [
     "Handpump dose",
     "0.1–1.5 mg/L (ideal 0.3–0.8)",
     "–",
-    "0.38–1.32 (bench)",
-    "A on the 1× NPT elbow: 0.85–1.17 mg/L at 30–100 strokes/min (pulse model, earlier feed law; same at every bend radius); steady flow 6–30 L/min 1.22× with the bench-calibrated law. Steady-flow bench check on the elbow next (planned Dec 4–6), Afridev ~Dec 10",
+    "0.31–1.32 (bench)",
+    "Vaned E (field candidate), total chlorine: 1.15–1.32 mg/L from ~13.4 L/min up on the India Mark II, 1.07–1.36 on the Afridev, but 0–0.24 at 5–6 L/min and ~0.6 at 8–9. A on the 1× NPT elbow (Dec 9): 0.49 at 10, 1.00 at 14 and 1.56 mg/L at 29.5 L/min",
     "open"
    ],
    [
@@ -96,16 +96,16 @@
  "findings": [
   [
    "Handpump: the India Mark II doses ~1 L/min lower than the Afridev with the same Venturi E.",
-   "Vaned E on the 3/4in E-Sig + bushing + 1in 90° elbow. India Mark II (Dec 14): dosing starts at 4.7 L/min, 0.59× its 15 L/min dose at 8 L/min, 1.07× spread from 13.5 L/min up, no overflow to 26 L/min. Afridev (Dec 11): starts at 5.8, 0.45× at 8 L/min, 1.27× spread. On the Afridev the vane made no measurable difference (plain E Dec 10: 5.6 L/min). Likely reason (untested): bigger strokes, ~0.38 L against ~0.28 L.",
+   "Vaned E on the 3/4in E-Sig + bushing + 1in 90° elbow. India Mark II (Dec 14): dosing starts at 4.7 L/min, 0.59× its 15 L/min dose at 8 L/min, 1.15× spread from ~13.4 L/min up, no overflow to 26 L/min. Afridev (Dec 11): starts at 5.8, 0.45× at 8 L/min, 1.27× spread; one Afridev run overflowed after 22 s of flat-out pumping at ~24 L/min (the timed runs are only ~10 s). On the Afridev the vane made no measurable difference (plain E Dec 10: 5.6 L/min). Likely reason (untested): bigger strokes, ~0.38 L against ~0.28 L.",
    "Bench · Handpump"
   ],
   [
-   "Handpump: more head at the outlet makes E dose from ~5.5 L/min.",
-   "Afridev bench Dec 10: Venturi E on the 3/4in E-Sig + bushing + regular 1in 90° NPT elbow. The chlorine feed line has the same slope as on the long-radius elbow (1.82 vs 1.79 mg per litre above the start flow) but starts at 5.5 instead of 7.9 L/min. Relative to 15 L/min: 0.71× at 10 L/min (was 0.45×) and 1.24× at 25 (was 1.44×). No overflow up to 25.7 L/min and no loss of pump output. Below ~7 L/min it still drops away.",
+   "Handpump: more head at the outlet makes E dose from ~5.6 L/min.",
+   "Afridev bench Dec 10: Venturi E on the 3/4in E-Sig + bushing + regular 1in 90° NPT elbow. The chlorine feed line has the same slope as on the long-radius elbow (1.82 vs 1.79 mg per litre above the start flow) but starts at 5.6 instead of 7.9 L/min. Relative to 15 L/min: 0.71× at 10 L/min (was 0.45×) and 1.24× at 25 (was 1.44×). No overflow up to 25.7 L/min and no loss of pump output. Below ~7 L/min it still drops away.",
    "Bench · Handpump"
   ],
   [
-   "Handpump: dosing starts at ~8 L/min for every Venturi.",
+   "Handpump: on the long-radius elbow, dosing starts at ~8 L/min for every Venturi.",
    "Afridev bench (A, E Dec 9; V1 Nov 23): chlorine fed per minute rises in a straight line above a start flow of 7.6 (A), 8.3 (E), 8.9 L/min (V1), so the dose follows k·(1 − Q0/Q) and the bore barely changes it. On steady pipe flow the same A doses down to 4 L/min, so the cut-off comes from the pulses (the Venturi drains between strokes). No overflow up to 29.5 L/min.",
    "Bench · Handpump"
   ],
@@ -126,7 +126,7 @@
   ],
   [
    "The NPT print raises the handpump head.",
-   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.1 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. Outlet vanes make E worse on both rigs; print without vanes.",
+   "Its 26 mm mouth feeds a flatter flow into the diffuser, which recovers less pressure. On the 1× NPT long-radius elbow E's head fills at 26.1 L/min (27.1 press-fit), so E has no margin there; A's print fills at 28.0 and overflows at 30.4 on the 1×, the same margin as E on the 1.5×. The 1.5× NPT elbow restores it: E fills at 28.1 L/min and overflows at 30.2 there. In CFD, outlet vanes cost E some head and suction; the bench later picked vaned E as the field candidate (Dec 14).",
    "Stage 3 · Handpump"
   ],
   [
@@ -141,7 +141,7 @@
   ],
   [
    "The short 1in NPT elbow is not a handpump train.",
-   "With the 1in E-Sig screwed into the McMaster 1in NPT elbow the prints fill / overflow at E 23.3 / 25.7, A 24.9 / 27.4 and V1 25.6 / 28.4 L/min: all fill at or below the Afridev's ~26 L/min. The long-radius elbow's extra drop is what keeps the head down. A 3/4in E-Sig with a 1×3/4 bushing is worse still: E 21.7 / 23.6, A 22.7 / 24.9 L/min (Dec 3).",
+   "With the 1in E-Sig screwed into the McMaster 1in NPT elbow the prints fill / overflow at E 23.3 / 25.7, A 24.9 / 27.4 and V1 25.6 / 28.4 L/min: all fill at or below the Afridev's ~26 L/min. The long-radius elbow's extra drop is what keeps the head down. A 3/4in E-Sig with a 1×3/4 bushing fills earlier still in steady CFD: E 21.7 / 23.6, A 22.7 / 24.9 L/min (Dec 3). On the bench (Dec 10–14) E on that set-up ran to 25.7 L/min in ~10 s runs, but one Afridev run overflowed after 22 s of flat-out pumping at ~24 L/min (the timed runs are only ~10 s).",
    "Stage 3 · Handpump"
   ],
   [
@@ -181,7 +181,7 @@
   ],
   [
    "Feed law and mesh are checked.",
-   "Mesh: refining the bend region moves fill/overflow ≤ 0.2 L/min; every result is independently checked by a second agent. Feed law: recalibrated on the Dec 3 bench (see the first finding); the November suction^0.73 law is kept only for the current part.",
+   "Mesh: refining the bend region moves fill/overflow ≤ 0.2 L/min; every result gets a second independent check. Feed law: recalibrated on the Dec 3 bench (see the pipe-rig finding); the November suction^0.73 law is kept only for the current part.",
    "Method & bench"
   ]
  ],
@@ -277,9 +277,9 @@
    "done"
   ],
   [
-   "Bench tests (user), compare + iterate",
+   "Bench tests, compare + iterate",
    "2026-12-01",
-   "2026-12-12",
+   "2026-12-15",
    "active"
   ],
   [
@@ -309,7 +309,13 @@
   [
    "Handpump low-flow checks: taller vanes (24 / 40 mm), plain E on the India Mark II",
    "2026-12-10",
-   "2026-12-12",
+   "2026-12-15",
+   "active"
+  ],
+  [
+   "CFD: vaned E variants on the 3/4in E-Sig + bushing set-up",
+   "2026-12-14",
+   "2026-12-15",
    "active"
   ]
  ],
@@ -373,6 +379,11 @@
    "E at 2 / 3 / 4 L/min on the pipe rig (low-flow suction)",
    "Dec 3 18:27",
    "done"
+  ],
+  [
+   "E variants on the 3/4in E-Sig + bushing + 90° set-up: 12 / 24 / 40 mm vanes, 12.5 mm throat, 20 mm outlet; fill / overflow, then 6 and 10 L/min",
+   "since Dec 14 16:48",
+   "active"
   ]
  ],
  "actions_bench": [
@@ -392,7 +403,7 @@
    "done"
   ],
   [
-   "Afridev bench: E + cross vane on the same rig, 20–95 strokes/min, 9 runs; same curve as plain E (dosing starts 5.8 vs 5.6 L/min)",
+   "Afridev bench: E + cross vane on the same rig, 20–95 strokes/min, 9 runs; same curve as plain E (dosing starts 5.8 vs 5.6 L/min); one Afridev run overflowed after 22 s of flat-out pumping at ~24 L/min (the timed runs are only ~10 s)",
    "Dec 11",
    "done"
   ],
@@ -402,18 +413,18 @@
    "active"
   ],
   [
-   "Handpump bench (Afridev): E on the 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow, 20–95 strokes/min, 14 runs; dosing starts ~5.5 L/min (was ~7.9), no overflow to 25.7 L/min",
+   "Handpump bench (Afridev): E on the 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow, 20–95 strokes/min, 14 runs; dosing starts ~5.6 L/min (was ~7.9), no overflow to 25.7 L/min",
    "Dec 10",
    "done"
   ],
   [
    "A with outlet cross vanes on the same bushing + 90° rig, 20–95 strokes/min, two readings each; then plain A on this rig to separate the vane from the head",
-   "Dec 10, in progress",
-   "active"
+   "superseded by the vaned E tests",
+   "deferred"
   ],
   [
    "Low-flow diagnostics on A (no prints): watch the dosing tube per stroke; chlorine level ~2 cm below the port; 30 cm hose hanging off the outlet; E repeat with free chlorine",
-   "after the vane check",
+   "open",
    "planned"
   ],
   [
@@ -423,7 +434,7 @@
   ],
   [
    "Needle-valve test: bleach flow at 5 / 10 / 20 / 40 cm suction",
-   "after the Afridev bench",
+   "no date",
    "deferred"
   ]
  ],
@@ -486,10 +497,6 @@
   [
    "CFD results viewer",
    "cfd/"
-  ],
-  [
-   "Lab PC status",
-   "control/"
   ],
   [
    "GitHub repository",
@@ -619,7 +626,7 @@
  "summary": [
   [
    "Recommendation",
-   "Handpump: print A on the 1× NPT elbow (V1, the earlier backup, dosed unevenly on the handpump bench); smooth the printed bore. Afridev bench Dec 9: no overflow up to 29.5 L/min, but the dose falls away below ~14 L/min (half at 10, zero at 5), so low-flow dosing is the open problem. Piped: A as well (Dec 3 bench 1.27× vs E 1.60× up to 49 L/min; bench-calibrated model A 1.74× vs E 1.81× over 6–100); 60–100 L/min bench deferred. Use a 3/4in set-up only where 1in is impossible. Mount the chlorine tank at a fixed height relative to the Venturi (its level likely sets where dosing starts; to confirm on the bench)."
+   "Handpump field candidate (Dec 14): Venturi E + 12 mm outlet cross vane on the original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow. It doses steadily above ~12 L/min; open points are dosing below 12 L/min and overflow margin (one Afridev run overflowed after 22 s of flat-out pumping at ~24 L/min (the timed runs are only ~10 s)). Earlier handpump choice: A on the 1× NPT elbow (V1, the earlier backup, dosed unevenly on the handpump bench); smooth the printed bore. Afridev bench Dec 9: no overflow up to 29.5 L/min, but the dose falls away below ~14 L/min (half at 10, zero at 5), so low-flow dosing is the open problem. Piped: A as well (Dec 3 bench 1.27× vs E 1.60× up to 49 L/min; bench-calibrated model A 1.74× vs E 1.81× over 6–100); 60–100 L/min bench deferred.  Mount the chlorine tank at a fixed height relative to the Venturi (its level likely sets where dosing starts; to confirm on the bench)."
   ],
   [
    "Piped flow",
@@ -627,7 +634,7 @@
   ],
   [
    "Handpump",
-   "Afridev bench Dec 9 (printed 1× NPT elbow, calibrated ~1 mg/L at ~15 L/min): A 0 / 0.16 / 0.49 / 1.00 / 1.19 / 1.33 / 1.56 mg/L at 5.2 / 8.3 / 10.1 / 14.4 / 18.3 / 23.9 / 29.5 L/min, no overflow; E (total chlorine) 0.09 / 0.34 / 0.78 / 1.11 / 1.18 at 5.6 / 9.9 / 13.8 / 18.7 / 24.2. Relative to 15 L/min A is the flattest from 14 to 25 L/min (1.37× vs ~1.5× for E and V1), but all three lose the dose below ~10 L/min: chlorine feed rate is a straight line that starts at ~7.6 (A), 8.3 (E) and 8.9 L/min (V1). The same A held 0.84–1.07 mg/L down to 4 L/min on the steady pipe rig, so the low-flow loss comes from the pump pulses. CFD fill margins (earlier): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (your bench), V1 on the 1× +1.9, B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4). A bigger bend lowers the Venturi and adds margin: the 1.5× (114 mm) NPT elbow is what gives E its handpump margin. The 3/4in E-Sig + 1×3/4 bushing train fills about 2 L/min earlier still (E 21.7 / 23.6, A 22.7 / 24.9 L/min). Dec 10: E on the original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow (more head than the long-radius elbow) starts dosing at ~5.5 L/min instead of ~7.9; at 10 L/min it gives 0.71× its 15 L/min dose (was 0.45×), and the 10–25 L/min swing drops from 3.2× to 1.75×. No overflow up to 25.7 L/min, same water per stroke. Dec 11–14: with a 12 mm outlet cross vane on the same rig, E on the Afridev did not change (dosing starts 5.8 vs 5.6 L/min without the vane). On the India Mark II the same vaned E starts dosing at ~4.7 L/min, reaches 0.8× its 15 L/min dose at 10.5 L/min (Afridev 11.4) and stays within 1.23–1.32 mg/L from 13.5 L/min up; it never overflowed (26 L/min timed, 30 L/min sprint)."
+   "Afridev bench Dec 9 (printed 1× NPT elbow, calibrated ~1 mg/L at ~15 L/min): A 0 / 0.16 / 0.49 / 1.00 / 1.19 / 1.33 / 1.56 mg/L at 5.2 / 8.3 / 10.1 / 14.4 / 18.3 / 23.9 / 29.5 L/min, no overflow; E (total chlorine) 0.09 / 0.34 / 0.78 / 1.11 / 1.18 at 5.6 / 9.9 / 13.8 / 18.7 / 24.2. Relative to 15 L/min A is the flattest from 14 to 25 L/min (1.37× vs ~1.5× for E and V1), but all three lose the dose below ~10 L/min: chlorine feed rate is a straight line that starts at ~7.6 (A), 8.3 (E) and 8.9 L/min (V1). The same A held 0.84–1.07 mg/L down to 4 L/min on the steady pipe rig, so the low-flow loss comes from the pump pulses. CFD fill margins (earlier): A on the 1.5× elbow +4.2, E on the 1.5× +2.1, A on the 1× +2.0 (CFD), V1 on the 1× +1.9, B on the 1× +0.7, C +0.5, E ~0, F −0.8 (fills inside the range). The short McMaster elbow with the 1in E-Sig overflows inside the pump range (E 23.3 / 25.7, A 24.9 / 27.4, V1 25.6 / 28.4). A bigger bend lowers the Venturi and adds margin: the 1.5× (114 mm) NPT elbow is what gives E its handpump margin. The 3/4in E-Sig + 1×3/4 bushing train fills about 2 L/min earlier still (E 21.7 / 23.6, A 22.7 / 24.9 L/min). Dec 10: E on the original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow (more head than the long-radius elbow) starts dosing at ~5.6 L/min instead of ~7.9; at 10 L/min it gives 0.71× its 15 L/min dose (was 0.45×), and the 10–25 L/min swing drops from 3.2× to 1.75×. No overflow up to 25.7 L/min, same water per stroke. Dec 11–14: with a 12 mm outlet cross vane on the same rig, E on the Afridev did not change (dosing starts 5.8 vs 5.6 L/min without the vane). On the India Mark II the same vaned E starts dosing at ~4.7 L/min, reaches 0.8× its 15 L/min dose at 10.5 L/min (Afridev 11.4) and stays within 1.15–1.32 mg/L from ~13.4 L/min up (1.15×; Afridev 1.27×); no overflow there (26 L/min timed, 30 L/min sprint). On the Afridev, one Afridev run overflowed after 22 s of flat-out pumping at ~24 L/min (the timed runs are only ~10 s)."
   ],
   [
    "3/4in study",
@@ -639,7 +646,7 @@
   ],
   [
    "Decisions",
-   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); all prints without vanes (re-exported 10:50 Nov 30). A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked Dec 3 (overflows). Dec 3: feed law recalibrated on the bench and A recommended for piped flow too; V1 dropped (uneven dosing on the handpump bench); focus on dosing consistency + overflow, 60–100 L/min deferred. Dec 9: A and E benched on the Afridev (no overflow); the open problem is low-flow dosing. Dec 10: more outlet head (E-Sig + bushing + 1in 90° elbow) moved E's dosing start from ~7.9 to ~5.5 L/min with no overflow; vaned A next on the same rig. Dec 14: the 12 mm cross vane did not move E's dose curve on the Afridev; the India Mark II doses ~1 L/min lower than the Afridev with the same Venturi. Taller vanes and plain E on the India Mark II next."
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); prints without vanes (until Dec 14; re-exported 10:50 Nov 30). A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked in CFD Dec 3 (overflows at ~24 L/min). Dec 3: feed law recalibrated on the bench and A recommended for piped flow too; V1 dropped (uneven dosing on the handpump bench); focus on dosing consistency + overflow, 60–100 L/min deferred. Dec 9: A and E benched on the Afridev (no overflow); the open problem is low-flow dosing. Dec 10: more outlet head (E-Sig + bushing + 1in 90° elbow) moved E's dosing start from ~7.9 to ~5.6 L/min with no overflow in ~10 s runs. Dec 14: the 12 mm cross vane did not move E's dose curve on the Afridev; the India Mark II doses ~1 L/min lower than the Afridev with the same Venturi. Field candidate chosen: vaned E on that set-up; tank height stays fixed and no check valve. CFD of E variants is running to improve dosing below 12 L/min."
   ]
  ],
  "figures": [
@@ -675,7 +682,7 @@
   ],
   [
    "bench",
-   "Venturi E: India Mark II today vs the long-radius elbow on Wednesday",
+   "Venturi E: India Mark II set-up (Dec 14) vs the long-radius elbow (Dec 9)",
    "home/upd1_E_today_vs_wed_LR_2026-12-14.png",
    "Orange: E + 12 mm cross vane on the India Mark II with the E-Sig + bushing + 1in 90° elbow (Mon Dec 14). Gold: plain E on the Afridev with the printed 1in NPT long-radius elbow (Wed Dec 9). Dosing now starts at ~4.7 L/min instead of ~7.9, and the 10–25 L/min swing drops from ~3.2× to ~1.5×. Pump, fittings and vane all changed, so this is the combined change; Dec 9 stock was not recorded, so compare the right panel.",
    "dec14",
@@ -685,7 +692,7 @@
    "bench",
    "Venturi E: three set-ups on the same rig (vane, no vane, two pumps)",
    "home/upd2_E_three_setups_2026-12-14.png",
-   "Purple: plain E, Afridev, Thu Dec 10. Blue: E + 12 mm cross vane, Afridev, Fri Dec 11. Orange: E + cross vane, India Mark II, Mon Dec 14. On the Afridev the vane and no-vane lines overlap (dosing starts 5.6 vs 5.8 L/min); the India Mark II keeps dosing ~1 L/min lower (4.7) and is flatter above 13 L/min. Points joined in order of flow; total chlorine; rig all three days: original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow.",
+   "Purple: plain E, Afridev, Thu Dec 10. Blue: E + 12 mm cross vane, Afridev, Fri Dec 11. Orange: E + cross vane, India Mark II, Mon Dec 14. On the Afridev the vane and no-vane curves agree within scatter (dosing starts 5.6 vs 5.8 L/min); the India Mark II keeps dosing ~1 L/min lower (4.7) and is flatter above 13 L/min. Points joined in order of flow; total chlorine; rig all three days: original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow.",
    "dec14",
    0
   ],
@@ -693,7 +700,7 @@
    "bench",
    "India Mark II vs the steady pipe rig",
    "home/upd3_E_indiaMkII_vs_pipe_2026-12-14.png",
-   "Grey: Venturi E on the steady pipe rig (Dec 3, 1in pipe + McMaster 1in NPT elbow, free chlorine). Orange: E + cross vane on the India Mark II. Both relative to their own 15 L/min dose. Right: side by side at the pipe-test flow rates, read off the joined points. Below ~7 L/min the handpump falls away while the pipe rig keeps dosing; from ~12 L/min up it stays within about ±20 % of the pipe rig (1.19× at 19.5, 0.97× at 25.5, 0.90× at 30 L/min).",
+   "Grey: Venturi E on the steady pipe rig (Dec 3, 1in pipe + McMaster 1in NPT elbow, free chlorine). Orange: E + cross vane on the India Mark II. Both relative to their own 15 L/min dose. Right: side by side at the pipe-test flow rates, read off the joined points. Below ~12 L/min the handpump falls away while the pipe rig keeps dosing; from ~12 L/min up it stays within about ±20 % of the pipe rig (1.19× at 19.5, 0.97× at 25.5, 0.90× at 30 L/min).",
    "dec14",
    0
   ],
@@ -709,7 +716,7 @@
    "bench",
    "Chlorine feed rate on the three set-ups",
    "home/upd5_E_feed_2026-12-14.png",
-   "Chlorine fed per minute (dose × flow). Each line meets zero where dosing starts: plain E Afridev 5.6, vaned E Afridev 5.8, vaned E India Mark II 4.7 L/min (from a k(1 − Q0/Q) fit to runs 7–27 L/min).",
+   "Chlorine fed per minute (dose × flow). Fitted start of dosing (the fit itself is not drawn): plain E Afridev 5.6, vaned E Afridev 5.8, vaned E India Mark II 4.7 L/min (from a k(1 − Q0/Q) fit to runs 7–27 L/min).",
    "dec14",
    1
   ],
@@ -717,7 +724,7 @@
    "bench",
    "E + cross vane · India Mark II · Mon Dec 14: chlorine against flow",
    "home/upd_dose_vaneE_indiaMkII_2026-12-14.png",
-   "15 runs, 10–95 strokes/min, plus a flat-out sprint at 30.2 L/min. Points joined in order of flow; total chlorine; rig all three days: original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow.",
+   "15 runs, 10–95 strokes/min, including a flat-out sprint at 30.2 L/min. Points joined in order of flow; total chlorine; rig all three days: original 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow.",
    "dec14",
    1
   ],
@@ -1038,7 +1045,7 @@
    ],
    [
     "Handpump: 3/4in E-Sig + 1×3/4 bushing + McMaster elbow + NPT print",
-    "your request 12-02; complete 12-03 15:53: fill / overflow E 21.7 / 23.6, A 22.7 / 24.9 L/min (about 2 L/min earlier than with the 1in E-Sig): both overflow inside the pump range. A slim printed 3/4→1in adapter instead of the bushing (E, 20 / 30 L/min, Dec 2) behaves the same",
+    "complete 12-03 15:53: fill / overflow E 21.7 / 23.6, A 22.7 / 24.9 L/min (about 2 L/min earlier than with the 1in E-Sig): both overflow inside the pump range in steady CFD (bench: see Dec 10–14). A slim printed 3/4→1in adapter instead of the bushing (E, 20 / 30 L/min, Dec 2) behaves the same",
     [
      [
       "done 20–35",
@@ -1247,20 +1254,20 @@
     ]
    ]
   ],
-  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review round done Dec 2 05:26 (mesh, roughness, nozzle, V1 doses); 3/4in E-Sig + bushing train done Dec 3 15:53; E on the pipe rig also at 2 / 3 / 4 L/min (Dec 3 18:27); lab PC idle. Updated at each post."
+  "note": "Every design on every train, 3-D CFD, same settings. Current part: its own 3/4in E-Sig train 6–100 L/min (done); the 3/4in study runs it on 3/4in long-radius elbows (R 42 / 63 / 84 mm). Review round done Dec 2 05:26 (mesh, roughness, nozzle, V1 doses); 3/4in E-Sig + bushing train done Dec 3 15:53; E on the pipe rig also at 2 / 3 / 4 L/min (Dec 3 18:27); E variants on the 3/4in E-Sig + bushing train running since Dec 14 16:48. Updated at each post."
  },
  "fig_groups": [
   [
    "dec14",
    "Dec 11–14 · Vaned E: India Mark II vs Afridev",
    "E + 12 mm cross vane on both pumps, plain E as the no-vane baseline, against the pipe rig",
-   "The India Mark II keeps dosing ~1 L/min lower than the Afridev with the same Venturi (4.7 vs 5.8 L/min) and is flatter at the top; on the Afridev the 12 mm vane made no measurable difference."
+   "The India Mark II keeps dosing ~1 L/min lower than the Afridev with the same Venturi (4.7 vs 5.8 L/min) and is flatter at the top; on the Afridev the 12 mm vane made no measurable difference, and one Afridev run overflowed after 22 s of flat-out pumping at ~24 L/min (the timed runs are only ~10 s)."
   ],
   [
    "dec10",
    "Dec 10 · E: E-Sig + bushing + 1in 90° elbow vs the long-radius elbow",
    "Afridev handpump",
-   "More head at the outlet moved E's dosing start from ~7.9 to ~5.5 L/min, with no overflow up to 25.7 L/min and no loss of pump output."
+   "More head at the outlet moved E's dosing start from ~7.9 to ~5.6 L/min, with no overflow up to 25.7 L/min in ~10 s runs and no loss of pump output."
   ],
   [
    "dec09",

@@ -460,7 +460,7 @@
  "categories": [
   [
    "Test prints (bench only)",
-   "Diagnostic prints for the handpump low-flow question. Not part of the recommended set: the design stays vane-free unless the bench says otherwise. E + cross vane at 12 / 24 / 40 mm tall tests whether a longer vane steadies low-flow dosing more (same blades, only the height changes). A + cross vanes is compared with the plain A at 20 / 27.5 / 35 strokes/min. Section preview of the A vanes: cad/rig/preview_vaned_A_fixed_vs_old.png.",
+   "Diagnostic prints for the handpump low-flow question. The 12 mm vaned E is the field candidate (Dec 14); the other vaned prints are for bench tests. E + cross vane at 12 / 24 / 40 mm tall tests whether a longer vane steadies low-flow dosing more (same blades, only the height changes). A + cross vanes is compared with the plain A at 20 / 27.5 / 35 strokes/min. Section preview of the A vanes: cad/rig/preview_vaned_A_fixed_vs_old.png.",
    [
     "Test prints (Dec 11–14): Venturi E with an outlet cross vane, 12 / 24 / 40 mm tall, bench check only",
     "Test print (Dec 10): Venturi A with outlet cross vanes, bench check only"
