@@ -71,7 +71,7 @@
   },
   {
    "group": "Venturis, 1in NPT male (A / B / C / E / F / V1), no outlet vanes: fit the pipe rig AND the NPT long-radius elbows",
-   "name": "A (NPT, recommended): 13.5 mm throat, 22 mm outlet nozzle, port 9 mm higher; 1in NPT male 15 mm, 26 mm mouth for the first 4.5-7 mm",
+   "name": "A (NPT, recommended for piped flow): 13.5 mm throat, 22 mm outlet nozzle, port 9 mm higher; 1in NPT male 15 mm, 26 mm mouth for the first 4.5-7 mm",
    "file": "TuriTap_HP_A_t13.5_n22_portUp_NPT1.step",
    "path": "docs/cad/rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1.step",
    "step": "cad/rig/TuriTap_HP_A_t13.5_n22_portUp_NPT1.step",
