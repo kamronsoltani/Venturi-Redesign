@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 08:45 PST",
+ "updated": "2026-12-15 10:29 PST",
  "today": "2026-12-14",
  "strip": [
   [
@@ -10,7 +10,7 @@
   [
    "Lab PC",
    "Running: longer runs",
-   "E variants done (30 cases); 20–30 L/min cases being run twice as long to settle the overflow flows"
+   "E variants done (30 cases); overflow flows settled; now the 6 / 10 L/min cases and Prototype A, until ~14:20"
   ],
   [
    "Next result",
@@ -101,7 +101,7 @@
   ],
   [
    "E variants: a narrower throat overflows sooner and barely helps suction at low flow; a tighter outlet is worse on both.",
-   "Steady CFD on the field set-up. The 12.5 mm throat overflows at 21.5 L/min against 22.3 for the field candidate, and adds only 3–6 % port suction at 6–10 L/min. The 20 mm outlet overflows at 21.0 (provisional) and pulls less at every flow. Vanes of 12, 24 and 40 mm give about the same suction; the 12 mm vane costs 1.1 L/min of overflow flow against plain E. Handpump flow is pulsed, so low-flow dosing has to be settled by a stroke model and the bench.",
+   "Steady CFD on the field set-up. The 12.5 mm throat overflows at 21.5 L/min against 22.3 for the field candidate, and adds only 3–6 % port suction at 6–10 L/min. The 20 mm outlet overflows at 20.9 and pulls less at every flow. Vanes of 12, 24 and 40 mm give about the same suction; the 12 mm vane costs 1.1 L/min of overflow flow against plain E. Handpump flow is pulsed, so low-flow dosing has to be settled by a stroke model and the bench.",
    "CFD · Handpump"
   ],
   [
@@ -392,12 +392,12 @@
   ],
   [
    "Longer runs (4000 iterations) of the 20 / 25 / 30 L/min cases to settle the overflow flows",
-   "due Dec 15 ~10:30",
-   "active"
+   "Dec 15",
+   "done"
   ],
   [
    "Longer runs: 6 / 10 L/min of plain E, vaned E and the 12.5 mm throat, and Prototype A at 20 / 25 / 30",
-   "due Dec 15 ~14:00",
+   "due Dec 15 ~14:20",
    "active"
   ],
   [
@@ -680,7 +680,7 @@
    "stage3",
    "Venturi E variants: overflow and suction (Dec 15)",
    "home/eopt_steady_2026-12-15.png",
-   "Steady-flow 3-D CFD on the 3/4in E-Sig + bushing + 1in 90° elbow. Overflow flow: plain E 23.4, E + 12 mm vane (field candidate) 22.3, 24 mm vane 22.3 (provisional), 40 mm vane 22.7 (provisional), 12.5 mm throat + vane 21.5, 20 mm outlet + vane 21.0 (provisional) L/min. Left panel leaves out the 24 and 40 mm vanes (they overlap the 12 mm); the right panel leaves out the 24 mm. The 12.5 mm throat pulls 13–17 % harder at 20–30 L/min but only 6 % at 10 and 3 % at 6. Steady flow cannot show how the Venturi drains between pump strokes, so this does not rank low-flow dosing."
+   "Steady-flow 3-D CFD on the 3/4in E-Sig + bushing + 1in 90° elbow. Overflow flow: plain E 23.4, E + 12 mm vane (field candidate) 22.3, 24 mm vane 22.2, 40 mm vane 22.6, 12.5 mm throat + vane 21.5, 20 mm outlet + vane 20.9 L/min. Left panel leaves out the 24 and 40 mm vanes (24 mm overlaps the 12 mm; 40 mm is ~0.6 cm lower at 20 and 25 L/min); the right panel leaves out the 24 mm. The 12.5 mm throat pulls 13–17 % harder at 20–30 L/min but only 6 % at 10 and 3 % at 6. Steady flow cannot show how the Venturi drains between pump strokes, so this does not rank low-flow dosing."
   ],
   [
    "stage3",

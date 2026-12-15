@@ -2,18 +2,18 @@
  {
   "id": "2026-12-15-eopt",
   "date": "2026-12-15",
-  "time": "08:45",
+  "time": "10:29",
   "tag": "CFD",
   "title": "Venturi E variants: no better bore found in steady flow; low-flow dosing needs a pulsed-flow test",
-  "tldr": "Five vaned versions of Venturi E and plain E on the field set-up (3/4in E-Sig + bushing + 1in 90° elbow), 6–30 L/min. A 12.5 mm throat or a 20 mm outlet overflows sooner than the field candidate (21.5 and 21.0 (provisional) against 22.3 L/min) ; the narrower throat adds only a little suction below 12 L/min and the tighter outlet loses some. Vane length (12 / 24 / 40 mm) hardly matters in steady flow.",
+  "tldr": "Five vaned versions of Venturi E and plain E on the field set-up (3/4in E-Sig + bushing + 1in 90° elbow), 6–30 L/min. A 12.5 mm throat or a 20 mm outlet overflows sooner than the field candidate (21.5 and 20.9 against 22.3 L/min); the narrower throat adds only a little suction below 12 L/min and the tighter outlet loses some. Vane length (12 / 24 / 40 mm) matters little in steady flow: the 40 mm vane overflows about 0.4 L/min later, with no clear trend with length.",
   "body": [
    [
     "list",
     [
-     "Head starts to fill / overflows, L/min: plain E 21.4 / 23.4; E + 12 mm vane 20.4 / 22.3; 24 mm 20.4 / 22.3 (provisional); 40 mm 20.7 / 22.7 (provisional); 12.5 mm throat + vane 19.6 / 21.5; 20 mm outlet + vane 19.3 / 21.0 (provisional).",
-     "Port suction at 6 / 10 / 20 / 25 / 30 L/min, kPa: plain E 1.22 / 1.60 / 3.26 / 4.40 / 5.98; 12 mm vane 1.19 / 1.53 / 3.06 / 4.17 / 5.65; 24 mm 1.19 / 1.53 / 3.06 / 4.14 / 5.56; 40 mm 1.19 / 1.50 / 3.12 / 4.26 / 5.62; 12.5 mm throat 1.23 / 1.62 / 3.47 / 4.86 / 6.62; 20 mm outlet 1.16 / 1.46 / 2.84 / 3.82 / 5.09. From the longer runs where they are finished; 6 and 10 L/min are from 2000 iterations, so compare shapes by the percentages in the plot (like for like), not by this list.",
+     "Head starts to fill / overflows, L/min: plain E 21.4 / 23.4; E + 12 mm vane 20.4 / 22.3; 24 mm 20.4 / 22.2; 40 mm 20.7 / 22.6; 12.5 mm throat + vane 19.6 / 21.5; 20 mm outlet + vane 19.1 / 20.9.",
+     "Port suction at 6 / 10 / 20 / 25 / 30 L/min, kPa: plain E 1.22 / 1.60 / 3.26 / 4.40 / 5.98; 12 mm vane 1.19 / 1.53 / 3.06 / 4.17 / 5.65; 24 mm 1.19 / 1.53 / 3.06 / 4.15 / 5.59; 40 mm 1.19 / 1.50 / 3.12 / 4.26 / 5.64; 12.5 mm throat 1.23 / 1.62 / 3.47 / 4.86 / 6.62; 20 mm outlet 1.16 / 1.46 / 2.83 / 3.81 / 5.08. From the longer runs where they are finished; 6 and 10 L/min are from 2000 iterations, so compare shapes by the percentages in the plot (like for like), not by this list.",
      "About 1 kPa of the suction is the water column below the port and does not depend on the throat, which is why a narrower throat helps least at low flow.",
-     "Settling: levels were still moving at 2000 iterations (vaned E at 20 L/min rose 1.1 cm), so the 20–30 L/min cases are run to 4000. Numbers marked provisional can move by ~0.5 L/min; the rest are settled.",
+     "Settling: levels were still moving at 2000 iterations (vaned E at 20 L/min rose 1.1 cm), so the 20–30 L/min cases are run to 4000. All six are settled.",
      "Limit: a handpump pulses. Steady CFD cannot show the Venturi draining between strokes, the likely reason the dose drops below 12 L/min, so it does not rank low-flow dosing. One vaned E run on the Afridev overflowed after 22 s flat out at ~24 L/min (Dec 11).",
      "Plot (Results → Handpump CFD): home/eopt_steady_2026-12-15.png."
     ]
