@@ -107,7 +107,19 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 .cat:first-of-type{margin-top:4px}
 .cat h2{margin:0;font-size:18px;color:var(--navy)}
 .cat span{color:var(--mute);font-size:13.5px}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:16px;margin:0 0 16px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:16px;margin:0 0 16px}
+.rsec{display:none}.rsec.on{display:block}
+#rchips{margin-bottom:10px}
+.fgroup{border:1px solid var(--line);border-radius:6px;background:#fff;margin:0 0 12px}
+.fgroup>summary{list-style:none;cursor:pointer;padding:11px 14px 11px 32px;position:relative}
+.fgroup>summary::-webkit-details-marker{display:none}
+.fgroup>summary::before{content:"▸";color:var(--mute);position:absolute;left:14px;top:12px}.fgroup[open]>summary::before{content:"▾"}
+.fgroup>summary b{font-size:15.5px;color:var(--navy)}
+.fgroup>summary span{color:var(--mute);font-size:13px;display:block;margin-top:2px}
+.fgroup>summary em{display:inline-block;margin-left:8px;vertical-align:2px;font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--blue);border-radius:10px;padding:1px 8px}
+.fgroup>.gb{padding:0 14px 6px;border-top:1px solid var(--soft)}
+.fgroup .gnote{font-size:13.5px;margin:10px 0 12px;color:var(--ink2)}
+.fgroup .more{margin:0 0 12px}.fgroup .more>summary{cursor:pointer;font-weight:600;font-size:13.5px;color:var(--blue);margin:0 0 10px}
 .figs .panel{margin:0}
 .figs img{display:block;width:100%;height:auto;border:1px solid var(--soft);background:#fff}
 .figs .cap{font-size:13px;color:var(--mute);margin:8px 0 0}
@@ -168,9 +180,21 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 <section class="view" id="v-results">
   <div class="chips" id="rchips"></div>
 
-  <div class="cat" id="c-matrix"><h2>Test matrix</h2><span>every design on every train (all CFD runs complete)</span></div>
-  <div class="panel"><h2>Design × train coverage <small>3-D CFD</small></h2><div class="pb"><div class="tw"><table id="matrixT"></table></div><p class="note" id="matrixNote"></p></div></div>
+  <div class="rsec" data-sec="bench">
+  <div class="cat" id="c-bench"><h2>Bench tests</h2><span>handpump and pipe-rig tests, newest first · click a test to open it</span></div>
+  <div class="figs" data-cat="bench"></div>
+  <details class="fgroup" id="fg-nov"><summary><b>Nov 23 and earlier · V1 bench and the current part</b><span>V1 on the handpump and piped; model check of the current part; all bench points in one table</span></summary><div class="gb" style="padding-top:12px">
+  <div class="grid2" style="margin-bottom:16px">
+    <div class="panel"><h2>Model check: current part on steady pipe flow</h2><div class="pb"><div id="r0"></div>
+      <p class="note" id="r0note"></p></div></div>
+    <div class="panel"><h2>Bench: V1 handpump + piped (Nov 23)</h2><div class="pb"><div id="r4"></div>
+      <p class="note">Dark band: ideal 0.3–0.8 mg/L. Light band: acceptable 0.1–1.5 mg/L.</p></div></div>
+  </div>
+  <div class="panel"><h2>Bench data <small id="benchNote"></small></h2><div class="pb"><div class="tw"><table id="benchT"></table></div></div></div>
+  </div></details>
+  </div>
 
+  <div class="rsec" data-sec="stage3">
   <div class="cat" id="c-stage3"><h2>Stage 3 · Handpump</h2><span>long-radius reducer, E-Sig trains, pulse model, bend radius</span></div>
   <div class="figs" data-cat="stage3"></div>
   <div class="grid2">
@@ -179,32 +203,34 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
     <div class="panel"><h2>Port suction vs flow <small>same trains</small></h2><div class="pb"><div id="r3"></div>
       <p class="note">All-round mean at the port. Suction draws the chlorine; at low flow it is set by the water column below the port.</p></div></div>
   </div>
+  </div>
 
+  <div class="rsec" data-sec="stage2">
   <div class="cat" id="c-stage2"><h2>Stage 2 · Pipe rig</h2><span>straight 1" pipe → 1" NPT elbow → Venturi, 6–100 L/min</span></div>
   <div class="figs" data-cat="stage2"></div>
   <div class="panel"><h2>Relative dose vs flow <small>3-D CFD on the pipe rig (current part: its own 3/4" train)</small></h2><div class="pb"><div id="r1"></div>
     <p class="note">Dose ∝ (port suction − 0.82 kPa)<sup>0.67</sup> ÷ flow for the 1in prints (bench-calibrated Dec 3; the current part keeps its own suction<sup>0.73</sup> bench law); needle valve fixed; port-side ±15° sector; each design scaled to its own minimum. Below the red line one needle setting stays within 0.3–0.8 mg/L.</p></div></div>
+  </div>
 
+  <div class="rsec" data-sec="stage1">
   <div class="cat" id="c-stage1"><h2>Stage 1 · Venturi shapes (2-D)</h2><span>throat, outlet nozzle, port position, cones</span></div>
   <div class="figs" data-cat="stage1"></div>
   <div class="panel" id="r1panel" style="display:none"><h2>Round 1 shapes (2-D) <small>ranked by piped dose spread</small></h2><div class="pb"><div class="tw"><table id="r1t"></table></div></div></div>
-
-  <div class="cat" id="c-bench"><h2>Bench data &amp; model check</h2><span>does the CFD + feed law reproduce the bench?</span></div>
-  <div class="figs" data-cat="bench"></div>
-  <div class="grid2" style="margin-bottom:16px">
-    <div class="panel"><h2>Model check: current part on steady pipe flow</h2><div class="pb"><div id="r0"></div>
-      <p class="note" id="r0note"></p></div></div>
-    <div class="panel"><h2>Bench: V1 handpump + piped (Nov 23)</h2><div class="pb"><div id="r4"></div>
-      <p class="note">Dark band: ideal 0.3–0.8 mg/L. Light band: acceptable 0.1–1.5 mg/L.</p></div></div>
   </div>
-  <div class="panel"><h2>Bench data <small id="benchNote"></small></h2><div class="pb"><div class="tw"><table id="benchT"></table></div></div></div>
 
+  <div class="rsec" data-sec="designs">
   <div class="cat" id="c-designs"><h2>Designs &amp; bore profiles</h2><span>every design in one table</span></div>
   <div class="panel"><h2>Design comparison <small>3-D CFD; highlighted row = existing part</small></h2><div class="pb"><div class="tw"><table id="des"></table></div>
     <p class="note">Spread = highest ÷ lowest dose on piped flow, measured points only (no extrapolation). Candidates and V1: piped on the pipe rig, level on the 1" long-radius reducer. V1–V12: older 1" long-radius runs (piped spread to the flows run). Overflow = steady flow at which the Afridev level reaches +5.8 cm.</p></div></div>
   <div class="panel"><h2>Bore profiles <small>diameter along the flow, inlet face at 0 mm</small></h2><div class="pb"><div id="prof"></div>
     <p class="note">Station points joined by straight lines (fillets not drawn). The current part has a 3/4" inlet; the rest a 1" inlet. Click legend entries to compare.</p></div></div>
+  </div>
+
+  <div class="rsec" data-sec="matrix">
+  <div class="cat" id="c-matrix"><h2>Test matrix</h2><span>every design on every train (all CFD runs complete)</span></div>
+  <div class="panel"><h2>Design × train coverage <small>3-D CFD</small></h2><div class="pb"><div class="tw"><table id="matrixT"></table></div><p class="note" id="matrixNote"></p></div></div>
   <p class="note">Charts: click a legend entry to hide or show a design; hover a point for its value.</p>
+  </div>
 </section>
 
 <section class="view" id="v-schedule">
@@ -232,7 +258,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 30px}
 const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const CLR={"Current part":"#24292f","E":"#7a3fb0","A":"#cf222e","E (NPT print)":"#c297ff","A (NPT print)":"#ff8f8f","F (NPT print)":"#7ee2a8","C (NPT print)":"#e3b341","E (NPT, 1.5× elbow)":"#8a5cd6","A (NPT, 1.5× elbow)":"#e05a5a","V1 (NPT print)":"#5b9bd5","B (NPT print)":"#b07a5e","F":"#1a7f37","C":"#b8860b","V1":"#0b5cad","V1 (older lr run)":"#6ea8de","V2":"#d55e00","V3":"#2da44e","V4":"#bf8700","V12":"#a371f7","V11t":"#e7298a","V10":"#8c564b"};
 const OLD=["V1 (older lr run)","V2","V3","V4","V12","V11t","V10"];
-const RCATS=[["matrix","Test matrix"],["bench","Bench & model check"],["stage3","Stage 3 · Handpump"],["stage2","Stage 2 · Pipe rig"],["stage1","Stage 1 · 2-D shapes"],["designs","Designs & bore profiles"]];
+const RCATS=[["bench","Bench tests"],["stage3","Handpump CFD"],["stage2","Pipe-rig CFD"],["stage1","2-D shapes"],["designs","Designs & bore profiles"],["matrix","Test matrix"]];
 const LBL={done:"Done",active:"In progress",planned:"Planned",open:"Open",pass:"Pass",fail:"Not met",rule:"Rule"};
 const st=s=>`<span class="st ${s}">${LBL[s]||esc(s)}</span>`;
 const fmtD=d=>new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric",timeZone:"UTC"});
@@ -287,7 +313,10 @@ function route(){const parts=(location.hash||"#overview").slice(1).split("/");
   if(v==="cad")cadInit();
   const el=parts[1]&&$("u-"+parts[1]),rc=parts[1]&&$("c-"+parts[1]);
   if(v==="updates"&&el){el.querySelector("details").open=true;el.scrollIntoView();}
-  else if(v==="results"&&rc){setTimeout(()=>rc.scrollIntoView(),30);}
+  else if(v==="results"){const k=RCATS.some(r=>r[0]===parts[1])?parts[1]:"bench";
+    document.querySelectorAll(".rsec").forEach(x=>x.classList.toggle("on",x.dataset.sec===k));
+    document.querySelectorAll("#rchips a").forEach(x=>x.classList.toggle("on",x.getAttribute("href")==="#results/"+k));
+    const g=parts[2]&&$("fg-"+parts[2]);if(g){g.open=true;setTimeout(()=>g.scrollIntoView(),30);}else scrollTo(0,0);}
   else scrollTo(0,0);}
 addEventListener("hashchange",route);
 
@@ -321,7 +350,11 @@ Promise.all(["home/status.json","home/updates.json","home/charts.json"].map(u=>f
   $("find").innerHTML=fc.map(c=>`<div class="find-cat">${esc(c)}</div><ol class="find">${S.findings.filter(f=>(f[2]||"General")===c).map(([a,b])=>`<li><b>${esc(a)}</b> ${esc(b)}</li>`).join("")}</ol>`).join("");
   // results: category chips + figures from status.json
   $("rchips").innerHTML=RCATS.map(([k,t])=>`<a href="#results/${k}">${esc(t)}</a>`).join("");
-  (S.figures||[]).forEach(([c,t,src,cap])=>{const box=document.querySelector(`.figs[data-cat="${c}"]`);if(!box)return;
+  // bench figures: one collapsible group per test (status.json "fig_groups"), newest first; figure[4] = group id, figure[5] = 1 for "more plots"
+  const fg=$("fg-nov");(S.fig_groups||[]).forEach(([id,t,sub,note],i)=>{const n=(S.figures||[]).filter(f=>f[4]===id).length;
+    fg.insertAdjacentHTML("beforebegin",`<details class="fgroup" id="fg-${esc(id)}"${i===0?" open":""}><summary><b>${esc(t)}</b>${i===0?"<em>latest</em>":""}<span>${esc(sub)} · ${n} plot${n===1?"":"s"}</span></summary><div class="gb">${note?`<p class="gnote">${esc(note)}</p>`:""}<div class="figs" data-g="${esc(id)}"></div><details class="more" hidden><summary>More plots</summary><div class="figs" data-gm="${esc(id)}"></div></details></div></details>`);});
+  (S.figures||[]).forEach(([c,t,src,cap,g,more])=>{const box=g?document.querySelector(more?`.figs[data-gm="${g}"]`:`.figs[data-g="${g}"]`):document.querySelector(`.figs[data-cat="${c}"]`);if(!box)return;
+    if(more){const d=box.closest(".more");d.hidden=false;const k=box.children.length+1;d.querySelector("summary").textContent=`More plots (${k})`;}
     box.insertAdjacentHTML("beforeend",`<div class="panel"><h2>${esc(t)}</h2><div class="pb"><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(t)}" loading="lazy"></a><p class="cap">${esc(cap)}</p></div></div>`);});
   const D=C.designs,ser=(key,names)=>D.filter(d=>!names||names.includes(d.name)).map(d=>({name:d.name,color:CLR[d.name]||"#444",pts:d[key]||[]})).filter(s=>s.pts.length);
   const doseOpt=(id,names)=>({id,aria:"Relative dose vs flow",x:[6,60],xlog:true,xt:[6,10,20,30,40,60],y:[1,3.6],yt:[1,1.5,2,2.5,3,3.5],xl:"flow, L/min (log scale)",yl:"relative dose",unit:"×",
