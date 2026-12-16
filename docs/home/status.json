@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 16:44 PST",
+ "updated": "2026-12-15 20:43 PST",
  "today": "2026-12-14",
  "strip": [
   [
@@ -192,7 +192,7 @@
  ],
  "gantt": [
   [
-   "Early 2-D + 3-D studies, threaded CAD",
+   "Early 2-D + 3-D studies, CAD",
    "2026-11-12",
    "2026-11-24",
    "done"
