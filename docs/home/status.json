@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 11:14 PST",
+ "updated": "2026-12-16 12:44 PST",
  "today": "2026-12-16",
  "strip": [
   [
@@ -14,8 +14,8 @@
   ],
   [
    "Next result",
-   "Bench, Dec 16: E with 24 / 40 mm vanes, and plain E on the India Mark II",
-   "Then the stroke-by-stroke drain model of the Venturi"
+   "Stroke-by-stroke drain model of the Venturi",
+   "To find what cuts the dose off at low flow on a handpump"
   ],
   [
    "Bench test",
@@ -70,7 +70,7 @@
     "Handpump dose",
     "0.1–1.5 mg/L (ideal 0.3–0.8)",
     "–",
-    "0.31–1.32 (bench)",
+    "0.31–1.46 (bench)",
     "Vaned E (field candidate), total chlorine: 1.15–1.32 mg/L from ~13.4 L/min up on the India Mark II, 1.07–1.36 on the Afridev, but 0–0.24 at 5–6 L/min and ~0.6 at 8–9. A on the 1× NPT elbow (Dec 9): 0.49 at 10, 1.00 at 14 and 1.56 mg/L at 29.5 L/min",
     "open"
    ],
@@ -312,10 +312,10 @@
    "done"
   ],
   [
-   "Handpump low-flow checks: taller vanes (24 / 40 mm), plain E on the India Mark II",
+   "Handpump low-flow checks: taller vanes (24 / 40 mm), Afridev",
    "2026-12-16",
    "2026-12-16",
-   "active"
+   "done"
   ],
   [
    "CFD: vaned E variants on the 3/4in E-Sig + bushing set-up",
@@ -428,9 +428,14 @@
    "done"
   ],
   [
-   "Taller cross vanes (24 / 40 mm) on E, and plain E on the India Mark II",
+   "Taller cross vanes (24 / 40 mm) on E, Afridev: stopped early after 10 runs, up to 14.6 L/min; no clear dose gain over the 12 mm vane or no vane; overflow not tested",
    "Dec 16",
-   "active"
+   "done"
+  ],
+  [
+   "Plain E on the India Mark II (separates the pump from the vane): not run, the pump broke on Dec 16",
+   "after repair",
+   "deferred"
   ],
   [
    "Handpump bench (Afridev): E on the 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow, 20–95 strokes/min, 14 runs; dosing starts ~5.5 L/min (was ~7.9), no overflow to 25.7 L/min",
@@ -666,7 +671,7 @@
   ],
   [
    "Decisions",
-   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); prints without vanes (until Dec 14; re-exported 10:50 Nov 30). A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked in CFD Dec 3 (E overflows at ~23.4 L/min). Dec 3: feed law recalibrated on the bench and A recommended for piped flow too; V1 dropped (uneven dosing on the handpump bench); focus on dosing consistency + overflow, 60–100 L/min deferred. Dec 9: A and E benched on the Afridev (no overflow); the open problem is low-flow dosing. Dec 10: more outlet head (E-Sig + bushing + 1in 90° elbow) moved E's dosing start from ~7.9 to ~5.5 L/min with no overflow in ~10 s runs. Dec 14: the 12 mm cross vane did not move E's dose curve on the Afridev; the India Mark II doses ~1 L/min lower than the Afridev with the same Venturi. Field candidate chosen: vaned E on that set-up; tank height stays fixed and no check valve. Dec 15: steady CFD of E variants found no better bore (narrower throat and tighter outlet overflow sooner); next a stroke-by-stroke drain model, and the 24 / 40 mm vanes on the bench."
+   "Decided: handpump bench on the 1× NPT elbow (A is the print with margin there); prints without vanes (until Dec 14; re-exported 10:50 Nov 30). A and E benched on the pipe rig Dec 2–3; 3/4in E-Sig + bushing checked in CFD Dec 3 (E overflows at ~23.4 L/min). Dec 3: feed law recalibrated on the bench and A recommended for piped flow too; V1 dropped (uneven dosing on the handpump bench); focus on dosing consistency + overflow, 60–100 L/min deferred. Dec 9: A and E benched on the Afridev (no overflow); the open problem is low-flow dosing. Dec 10: more outlet head (E-Sig + bushing + 1in 90° elbow) moved E's dosing start from ~7.9 to ~5.5 L/min with no overflow in ~10 s runs. Dec 14: the 12 mm cross vane did not move E's dose curve on the Afridev; the India Mark II doses ~1 L/min lower than the Afridev with the same Venturi. Field candidate chosen: vaned E on that set-up; tank height stays fixed and no check valve. Dec 15: steady CFD of E variants found no better bore (narrower throat and tighter outlet overflow sooner); next a stroke-by-stroke drain model. Dec 16: the 24 / 40 mm vanes did not raise the dose on the Afridev (short test, up to 14.6 L/min)."
   ]
  ],
  "figures": [
@@ -734,7 +739,7 @@
    "bench",
    "Afridev vs India Mark II: flow and water per stroke",
    "home/upd4_E_pumps_strokes_2026-12-14.png",
-   "The India Mark II moves ~0.36–0.41 L per stroke at 15–50 strokes/min against ~0.26–0.32 L on the Afridev, so it reaches a given flow with fewer, bigger strokes (the likely reason it doses at lower flow; untested). At 80–95 strokes/min both fall to ~0.26 L per stroke: the person, not the pump, sets the top flow. The two flat-out sprint runs are left out (stroke counts not from the metronome).",
+   "The India Mark II moves ~0.36–0.41 L per stroke at 15–50 strokes/min against ~0.26–0.32 L on the Afridev, so it reaches a given flow with fewer, bigger strokes (the likely reason it doses at lower flow; untested). At 80–95 strokes/min both fall to ~0.25–0.28 L per stroke: the person, not the pump, sets the top flow. The two flat-out sprint runs are left out (stroke counts not from the metronome).",
    "dec14",
    0
   ],
