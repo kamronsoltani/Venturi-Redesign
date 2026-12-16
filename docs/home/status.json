@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 14:07 PST",
+ "updated": "2026-12-15 16:44 PST",
  "today": "2026-12-14",
  "strip": [
   [
@@ -313,15 +313,15 @@
   ],
   [
    "Handpump low-flow checks: taller vanes (24 / 40 mm), plain E on the India Mark II",
-   "2026-12-10",
    "2026-12-15",
-   "active"
+   "2026-12-15",
+   "planned"
   ],
   [
    "CFD: vaned E variants on the 3/4in E-Sig + bushing set-up",
    "2026-12-14",
    "2026-12-15",
-   "active"
+   "done"
   ]
  ],
  "actions_lab": [
@@ -430,7 +430,7 @@
   [
    "Taller cross vanes (24 / 40 mm) on E, and plain E on the India Mark II",
    "next",
-   "active"
+   "planned"
   ],
   [
    "Handpump bench (Afridev): E on the 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow, 20–95 strokes/min, 14 runs; dosing starts ~5.5 L/min (was ~7.9), no overflow to 25.7 L/min",
