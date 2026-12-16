@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 20:43 PST",
- "today": "2026-12-14",
+ "updated": "2026-12-16 11:14 PST",
+ "today": "2026-12-16",
  "strip": [
   [
    "Current phase",
@@ -14,8 +14,8 @@
   ],
   [
    "Next result",
-   "Stroke-by-stroke drain model of the Venturi",
-   "Then on the bench: E with 24 / 40 mm vanes on the Afridev, and plain E on the India Mark II"
+   "Bench, Dec 16: E with 24 / 40 mm vanes, and plain E on the India Mark II",
+   "Then the stroke-by-stroke drain model of the Venturi"
   ],
   [
    "Bench test",
@@ -284,7 +284,7 @@
   [
    "Bench tests, compare + iterate",
    "2026-12-01",
-   "2026-12-15",
+   "2026-12-16",
    "active"
   ],
   [
@@ -313,9 +313,9 @@
   ],
   [
    "Handpump low-flow checks: taller vanes (24 / 40 mm), plain E on the India Mark II",
-   "2026-12-15",
-   "2026-12-15",
-   "planned"
+   "2026-12-16",
+   "2026-12-16",
+   "active"
   ],
   [
    "CFD: vaned E variants on the 3/4in E-Sig + bushing set-up",
@@ -429,8 +429,8 @@
   ],
   [
    "Taller cross vanes (24 / 40 mm) on E, and plain E on the India Mark II",
-   "next",
-   "planned"
+   "Dec 16",
+   "active"
   ],
   [
    "Handpump bench (Afridev): E on the 3/4in E-Sig + 3/4→1in bushing + regular 1in 90° NPT elbow, 20–95 strokes/min, 14 runs; dosing starts ~5.5 L/min (was ~7.9), no overflow to 25.7 L/min",
